@@ -24,13 +24,19 @@ Example:
 * No changes, just published latest beta as stable
 
 ## 2017-08-11 2.8.120 beta
+### New Features
 * Moved the icon left by one pixel (#22)
+  * Added a preference option for those preferring the original location.
 ````
 
 1. The `## major.minor alpha` section exists only once per file, at the top. This section is updated as we work on the current alpha version. We'll probably hide this section when the file is presented on help.keyman.com.
 
 2. When we move to beta, we review and rewrite the `## major.minor alpha` section and change the heading to a `beta` heading which includes a date and a build number.
 
-3. Where possible, issue numbers should be referenced with `#issue` as per the example above.
+3. Strict adherence will be enforced by script for anything of version number 10.0 or above, as some of the old history data is incomplete and lost to time.
+
+3. Where possible, issue numbers should be referenced with `#issue` as per the example above, within parentheses.
 
 4. Newer releases go further up in the file.
+
+5. Lines without any heading markers (`#`, `##`, `###`) or bullet marks (indentation optional) will be ignored by related history.MD processing scripts.
