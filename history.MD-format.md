@@ -3,7 +3,7 @@ Each platform (/android /ios /mac /windows /web) has a `history.MD` file in its 
 The log will be automatically parsed by various CI tools and also help.keyman.com, so it must be in a machine-readable structure as well. The structure is as follows - newer versions at top.
 
 ````
-# Project Name
+# Project Name Version History
 
 ## major.minor alpha
 * release note (#issue)
@@ -15,7 +15,7 @@ The log will be automatically parsed by various CI tools and also help.keyman.co
 Example:
 
 ````
-# Keyman for iOS
+# Keyman for iOS Version History
 
 ## 10.0 alpha
 * Tweaked the Facebook SDK to avoid fooing the bar (#45)
