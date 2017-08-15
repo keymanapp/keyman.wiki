@@ -1,0 +1,36 @@
+Each platform (/android /ios /mac /windows /web) has a `history.MD` file in its top level folder that tracks the human-readable change log for that project.
+
+The log will be automatically parsed by various CI tools and also help.keyman.com, so it must be in a machine-readable structure as well. The structure is as follows - newer versions at top.
+
+````
+# Project Name
+
+## major.minor alpha
+* release note (#issue)
+
+## yyyy-mm-dd major.minor.build tier
+* release note (#issue)
+````
+
+Example:
+
+````
+# Keyman for iOS
+
+## 10.0 alpha
+* Tweaked the Facebook SDK to avoid fooing the bar (#45)
+
+## 2017-08-11 2.8.123 stable
+* No changes, just published latest beta as stable
+
+## 2017-08-11 2.8.120 beta
+* Moved the icon left by one pixel (#22)
+````
+
+1. The `## major.minor alpha` section exists only once per file, at the top. This section is updated as we work on the current alpha version. We'll probably hide this section when the file is presented on help.keyman.com.
+
+2. When we move to beta, we review and rewrite the `## major.minor alpha` section and change the heading to a `beta` heading which includes a date and a build number.
+
+3. Where possible, issue numbers should be referenced with `#issue` as per the example above.
+
+4. Newer releases go further up in the file.
