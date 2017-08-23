@@ -6,6 +6,8 @@ While we are doing active development on a product, we will have per-commit alph
 
 At a certain point, we will declare the alpha/nightly build to be approaching stability. At that point, we will fork to a new branch, e.g. `release-windows-beta-10.0`. At the same time, the minor version number on the *master build* will be incremented (or major number if we are doing a major increment), and the build number will be reset on master. Typically no new features will be accepted into the release branch, just bug fixes, but multiple betas may be released. The branch will fork again to `release-windows-stable-10.0`. After the fork to stable, the beta branch can be deleted, as no further work can be done in beta for that release.
 
+**Note:** For Android, the build counters are handled slightly differently. Given a product version mm.nn.bbbb, we use mmnnbbbb as our build number format. This covers the requirement that all versionCodes on Android differ. Make sure you update build counters appropriately on Master, Beta and Stable when moving between development phases for Android.
+
 The steps to move to beta, then, are:
 
 1. Make sure the `master` branch is clean, up to date and ready to go (ideally all pull requests merged, etc). Make sure that the latest nightly is tested and working to an appropriate level.
