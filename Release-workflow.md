@@ -19,11 +19,13 @@ The steps to move to beta, then, are:
 3. Freeze `master` branch so no one pushes to it (freeze can be either through technology or by communicating this to the team).
 4. Run the user test protocol against the `master` branch.
 5. In TeamCity:
-   a. Update `build_counter` on the *beta build* to be one higher than the current *master build*.
-   b. On the `master` build, increment the major or minor version number, and reset `build_counter`.
+
+   i.  Update `build_counter` on the *beta build* to be one higher than the current *master build*.
+
+   ii.  On the `master` build, increment the major or minor version number, and reset `build_counter`.
 6. ````
    git checkout -b release-windows-beta-10.0 master
-   git push origin release-windows-beta-10.0`
+   git push origin release-windows-beta-10.0
    git checkout -b windows-alpha master
    ````
 7. Add a note to `windows/history.MD` to reflect the incremented version and commit it to `windows-alpha`. See https://github.com/keymanapp/keyman/wiki/history.MD-format for format.
