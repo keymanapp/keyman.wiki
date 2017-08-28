@@ -2,6 +2,10 @@
 
 While we are doing active development on a product, we will have per-commit alpha *master builds* and *nightly builds*. The *nightly build* simply takes the last successful alpha *master build* and publishes it to downloads.keyman.com as "alpha".
 
+# User Test
+
+Before any beta or stable build is published, a user test must be performed according to the documented protocol for the platform. The protocol will be documented on this wiki. Before any PRs are merged into the beta and stable branches, the most recent protocol checklist should be added as a comment on the PR, with each item ticked off by the tester.
+
 # Moving to beta
 
 At a certain point, we will declare the alpha/nightly build to be approaching stability. At that point, we will fork to a new branch, e.g. `release-windows-beta-10.0`. At the same time, the minor version number on the *master build* will be incremented (or major number if we are doing a major increment), and the build number will be reset on master. Typically no new features will be accepted into the release branch, just bug fixes, but multiple betas may be released. The branch will fork again to `release-windows-stable-10.0`. After the fork to stable, the beta branch can be deleted, as no further work can be done in beta for that release.
@@ -13,21 +17,24 @@ The steps to move to beta, then, are:
 1. Make sure the `master` branch is clean, up to date and ready to go (ideally all pull requests merged, etc). Make sure that the latest nightly is tested and working to an appropriate level.
 2. Ensure the changelog (`history.MD`) has all relevant change information for beta and stable.
 3. Freeze `master` branch so no one pushes to it (freeze can be either through technology or by communicating this to the team).
-4. In TeamCity:
+4. Run the user test protocol against the `master` branch.
+5. In TeamCity:
    a. Update `build_counter` on the *beta build* to be one higher than the current *master build*.
    b. On the `master` build, increment the major or minor version number, and reset `build_counter`.
-5. ````
+6. ````
    git checkout -b release-windows-beta-10.0 master
    git push origin release-windows-beta-10.0`
    git checkout -b windows-alpha master
    ````
-6. Add a note to `windows/history.MD` to reflect the incremented version and commit it to `windows-alpha`. See https://github.com/keymanapp/keyman/wiki/history.MD-format for format.
-7. `git push origin windows-alpha`
-8. On GitHub, protect the `release-windows-beta-10.0` branch; subsequent changes will be accepted via PR.
-9. Unfreeze `master` branch
-10. Create a PR for `windows-alpha`, merge it. This starts a 10.1 alpha build for master.
+7. Add a note to `windows/history.MD` to reflect the incremented version and commit it to `windows-alpha`. See https://github.com/keymanapp/keyman/wiki/history.MD-format for format.
+8. `git push origin windows-alpha`
+9. On GitHub, protect the `release-windows-beta-10.0` branch; subsequent changes will be accepted via PR.
+10. Unfreeze `master` branch
+11. Create a PR for `windows-alpha`, merge it. This starts a 10.1 alpha build for master.
 
 # Moving to stable release
+
+Note: this should never be done with PRs in beta that have not been merged.
 
 1. Freeze the beta branch
 2. In TeamCity, update `build_counter` on the *stable build* to be one higher than the current *beta build*.
