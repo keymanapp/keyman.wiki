@@ -1,0 +1,87 @@
+# Keyman for Android Acceptance Test Procedures #
+
+These test procedures are to be run before any beta or stable build is published. Copy these checklists of tests before PRs are merged into the beta and stable branches.
+
+## Visual Inspection of master branch
+- [ ] Verify latest CI build of [master](https://build.palaso.org/viewType.html?buildTypeId=KeymanAndroid_Build) is successful
+- [ ] Verify `android/history.md` contains all the current changes
+
+## Gather Assets for Testing ##
+- [ ] Record device's Android version (between 4.0.3 Icecream Sandwich and 7.1 Nougat)
+- [ ] External bluetooth keyboard that's paired with the Android device
+
+## Setup Steps ##
+- [ ] Uninstall previous version of Keyman on the device
+- [ ] Install test build APK
+- [ ] On device, disable internet connectivity
+- [ ] Start Keyman and select **Add a keyboard for your language**
+- [ ] Verify error message "Cannot connect to Keyman server!" is displayed
+- [ ] Click OK to dismiss.  Close Keyman app
+- [ ] On device, enable internet connectivity
+- [ ] Start Keyman
+- [ ] On initial **Get Started** menu, select "Enable Keyman as system-wide keyboard" and do any necessary system steps to enable Keyman
+
+## Menu Functionality Tests ##
+### Get Started ###
+- [ ] Verify touching **Add a keyboard for your language** pulls up the **Add New Keyboard** menu
+- [ ] Verify touching **Enable Keyman as system-wide keyboard ** pulls up system dialog for keyboards
+- [ ] Verify **Set Keyman as default keyboard** can be toggled on/off
+- [ ] Verify touching **More info** brings up the version page and Keyman Help page
+- [ ] Set **Don't show again** to checked, close and re-open Keyman, and verify **Get Started** menu does not appear
+
+### Add New Keyboard ###
+This menu is accessed via **Get Started** menu or the globe button on the OSK
+- [ ] On the device, enable internet connectivity
+- [ ] Verify a new keyboard can be downloaded and selected
+- [ ] On the device, disable internet connectivity
+- [ ] Attempt to download another keyboard and verify device immediately displays a msg "No internet connection"
+
+### Share ###
+- [ ] Type and verify text can be shared to external app
+
+### Keyman Browser ###
+- [ ] On default page, click on text field and set system keyboard to Keyman
+- [ ] Verify can type with Keyman as system keyboard
+- [ ] Close and reopen Keyman app
+
+note: there's currently issue [#231](https://github.com/keymanapp/keyman/issues/231) where the globe button doesn't work when exiting the browser
+
+### Text Size ###
+- [ ] Verify text can be rescaled from Text Size 16 to 72
+
+### Clear Text ###
+- [ ] Verify text can be cleared
+
+### Info ###
+- [ ] Verify Keyman Android version briefly appears and record the version
+- [ ] Verify Help documentation appears with base URL https://help.keyman.com/
+
+## Keyboard Tests
+
+### English(Eurolatin2) in-app
+- [ ] In portrait orientation, verify OSK appears and fills the width the bottom of the screen
+- [ ] Verify long-press `q` key works
+- [ ] Verify long-press `p` key works
+- [ ] Verify uppercase layer can be selected via `SHIFT`
+- [ ] Verify number layer can be selected via `123`
+- [ ] Verify long-press `1` key works
+- [ ] Verify long-press `0` key works
+- [ ] Verify backspace, space, and enter keys work
+- [ ] Verify *Khmer, Central (NiDA)* keyboard can be added via globe button
+- [ ] Repeat in landscape orientation
+
+### External (Bluetooth) keyboard
+With Keyman as system keyboard and external bluetooth keyboard paired, select an external app to type in (like Keep)
+- [ ] Start with English(Eurolatin2) as the selected keyboard
+- [ ] Verify OSK is not visible
+- [ ] Verify can type with numbers, letters, and punctuation
+- [ ] Verify `caps lock` has no effect when typing
+- [ ] Verify long-press on a character repeats that character
+- [ ] Verify `tab` toggles to next field
+- [ ] Verify `enter` adds a newline
+- [ ] Verify `ctrl` + `tab` brings up the menu to add new keyboard
+- [ ] Select a non-Latin keyboard
+- [ ] Resume typing and verify new script appears
+
+## What's New Tests
+- [ ] Refer to the new changes in `android/history.md` and verify functionality
