@@ -52,8 +52,8 @@ Ensure that all tests in the selections below are run on each of the following b
     - [ ] By language name:  "ipa".  Ensure the key sequence `n>` produces `ŋ`, regardless of device.
   - [ ] Swap to the Swedish keyboard.
     - [ ] If using a physical keyboard, ensure the key sequence `'e` produces `é` and that `o\e` produces `œ`.
-    - [ ] If using a touch-based keyboard, ensure that long-press `p` and SHIFT + long-press `g` display properly and that subkeys produce the expected output.
     - [ ] If using a touch-based keyboard, use long-press `.` to output `'` and then press `e`.  The two characters should not combine.
+    - [ ] If using a touch-based keyboard, ensure that long-press `p` and SHIFT + long-press `g` display properly and that subkeys produce the expected output.
 
 - [ ] Utilize the `web/samples/keyboard-errors/uncompiled - error test.html` page to ensure the following:
   - [ ] Select each 'debugging' keyboard and ensure the appropriate error is displayed.
