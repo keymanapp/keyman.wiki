@@ -45,7 +45,7 @@ Ensure that all tests in the selections below are run on each of the following b
     - [ ] By language code:  "khm".  
       - [ ] If using a physical keyboard, ensure the key sequence `CTRL ALT B` produces `ឞ`.
       - [ ] If using a touch-based keyboard, use long-press SHIFT and select the ALT CTRL layer.  Click on the `ឞ` key and ensure it outputs properly.
-    - [ ] By language name:  "ipa".  Ensure the key sequence `n>` produces `ŋ`.
+    - [ ] By language name:  "ipa".  Ensure the key sequence `n>` produces `ŋ`, regardless of device.
   - [ ] Swap to the Swedish keyboard.
     - [ ] If using a physical keyboard, ensure the key sequence `'e` produces `é` and that `o\e` produces `œ`.
     - [ ] If using a touch-based keyboard, ensure that long-press `p` and SHIFT + long-press `g` display properly and that subkeys produce the expected output.
