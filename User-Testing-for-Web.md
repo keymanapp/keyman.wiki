@@ -20,6 +20,9 @@ Ensure that all tests in the selections below are run on each of the following b
 - [ ] Windows / Firefox
 - [ ] Windows / Chrome
 - [ ] MacOS / Safari
+- [ ] MacOS / Chrome
+- [ ] MacOS / Firefox
+- [ ] Linux / *
 - [ ] Android / native browser (without external keyboard)
 - [ ] Android / native browser (with external keyboard)
 - [ ] Android / Chrome (without external keyboard)
