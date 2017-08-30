@@ -15,6 +15,7 @@ Remember that KeymanWeb is embedded into the iOS and Android apps, thus we need 
 Ensure that all tests in the selections below are run on each of the following browsers and setups:
 
 - [ ] Windows / Internet Explorer (v11+, as earlier versions do not support MutationObservers)
+  - [ ] Testing with v10 may be worth it for the second and third page below; the first page will not be supported.
 - [ ] Windows / Edge
 - [ ] Windows / Firefox
 - [ ] Windows / Chrome
