@@ -1,0 +1,55 @@
+# Keyman for Web Acceptance Test Procedures #
+
+These test procedures are to be run before any beta or stable build is published. Copy these checklists of tests before PRs are merged into the beta and stable branches.
+
+Remember that KeymanWeb is embedded into the iOS and Android apps, thus we need to ensure that those work properly with a KMW release as well.  See the [Android](https://github.com/keymanapp/keyman/wiki/User-Test---Android) and [iOS](https://github.com/keymanapp/keyman/wiki/User-Testing-for-iOS/) instructions.
+
+## Visual Inspection of master branch
+- [ ] Verify latest CI build of [the KeymanWeb master](https://build.palaso.org/viewType.html?buildTypeId=Keymanweb_Build) is successful
+- [ ] Verify latest CI build of [the Android master](https://build.palaso.org/viewType.html?buildTypeId=KeymanAndroid_Build) is successful
+- [ ] Verify latest CI build of [the iOS master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_iOS_Master) is successful
+- [ ] Verify `web/history.md` contains information on all the current changes.
+
+## Testing Platforms
+
+Ensure that all tests in the selections below are run on each of the following browsers and setups:
+
+- [ ] Windows / Internet Explorer (v11+, as earlier versions do not support MutationObservers)
+- [ ] Windows / Edge
+- [ ] Windows / Firefox
+- [ ] Windows / Chrome
+- [ ] MacOS / Safari
+- [ ] Android / native browser (without external keyboard)
+- [ ] Android / native browser (with external keyboard)
+- [ ] Android / Chrome (without external keyboard)
+- [ ] Android / Chrome (with external keyboard)
+- [ ] iPhone / Safari (without external keyboard)
+- [ ] iPhone / Safari (with external keyboard)
+- [ ] iPad / Safari (without external keyboard)
+- [ ] iPad / Safari (with external keyboard)
+
+## Tests
+
+- [ ] Utilize the `web/samples/attachment-api` samples page to ensure the following:
+  - [ ] `'auto'` attachment mode properly and automatically attaches to each dynamically-added control.
+  - [ ] `'manual'` attachment mode results in a page with no KMW-activated controls.
+  - [ ] Each 'attached' control functions as expected for the keyboard(s) selected.
+  - [ ] KeymanWeb properly attaches to and detaches from each relevant type of control with the page's API-interface controls.
+  - [ ] Confirm that the independent-keyboard management API functions correctly.
+
+- [ ] Utilize the `web/samples/compiled.html` sample page to ensure the following:
+  - [ ] Without editing the page to include `attachType: 'auto'` in the initialization function, touch-screen devices fail to activate KMW.
+  - [ ] KMW properly handles input to the controls.
+  - [ ] Attempt to add the following keyboards:
+    - [ ] By keyboard name: "spanish".
+    - [ ] By language code:  "khm".  
+      - [ ] If using a physical keyboard, ensure the key sequence `CTRL ALT B` produces `ឞ`.
+      - [ ] If using a touch-based keyboard, use long-press SHIFT and select the ALT CTRL layer.  Click on the `ឞ` key and ensure it outputs properly.
+    - [ ] By language name:  "ipa".  Ensure the key sequence `n>` produces `ŋ`.
+  - [ ] Swap to the Swedish keyboard.
+    - [ ] If using a physical keyboard, ensure the key sequence `'e` produces `é` and that `o\e` produces `œ`.
+    - [ ] If using a touch-based keyboard, ensure that long-press `p` and SHIFT + long-press `g` display properly and that subkeys produce the expected output.
+
+- [ ] Utilize the `web/samples/keyboard-errors/uncompiled - error test.html` page to ensure the following:
+  - [ ] Select each 'debugging' keyboard and ensure the appropriate error is displayed.
+  - [ ] Ensure that both the "wrong-filename" and "non-parsable" keyboards display immediate errors.
