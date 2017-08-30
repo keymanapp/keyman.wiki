@@ -75,6 +75,8 @@ This menu is accessed via **Get Started** menu or the globe button on the OSK
 - [ ] Verify backspace, space, and enter keys work
 - [ ] Verify **French: French** keyboard can be added via globe button
 
+Note that the shown EuroLatin2 is a highly customized keyboard explicitly designed for mobile.
+
 ### **French: French** in-app
 - [ ] Verify that long-press `SHIFT` key works and allows selection of layers.
 - [ ] Ensure key inputs from the right-most selectable long-press layer works.
@@ -84,6 +86,8 @@ This menu is accessed via **Get Started** menu or the globe button on the OSK
 - [ ] Returning to the app, delete the **French: French** keyboard.
 
 Note that at this time, the long press layer keys may not display properly:  reference https://github.com/keymanapp/keyman/issues/238 for details.
+
+Note that the specified French keyboard lacks a customized keyboard layout for mobile, relying instead upon the default one provided by KeymanWeb.
 
 ## What's New Tests
 - [ ] Refer to the new changes in `ios/history.md` and verify functionality
