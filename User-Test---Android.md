@@ -3,7 +3,7 @@
 These test procedures are to be run before any beta or stable build is published. Copy these checklists of tests before PRs are merged into the beta and stable branches.
 
 ## Visual Inspection of master branch
-- [ ] Verify latest CI build of [master](https://build.palaso.org/viewType.html?buildTypeId=KeymanAndroid_Build) is successful
+- [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanAndroid_Build)/statusIcon) Verify latest CI build of [master](https://build.palaso.org/viewType.html?buildTypeId=KeymanAndroid_Build) is successful 
 - [ ] Verify `android/history.md` contains all the current changes
 
 ## Gather Assets for Testing ##
@@ -20,6 +20,8 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] On device, enable internet connectivity
 - [ ] Start Keyman
 - [ ] On initial **Get Started** menu, select "Enable Keyman as system-wide keyboard" and do any necessary system steps to enable Keyman
+
+----
 
 ## Menu Functionality Tests ##
 ### Get Started ###
@@ -56,10 +58,15 @@ note: there's currently issue [#231](https://github.com/keymanapp/keyman/issues/
 - [ ] Verify Keyman Android version briefly appears and record the version
 - [ ] Verify Help documentation appears with base URL https://help.keyman.com/
 
+----
+
 ## Keyboard Tests
 
-### English(Eurolatin2) in-app
-- [ ] In portrait orientation, verify OSK appears and fills the width the bottom of the screen
+### In-app Keyboards
+These tests are run in the context of typing in the Keyman app
+
+#### English(Eurolatin2)
+- [ ] In portrait orientation, verify OSK is visible and fills the width the bottom of the screen
 - [ ] Verify long-press `q` key works
 - [ ] Verify long-press `p` key works
 - [ ] Verify uppercase layer can be selected via `SHIFT`
@@ -70,8 +77,28 @@ note: there's currently issue [#231](https://github.com/keymanapp/keyman/issues/
 - [ ] Verify *Khmer, Central (NiDA)* keyboard can be added via globe button
 - [ ] Repeat in landscape orientation
 
-### External (Bluetooth) keyboard
-With Keyman as system keyboard and external bluetooth keyboard paired, select an external app to type in (like Keep)
+#### Non-Latin script Keyboard
+- [ ] In the app, add/select a random non-Latin script keyboard
+- [ ] Verify OSK is visible
+- [ ] Test several keys and modifiers and verify Latin characters are not appearing.
+
+### System Keyboards
+These tests are run with Keyman selected as a system keyboard, and in the context of typing in an external app (like Google Keep)
+
+#### English(Eurolatin2)
+- [ ] In portrait orientation, verify OSK is visible and fills the width the bottom of the screen
+- [ ] Verify long-press `q` key works
+- [ ] Verify long-press `p` key works
+- [ ] Verify uppercase layer can be selected via `SHIFT`
+- [ ] Verify number layer can be selected via `123`
+- [ ] Verify long-press `1` key works
+- [ ] Verify long-press `0` key works
+- [ ] Verify backspace, space, and enter keys work
+- [ ] Verify a random non-Latin script keyboard can be added via globe button
+- [ ] Repeat in landscape orientation
+
+#### External (Bluetooth) keyboard
+This test is run with an external bluetooth keyboard paired to the device
 - [ ] Start with English(Eurolatin2) as the selected keyboard
 - [ ] Verify OSK is not visible
 - [ ] Verify can type with numbers, letters, and punctuation
@@ -82,6 +109,8 @@ With Keyman as system keyboard and external bluetooth keyboard paired, select an
 - [ ] Verify `ctrl` + `tab` brings up the menu to add new keyboard
 - [ ] Select a non-Latin keyboard
 - [ ] Resume typing and verify new script appears
+
+----
 
 ## What's New Tests
 - [ ] Refer to the new changes in `android/history.md` and verify functionality
