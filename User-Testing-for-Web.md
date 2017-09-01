@@ -42,7 +42,6 @@ Ensure that all tests in the selections below are run on each of the following b
   - [ ] Confirm that the independent-keyboard management API functions correctly.
 
 - [ ] Utilize the `web/samples/compiled.html` sample page to ensure the following:
-  - [ ] Without editing the page to include `attachType: 'auto'` in the initialization function, touch-screen devices fail to activate KMW.
   - [ ] KMW properly handles input to the controls.
   - [ ] Attempt to add the following keyboards:
     - [ ] By keyboard name:  "spanish".
@@ -54,6 +53,7 @@ Ensure that all tests in the selections below are run on each of the following b
     - [ ] If using a physical keyboard, ensure the key sequence `'e` produces `é` and that `o\e` produces `œ`.
     - [ ] If using a touch-based keyboard, use long-press `.` to output `'` and then press `e`.  The two characters should not combine.
     - [ ] If using a touch-based keyboard, ensure that long-press `p` and SHIFT + long-press `g` displays properly and that the subkeys produce the expected output.
+  - [ ] If using a touch-based keyboard, temporarily edit the page to exclude `attachType: 'auto'` from the initialization function's parameter object and ensure that KMW no longer activates for any controls on the page.
 
 - [ ] Utilize the `web/samples/keyboard-errors/uncompiled - error test.html` page to ensure the following:
   - [ ] Select each 'debugging' keyboard and ensure the appropriate error is displayed.
