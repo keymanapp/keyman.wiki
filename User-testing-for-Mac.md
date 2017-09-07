@@ -4,22 +4,24 @@ These test procedures are to be run before any beta or stable build is published
 
 ## Visual Inspection of master branch
 - [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_iOS_Master)/statusIcon) Verify latest CI build of [master](https://build.palaso.org/viewType.html?buildTypeId=KeymanMac_Master) is successful
-- [ ] Verify `Mac/history.md` contains all the current changes
-
-## Gather Assets for Testing ##
-- [ ] Record device's iOS version 
-- [ ] Ensure the device is properly configured for testing and is registered with TestFlight.
+- [ ] Verify `mac/history.md` contains all the current changes
 
 ## Setup Steps ##
+- [ ] Ensure the device is running the latest version of macOS.
 - [ ] Uninstall previous version of Keyman on the device
-- [ ] Install test build IPA
-- [ ] On device, disable internet connectivity
-- [ ] Start Keyman and select **Add a keyboard for your language**
-- [ ] Verify error message "Could not reach Keyman server!" is displayed
-- [ ] Click OK to dismiss.  Close Keyman app
-- [ ] On device, enable internet connectivity
-- [ ] Start Keyman
-- [ ] On initial **Get Started** menu, select "Enable Keyman as system-wide keyboard" and do any necessary system steps to enable Keyman
+- [ ] Uninstall latest master build version of Keyman on the device
+
+## Basic smoke test ##
+- [ ] On device, turn Wifi off and/or disconnect Ethernet cable
+- [ ] Activate Keyman and select Keyman Configuration from the input methods menu. Click **Download keyboard**
+- [ ] Verify error message "Could not reach Keyman server!" is displayed (This is currently not happening. Bug reported as: https://github.com/keymanapp/keyman/issues/302)
+- [ ] Close Keyman configuration windows.
+- [ ] On device, re-enable Internet connectivity
+- [ ] Activate Keyman and select Keyman Configuration from the input methods menu. Click **Download keyboard**.
+- [ ] Verify that page displays correctly (should have a **Search by Language** box and a message: **Select a language from the lists above**.
+- [ ] Search for Amharic. Should see several keyboards, including some by The Ge'ez Frontier Foundation and some by SIL.
+
+## Following steps are NOT COMPLETE! ##
 
 ## Menu Functionality Tests ##
 ### Get Started ###
