@@ -23,6 +23,23 @@ These test procedures are to be run before any beta or stable build is published
 
 ## Following steps are NOT COMPLETE! ##
 
+## Application Compatibility Tests ##
+### Amharic ###
+Select the Amharic keyboard. For each of the following applications/contexts, test that 1) typing **ta** produces **ታ**; 2) typing **t**, left-arrow, **a** produces **አት**; 3) typing **tt**, left-arrow, **a** produces **ታት**; 4) typing **tt**, then mouse-clicking between the two **ታ** characters, and then typing **a** produces **ታት**. In each of the last three cases, the insertion point should end up between the two characters.
+- [ ] Chrome browser URL bar
+- [ ] Chrome browser Facebook search control
+- [ ] Chrome browser Google Docs document
+- [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177))
+- [ ] Safari browser URL bar
+- [ ] Safari browser Facebook search control
+- [ ] Safari browser Google Docs document (currently known compatibility issue)
+- [ ] Messages app
+- [ ] Notes app
+- [ ] TextEdit
+- [ ] Terminal
+### Some complex indic keyboard (to be determined) ###
+### Other??? ###
+
 ## Menu Functionality Tests ##
 ### Get Started ###
 - [ ] Verify touching **Add a keyboard for your language** pulls up the **Add New Keyboard** menu
