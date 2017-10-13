@@ -37,7 +37,20 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Notes app
 - [ ] TextEdit
 - [ ] Terminal
-### Some complex indic keyboard (to be determined) ###
+### ISIS-Devanagari ###
+Select the ISIS-Devanagari keyboard. For each of the following applications/contexts, test that 1) typing **jima** produces **जिमा**; 2) typing **ji**, left-arrow, **ma** produces **माजि**; 3) typing **jj**, left-arrow, **i** produces **जिज**; 4) typing **jj**, then mouse-clicking between the two **व** characters, and then typing **इ** produces **जिज**. In each of the last three cases, the insertion point should end up between the two characters.
+- [ ] Chrome browser URL bar
+- [ ] Chrome browser Facebook search control
+- [ ] Chrome browser Google Docs document
+- [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177))
+- [ ] Safari browser URL bar
+- [ ] Safari browser Facebook search control
+- [ ] Safari browser Google Docs document (currently known compatibility issue)
+- [ ] Messages app
+- [ ] Notes app
+- [ ] TextEdit
+- [ ] Terminal
+
 ### Other??? ###
 
 ## Menu Functionality Tests ##
