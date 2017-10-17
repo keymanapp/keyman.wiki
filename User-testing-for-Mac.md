@@ -9,7 +9,7 @@ These test procedures are to be run before any beta or stable build is published
 ## Setup Steps ##
 - [ ] Ensure the device is running the latest version of macOS.
 - [ ] Uninstall previous version of Keyman on the device
-- [ ] Uninstall latest master build version of Keyman on the device
+- [ ] Install latest master build (or whatever version is to be tested) of Keyman on the device
 
 ## Basic smoke test ##
 - [ ] On device, turn Wifi off and/or disconnect Ethernet cable
