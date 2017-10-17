@@ -28,11 +28,14 @@ These test procedures are to be run before any beta or stable build is published
 Select the Amharic keyboard. For each of the following applications/contexts, test that 1) typing **ta** produces **ታ**; 2) typing **t**, left-arrow, **a** produces **አት**; 3) typing **tt**, left-arrow, **a** produces **ታት**; 4) typing **tt**, then mouse-clicking between the two **ታ** characters, and then typing **a** produces **ታት**. In each of the last three cases, the insertion point should end up between the two characters.
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
-- [ ] Chrome browser Google Docs document
+- [ ] Chrome browser Google Docs document (currently known compatibility issue for steps 3 & 4)
 - [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177))
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
-- [ ] Safari browser Google Docs document (currently known compatibility issue)
+- [ ] Safari browser Google Docs document (currently known compatibility issue for step 4)
+- [ ] Firefox browser URL bar
+- [ ] Firefox browser Facebook search control
+- [ ] Firefox browser Google Docs document (currently known compatibility issue for step 4)
 - [ ] Messages app
 - [ ] Notes app
 - [ ] TextEdit
