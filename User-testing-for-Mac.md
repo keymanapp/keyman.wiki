@@ -59,6 +59,10 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] Terminal (skip step 4 - mouse doesn't move insertion point in Terminal)
 - [ ] LibreOffice Vanilla
 
+### Special Google Docs Compatibility Issues ###
+Test these special cases in each of the three browsers (Safari, Chrome, and Firefox), in a Google Docs document:
+- [ ] Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should not be selected. (currently known compatibility issue in Safari.)
+
 ### Other??? ###
 
 ## Menu Functionality Tests ##
