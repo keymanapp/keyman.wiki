@@ -26,6 +26,7 @@ These test procedures are to be run before any beta or stable build is published
 ## Application Compatibility Tests ##
 ### Amharic ###
 Select the Amharic keyboard. For each of the following applications/contexts, test that 1) typing **ta** produces **ታ**; 2) typing **t**, left-arrow, **a** produces **አት**; 3) typing **tt**, left-arrow, **a** produces **ታት**; 4) typing **tt**, then mouse-clicking between the two **ታ** characters, and then typing **a** produces **ታት**. In each of the last three cases, the insertion point should end up between the two characters.
+5) Test some common keyboard shortcuts for the app. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
 - [ ] Chrome browser Google Docs document (currently known compatibility issue for steps 1, 3 & 4)
@@ -42,7 +43,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Terminal (skip step 4 - mouse doesn't move insertion point in Terminal)
 - [ ] LibreOffice Vanilla (currently known compatibility issue for step 3)
 ### ISIS-Devanagari ###
-Select the ISIS-Devanagari keyboard. For each of the following applications/contexts, test that 1) typing **jima** produces **जिमा**; 2) typing **ji**, left-arrow, **ma** produces **माजि**; 3) typing **jj**, left-arrow, **i** produces **जिज**; 4) typing **jj**, then mouse-clicking between the two **व** characters, and then typing **इ** produces **जिज**. In each of the last three cases, the insertion point should end up between the two characters.
+Select the ISIS-Devanagari keyboard. For each of the following applications/contexts, test that 1) typing **jima** produces **जिमा**; 2) typing **ji**, left-arrow, **ma** produces **माजि**; 3) typing **jj**, left-arrow, **i** produces **जिज**; 4) typing **jj**, then mouse-clicking between the two **व** characters, and then typing **इ** produces **जिज**. In each of the last three cases, the insertion point should end up between the two characters. 5) Test some common keyboard shortcuts for the app. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
 - [ ] Chrome browser Google Docs document (Step 1 not working at all - needs investigation!)
