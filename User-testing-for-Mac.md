@@ -27,7 +27,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 6) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
-- [ ] Chrome browser Google Docs document (currently known compatibility issue (with **data loss**) for step 5. Steps 1, 3 & 4 will fail initially, but after a few keystrokes, it will start to work.)
+- [ ] Chrome browser Google Docs document (currently known compatibility issue for step 3 and (causing **data loss**) step 5. Steps 1 & 4 will fail initially, but after a few keystrokes, will start to work.)
 - [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177) for steps 3 & 4)
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
