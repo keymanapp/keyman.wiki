@@ -23,23 +23,23 @@ These test procedures are to be run before any beta or stable build is published
 
 ## Application Compatibility Tests ##
 ### Amharic ###
-Select the Amharic keyboard. For each of the following applications/contexts, test that 1) typing **ta** produces **ታ**; 2) typing **t**, left-arrow, **a** produces **አት**; 3) typing **tt**, left-arrow, **a** produces **ታት**; 4) typing **tt**, then mouse-clicking between the two **ታ** characters, and then typing **a** produces **ታት**. 5) typing **at**, then mouse-clicking between the **አ** and **ት** characters, and then typing **a** produces **ዓት**. In each of the last four cases, the insertion point should end up before the final **ት** character.
-6) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
+Select the Amharic keyboard. For each of the following applications/contexts, test that 1) typing **ta** produces **ታ**; 2) typing **t**, left-arrow, **a** produces **አት**; 3) typing **tt**, left-arrow, **a** produces **ታት**; 4) typing **tt**, then mouse-clicking between the two **ታ** characters, and then typing **a** produces **ታት**. 5) typing **at**, then mouse-clicking between the **አ** and **ት** characters, and then typing **a** produces **ዓት**. In each of the last four cases, the insertion point should end up before the final **ት** character. 6) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
 - [ ] Chrome browser Google Docs document (currently known compatibility issue for step 3 and (causing **data loss**) step 5. Steps 1 & 4 will fail initially, but after a few keystrokes, will start to work.)
-- [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177) for steps 3 & 4)
+- [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177) for steps 3, 4 & 5)
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
-- [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3 & 4. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
+- [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
 - [ ] Firefox browser URL bar
 - [ ] Firefox browser Facebook search control
-- [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3 & 4)
+- [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5)
 - [ ] Messages app
 - [ ] Notes app
 - [ ] TextEdit
-- [ ] Terminal (skip step 4 - mouse doesn't move insertion point in Terminal)
-- [ ] LibreOffice Vanilla (currently known compatibility issue for steps 3)
+- [ ] Terminal (known compatibility issues: Steps 1 & 3 insert an extra leading space if there are no preceding characters. Skip step 4 - mouse doesn't move insertion point in Terminal. Step 5 can be done using left-arrow instead.)
+- [ ] LibreOffice Vanilla (currently known compatibility issue for step 3 and (causing **data loss**) step 5.
+
 ### ISIS-Devanagari ###
 Select the ISIS-Devanagari keyboard. For each of the following applications/contexts, test that 1) typing **jima** produces **जिमा**; 2) typing **ji**, left-arrow, **ma** produces **माजि**; 3) typing **jj**, left-arrow, **i** produces **जिज**; 4) typing **jj**, then mouse-clicking between the two **व** characters, and then typing **इ** produces **जिज**. In each of the last three cases, the insertion point should end up between the two characters. 5) Test some common keyboard shortcuts for the app. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
 - [ ] Chrome browser URL bar
@@ -60,7 +60,7 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 
 ### Special Google Docs Compatibility Issues ###
 Test these special cases in each of the three browsers (Safari, Chrome, and Firefox), in a Google Docs document:
-- [ ] Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should not be selected. (currently known compatibility issue in Safari.)
+- [ ] Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should not be selected. (currently known compatibility issue in Safari upon initial activation, but will correct itself after a few keystrokes.)
 
 ## Following steps are NOT COMPLETE! ##
 
