@@ -21,8 +21,6 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] Verify that page displays correctly (should have a **Search by Language** box and a message: **Select a language from the lists above**.
 - [ ] Search for Amharic. Should see several keyboards, including some by The Ge'ez Frontier Foundation and some by SIL.
 
-## Following steps are NOT COMPLETE! ##
-
 ## Application Compatibility Tests ##
 ### Amharic ###
 Select the Amharic keyboard. For each of the following applications/contexts, test that 1) typing **ta** produces **ታ**; 2) typing **t**, left-arrow, **a** produces **አት**; 3) typing **tt**, left-arrow, **a** produces **ታት**; 4) typing **tt**, then mouse-clicking between the two **ታ** characters, and then typing **a** produces **ታት**. In each of the last three cases, the insertion point should end up between the two characters.
@@ -63,6 +61,8 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 ### Special Google Docs Compatibility Issues ###
 Test these special cases in each of the three browsers (Safari, Chrome, and Firefox), in a Google Docs document:
 - [ ] Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should not be selected. (currently known compatibility issue in Safari.)
+
+## Following steps are NOT COMPLETE! ##
 
 ### Other??? ###
 
