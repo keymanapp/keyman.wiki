@@ -27,13 +27,16 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
 - [ ] Chrome browser Google Docs document (currently known compatibility issue for step 3 and (causing **data loss**) step 5. Steps 1 & 4 will fail initially, but after a few keystrokes, will start to work.)
+- [ ] Chrome browser Word Online
 - [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177) for steps 3, 4 & 5)
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
 - [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
+- [ ] Safari browser Word Online
 - [ ] Firefox browser URL bar
 - [ ] Firefox browser Facebook search control
 - [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5)
+- [ ] Firefox browser Word Online
 - [ ] Messages app
 - [ ] Notes app
 - [ ] TextEdit
@@ -45,22 +48,25 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
 - [ ] Chrome browser Google Docs document (Step 1 not working at all - needs investigation!)
+- [ ] Chrome browser Word Online
 - [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177))
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
 - [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3 & 4. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
+- [ ] Safari browser Word Online
 - [ ] Firefox browser URL bar
 - [ ] Firefox browser Facebook search control
 - [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3 & 4)
+- [ ] Firefox browser Word Online
 - [ ] Messages app
 - [ ] Notes app
 - [ ] TextEdit
 - [ ] Terminal (skip step 4 - mouse doesn't move insertion point in Terminal)
 - [ ] LibreOffice Vanilla (currently known compatibility issue for step 3 and (causing **data loss**) step 5.
 
-### Special Google Docs Compatibility Issues ###
-Test these special cases in each of the three browsers (Safari, Chrome, and Firefox), in a Google Docs document:
-- [ ] Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should not be selected. (currently known compatibility issue in Safari upon initial activation, but will correct itself after a few keystrokes.)
+### Special Google Docs/Word Online Compatibility Issues ###
+Test these special cases in each of the three browsers (Safari, Chrome, and Firefox), in both a Google Docs document and a Word Online document:
+- [ ] Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should be displayed but not be selected. (currently known compatibility issue in Safari upon initial activation, but will correct itself after a few keystrokes.)
 
 ## Following steps are NOT COMPLETE! ##
 
