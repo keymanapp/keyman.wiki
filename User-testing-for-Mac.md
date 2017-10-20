@@ -68,8 +68,8 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 1) Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should be displayed but not be selected. 2) Using the Amharic keyboard, type **tt** (should produce **ትት**); select the second **ት** and type **a**. The selected **ት** should be removed, and the first **ት** should be replaced by **ታ**.
 - [ ] Safari / Google Docs (currently known compatibility issue upon initial activation, but will correct itself after a few keystrokes.)
 - [ ] Safari / Word Online document
-    a) [ ] Beginning of paragraph
-    b) [ ] Elsewhere in paragraph
+    1. [ ] a) Beginning of paragraph
+    2. [ ] b) Elsewhere in paragraph
 - [ ] Chrome / Google Docs
 - [ ] Chrome / Word Online document
 - [ ] Firefox / Google Docs
