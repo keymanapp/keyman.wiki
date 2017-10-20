@@ -27,12 +27,12 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
 - [ ] Chrome browser Google Docs document (currently known compatibility issue for step 3 and (causing **data loss**) step 5. Steps 1 & 4 will fail initially, but after a few keystrokes, will start to work.)
-- [ ] Chrome browser Word Online
+- [ ] Chrome browser Word Online (currently known compatibility issues: steps 1, 3, 4 & 5 - works except at the beginning of a paragraph) _Note: Not using the Office Extension for Chrome - not sure if that would make a difference_
 - [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177) for steps 3, 4 & 5)
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
 - [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
-- [ ] Safari browser Word Online
+- [ ] Safari browser Word Online (currently known compatibility issues: steps 1, 3, 4 & 5 - works except at the beginning of a paragraph)
 - [ ] Firefox browser URL bar
 - [ ] Firefox browser Facebook search control
 - [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5)
@@ -44,7 +44,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] LibreOffice Vanilla (currently known compatibility issue for step 3 and (causing **data loss**) step 5.
 
 ### ISIS-Devanagari ###
-Select the ISIS-Devanagari keyboard. For each of the following applications/contexts, test that 1) typing **jima** produces **जिमा**; 2) typing **ji**, left-arrow, **ma** produces **माजि**; 3) typing **jj**, left-arrow, **i** produces **जिज**; 4) typing **jj**, then mouse-clicking between the two **व** characters, and then typing **i** produces **जिज**. 5) typing **aj**, then mouse-clicking between the **अ** and **ज** characters, and then typing **i** produces **अइज**. In each of the last four cases, the insertion point should end up before the final **ज** character. 6) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
+Select the ISIS-Devanagari keyboard. For each of the following applications/contexts, test that 1) typing **jima** produces **जिमा**; 2) typing **ji**, left-arrow, **ma** produces **माजि**; 3) typing **jj**, left-arrow, **i** produces **जिज**; 4) typing **jj**, then mouse-clicking between the two **व** characters, and then typing **i** produces **जिज**. 5) typing **aj**, then mouse-clicking between the **अ** and **ज** characters, and then typing **i** produces **अइज**. In each of the last four cases, the insertion point should end up before the final **ज** character. 6) delete backspaces over a single Unicode character/code point. 7) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
 - [ ] Chrome browser Google Docs document (Step 1 not working at all - needs investigation!)
@@ -65,8 +65,15 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] LibreOffice Vanilla (currently known compatibility issue for step 3 and (causing **data loss**) step 5.
 
 ### Special Google Docs/Word Online Compatibility Issues ###
-Test these special cases in each of the three browsers (Safari, Chrome, and Firefox), in both a Google Docs document and a Word Online document:
-- [ ] Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should be displayed but not be selected. (currently known compatibility issue in Safari upon initial activation, but will correct itself after a few keystrokes.)
+1) Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should be displayed but not be selected. 2) Using the Amharic keyboard, type **tt** (should produce **ትት**); select the second **ት** and type **a**. The selected **ት** should be removed, and the first **ት** should be replaced by **ታ**.
+- [ ] Safari / Google Docs (currently known compatibility issue upon initial activation, but will correct itself after a few keystrokes.)
+- [ ] Safari / Word Online document
+ 1. [ ] Beginning of paragraph
+ 2. [ ] Elsewhere in paragraph
+- [ ] Chrome / Google Docs
+- [ ] Chrome / Word Online document
+- [ ] Firefox / Google Docs
+- [ ] Firefox / Word Online document
 
 ## Following steps are NOT COMPLETE! ##
 
