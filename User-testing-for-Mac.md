@@ -27,16 +27,22 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
 - [ ] Chrome browser Google Docs document (currently known compatibility issue for step 3 and (causing **data loss**) step 5. Steps 1 & 4 will fail initially, but after a few keystrokes, will start to work.)
-- [ ] Chrome browser Word Online (currently known compatibility issues: steps 1, 3, 4 & 5 - works except at the beginning of a paragraph) _Note: Not using the Office Extension for Chrome - not sure if that would make a difference_
+- [ ] Chrome browser Word Online _Note: Not using the Office Extension for Chrome - not sure if that would make a difference_
+    1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1, 3, 4 & 5)
+    2. [ ] b) Elsewhere in paragraph
 - [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177) for steps 3, 4 & 5)
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
 - [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
-- [ ] Safari browser Word Online (currently known compatibility issues: steps 1, 3, 4 & 5 - works except at the beginning of a paragraph)
+- [ ] Safari browser Word Online
+    1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1, 3, 4 & 5)
+    2. [ ] b) Elsewhere in paragraph
 - [ ] Firefox browser URL bar
 - [ ] Firefox browser Facebook search control
 - [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5)
 - [ ] Firefox browser Word Online
+    1. [ ] a) Beginning of paragraph
+    2. [ ] b) Elsewhere in paragraph
 - [ ] Messages app
 - [ ] Notes app
 - [ ] TextEdit
@@ -49,15 +55,21 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] Chrome browser Facebook search control
 - [ ] Chrome browser Google Docs document (Step 1 not working at all - needs investigation!)
 - [ ] Chrome browser Word Online
+    1. [ ] a) Beginning of paragraph
+    2. [ ] b) Elsewhere in paragraph
 - [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177))
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
 - [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3 & 4. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
 - [ ] Safari browser Word Online
+    1. [ ] a) Beginning of paragraph
+    2. [ ] b) Elsewhere in paragraph
 - [ ] Firefox browser URL bar
 - [ ] Firefox browser Facebook search control
 - [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3 & 4)
 - [ ] Firefox browser Word Online
+    1. [ ] a) Beginning of paragraph
+    2. [ ] b) Elsewhere in paragraph
 - [ ] Messages app
 - [ ] Notes app
 - [ ] TextEdit
@@ -72,8 +84,12 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
     2. [ ] b) Elsewhere in paragraph
 - [ ] Chrome / Google Docs
 - [ ] Chrome / Word Online document
+    1. [ ] a) Beginning of paragraph
+    2. [ ] b) Elsewhere in paragraph
 - [ ] Firefox / Google Docs
 - [ ] Firefox / Word Online document
+    1. [ ] a) Beginning of paragraph
+    2. [ ] b) Elsewhere in paragraph
 
 ## Following steps are NOT COMPLETE! ##
 
