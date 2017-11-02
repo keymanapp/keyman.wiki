@@ -76,7 +76,8 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] TextEdit
 - [ ] Terminal (skip step 4 - mouse doesn't move insertion point in Terminal)
 - [ ] LibreOffice Vanilla (currently known compatibility issue for step 3 and (causing **data loss**) step 5.
-- [ ] Mail (message body) (currently known compatibility issue for step 1)
+- [ ] Mail (message body)
+- [ ] MS Word
 
 ### Special Google Docs/Word Online Compatibility Issues ###
 1) Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should be displayed but not be selected. 2) Using the Amharic keyboard, type **tt** (should produce **ትት**); select the second **ት** and type **a**. The selected **ት** should be removed, and the first **ት** should be replaced by **ታ**.
