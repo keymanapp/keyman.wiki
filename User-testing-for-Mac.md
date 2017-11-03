@@ -26,7 +26,7 @@ These test procedures are to be run before any beta or stable build is published
 Select the Amharic keyboard. For each of the following applications/contexts, test that 1) typing **ta** produces **ታ**; 2) typing **t**, left-arrow, **a** produces **አት**; 3) typing **tt**, left-arrow, **a** produces **ታት**; 4) typing **tt**, then mouse-clicking between the two **ታ** characters, and then typing **a** produces **ታት**. 5) typing **at**, then mouse-clicking between the **አ** and **ት** characters, and then typing **a** produces **ዓት**. In each of the last four cases, the insertion point should end up before the final **ት** character. 6) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.) 7) with a few characters displayed, ⌘-A followed by  typing **t** replaces selected characters with **ት**. 8) typing **at**, then ⌘-A, followed by **a** produces **አ**.
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
-- [ ] Chrome browser Google Docs document (currently known compatibility issue for steps 3 & 5. Steps 1 & 4 will fail initially, but after a few keystrokes, will start to work.)
+- [ ] Chrome browser Google Docs document (currently known compatibility issue for steps 3 & 5; any selection change made using the mouse will not be detected, so subsequent typing uses previous context. Steps 1 & 4 will fail initially, but after a few keystrokes, will start to work.)
 - [ ] Chrome browser Word Online _Note: Not using the Office Extension for Chrome - not sure if that would make a difference_
     1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1, 3, 4 & 5)
     2. [ ] b) Elsewhere in paragraph
@@ -47,7 +47,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Notes app
 - [ ] TextEdit
 - [ ] Terminal (known compatibility issues: Steps 1 & 3 insert an extra leading space if there are no preceding characters. Skip step 4 - mouse doesn't move insertion point in Terminal. Step 5 can be done using left-arrow instead. Skip steps 7 & 8.)
-- [ ] LibreOffice Vanilla (currently known compatibility issue for step 3 and (causing **data loss**) step 5.
+- [ ] LibreOffice Vanilla (currently known compatibility issue for steps 3 & 5; any selection change made using the mouse will not be detected, so subsequent typing uses previous context).
 - [ ] Mail (message body)
 - [ ] MS Word
 - [ ] MS Powerpoint (known compatibility issues - need to investigate more)
