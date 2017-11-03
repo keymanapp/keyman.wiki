@@ -79,7 +79,7 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] Terminal (skip step 4 - mouse doesn't move insertion point in Terminal)
 - [ ] LibreOffice Vanilla (currently known compatibility issue for step 3 and (causing **data loss**) step 5.
 - [ ] Mail (message body)
-- [ ] MS Word
+- [ ] MS Word (compatibility issue with step 1 - under investigation)
 - [ ] MS Powerpoint (known compatibility issues - need to investigate more)
 
 ### Special Google Docs/Word Online Compatibility Issues ###
