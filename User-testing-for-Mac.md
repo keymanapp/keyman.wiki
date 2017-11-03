@@ -23,7 +23,7 @@ These test procedures are to be run before any beta or stable build is published
 
 ## Application Compatibility Tests ##
 ### Amharic ###
-Select the Amharic keyboard. For each of the following applications/contexts, test that 1) typing **ta** produces **ታ**; 2) typing **t**, left-arrow, **a** produces **አት**; 3) typing **tt**, left-arrow, **a** produces **ታት**; 4) typing **tt**, then mouse-clicking between the two **ታ** characters, and then typing **a** produces **ታት**. 5) typing **at**, then mouse-clicking between the **አ** and **ት** characters, and then typing **a** produces **ዓት**. In each of the last four cases, the insertion point should end up before the final **ት** character. 6) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
+Select the Amharic keyboard. For each of the following applications/contexts, test that 1) typing **ta** produces **ታ**; 2) typing **t**, left-arrow, **a** produces **አት**; 3) typing **tt**, left-arrow, **a** produces **ታት**; 4) typing **tt**, then mouse-clicking between the two **ታ** characters, and then typing **a** produces **ታት**. 5) typing **at**, then mouse-clicking between the **አ** and **ት** characters, and then typing **a** produces **ዓት**. In each of the last four cases, the insertion point should end up before the final **ት** character. 6) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.) 7) with a few characters displayed, ⌘-A followed by  typing **t** replaces selected characters with **ት**.
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
 - [ ] Chrome browser Google Docs document (currently known compatibility issue for steps 3 & 5. Steps 1 & 4 will fail initially, but after a few keystrokes, will start to work.)
@@ -35,7 +35,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Safari browser Facebook search control
 - [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
 - [ ] Safari browser Word Online
-    1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1, 3, 4 & 5)
+    1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1, 3, 4, 5, & 7)
     2. [ ] b) Elsewhere in paragraph (occasionally step 4 deletes a preceding character, but I haven't figured out when/why.)
 - [ ] Firefox browser URL bar
 - [ ] Firefox browser Facebook search control
