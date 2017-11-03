@@ -36,7 +36,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
 - [ ] Safari browser Word Online
     1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1, 3, 4 & 5)
-    2. [ ] b) Elsewhere in paragraph
+    2. [ ] b) Elsewhere in paragraph (occasionally step 4 deletes a preceding character, but I haven't figured out when/why.)
 - [ ] Firefox browser URL bar
 - [ ] Firefox browser Facebook search control
 - [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5)
