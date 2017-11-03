@@ -46,7 +46,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Messages app
 - [ ] Notes app
 - [ ] TextEdit
-- [ ] Terminal (known compatibility issues: Steps 1 & 3 insert an extra leading space if there are no preceding characters. Skip step 4 - mouse doesn't move insertion point in Terminal. Step 5 can be done using left-arrow instead.)
+- [ ] Terminal (known compatibility issues: Steps 1 & 3 insert an extra leading space if there are no preceding characters. Skip step 4 - mouse doesn't move insertion point in Terminal. Step 5 can be done using left-arrow instead. Skip step 7.)
 - [ ] LibreOffice Vanilla (currently known compatibility issue for step 3 and (causing **data loss**) step 5.
 - [ ] Mail (message body)
 - [ ] MS Word
