@@ -1,0 +1,1 @@
+This short tutorial will detail procedure that a developer has to follow to compile Keyman and its various parts from the source.
