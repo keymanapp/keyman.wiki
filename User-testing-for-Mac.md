@@ -97,50 +97,12 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
 
+## OSK UI/Functionality Tests ##
+- [ ] Verify behavior of "Always show on-screen keyboard" option
+- [ ] Verify behavior and appearance of On-Screen Keyboard and the menu that toggles it on and off.
+- [ ] With OSK visible, verify that switching keyboards updates the display to show the appropriate layout.
+
 ## Following steps are NOT COMPLETE! ##
-
-### Other??? ###
-
-## Menu Functionality Tests ##
-### Get Started ###
-- [ ] Verify touching **Add a keyboard for your language** pulls up the **Add New Keyboard** menu
-- [ ] Verify touching **Enable Keyman as system-wide keyboard** pulls up accurate instructions.
-- [ ] Verify touching **More info** brings up an accurate version and "Getting Started" page.
-- [ ] Set **Don't show again** to checked, close and re-open Keyman, and verify **Get Started** menu does not appear
-
-Note that the stated version will be inaccurate if run within the Simulator instead of on a physical device.
-
-### Add New Keyboard ###
-This menu is accessed via **Get Started** menu or the globe button on the OSK
-- [ ] On the device, enable internet connectivity
-- [ ] Verify a new keyboard can be downloaded and selected
-- [ ] Return to the text input screen and confirm that it operates correctly.
-- [ ] Without changing selected language, confirm that it can be cleanly deleted via the keyboard's `>` option menu.  
-- [ ] Confirm that EuroLatin2 is selected afterward.
-- [ ] On the device, disable internet connectivity
-- [ ] Attempt to download another keyboard and verify device immediately displays a msg "No internet connection"
-
-### Share ###
-- [ ] Type and verify text can be copied and shared to external app
-
-### Keyman Browser ###
-- [ ] On default page, click on text field and set system keyboard to Keyman
-- [ ] Verify can type with Keyman as system keyboard
-- [ ] Close and reopen Keyman app
-
-### Text Size ###
-- [ ] Verify text can be rescaled from Text Size 16 to 72
-
-### Clear Text ###
-- [ ] Verify text can be cleared
-
-### Info ###
-- [ ] Verify that the Keyman IOS version briefly appears and record the version
-- [ ] Verify that the Info menu options matches that of the **More Info...** option from the **Get Started** menu option.
-
-## Keyboard Tests
-
-- [ ] Confirm all keyboard tests below have been performed in both portrait and landscape modes.
 
 ### **English (Eurolatin2)** in-app
 - [ ] In portrait orientation, verify that the OSK appears and fills the width the bottom of the screen
@@ -168,4 +130,4 @@ Note that at this time, the long press layer keys may not display properly:  ref
 Note that the specified French keyboard lacks a customized keyboard layout for mobile, relying instead upon the default one provided by KeymanWeb.
 
 ## What's New Tests
-- [ ] Refer to the new changes in `ios/history.md` and verify functionality
+- [ ] Refer to the new changes in `mac/history.md` and verify functionality
