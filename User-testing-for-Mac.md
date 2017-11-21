@@ -56,23 +56,23 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 Select the ISIS-Devanagari keyboard. For each of the following applications/contexts, test that 1) typing **jima** produces **जिमा**; 2) typing **ji**, left-arrow, **ma** produces **माजि**; 3) typing **jj**, left-arrow, **i** produces **जिज**; 4) typing **jj**, then mouse-clicking between the two **व** characters, and then typing **i** produces **जिज**. 5) typing **aj**, then mouse-clicking between the **अ** and **ज** characters, and then typing **i** produces **अइज**. In each of the last four cases, the insertion point should end up before the final **ज** character. 6) delete backspaces over a single Unicode character/code point. 7) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
-- [ ] Chrome browser Google Docs document (Steps 1 & 4 will fail initially, but after a few keystrokes, will start to work unless you type too fast.)
+- [ ] Chrome browser Google Docs document (Steps 1 & 4 will fail initially, but after a few keystrokes, will start to work unless you type too fast. Currently known compatibility issue with steps 3 & 5.)
 - [ ] Chrome browser Word Online
-    1. [ ] a) Beginning of paragraph
-    2. [ ] b) Elsewhere in paragraph
+    1. [ ] a) Beginning of paragraph (Currently known compatibility issue with steps 1-4. There are generally lots of issues with Word in the Chrome)
+    2. [ ] b) Elsewhere in paragraph (Step 2 will work, but only if you click left-arrow twice, as the first once makes no visible difference, though it is presumably moving past the "i" character.)
 - [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177))
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
 - [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3 & 4. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
 - [ ] Safari browser Word Online
-    1. [ ] a) Beginning of paragraph
-    2. [ ] b) Elsewhere in paragraph
+    1. [ ] a) Beginning of paragraph (currently known compatibility issues with steps 1-2. Step 1 works if there is following text on the line. So does step 2, but you have to click left-arrow twice.)
+    2. [ ] b) Elsewhere in paragraph (Step 2 will work, but only if you click left-arrow twice, as the first once makes no visible difference, though it is presumably moving past the "i" character.)
 - [ ] Firefox browser URL bar
 - [ ] Firefox browser Facebook search control
 - [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3 & 4)
 - [ ] Firefox browser Word Online
-    1. [ ] a) Beginning of paragraph
-    2. [ ] b) Elsewhere in paragraph
+    1. [ ] a) Beginning of paragraph (currently known compatibility issues with step 2)
+    2. [ ] b) Elsewhere in paragraph (currently known compatibility issues with step 2)
 - [ ] Messages app
 - [ ] Notes app
 - [ ] TextEdit
