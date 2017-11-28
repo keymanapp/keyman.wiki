@@ -31,7 +31,7 @@
 **Type**: String,String  
 **String**: Version number of package in dotted number format. Defaults to "1.0" if missing.  
 **String**: Empty string (for legacy support)  
-**Example**: Version=”1.1”,””
+**Example**: `Version=”1.1”,””`
 
 ### Copyright
 **Type**: String  
