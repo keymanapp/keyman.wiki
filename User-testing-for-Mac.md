@@ -12,6 +12,7 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] Install latest master build (or whatever version is to be tested) of Keyman on the device
 
 ## Basic smoke test ##
+- [ ] Verify that the version displayed in the About box is correct.
 - [ ] On device, turn Wifi off and/or disconnect Ethernet cable
 - [ ] Activate Keyman and select Keyman Configuration from the input methods menu. Click **Download keyboard**
 - [ ] Verify error message "Could not reach Keyman server!" is displayed (This is currently not happening. Bug reported as: https://github.com/keymanapp/keyman/issues/302)
