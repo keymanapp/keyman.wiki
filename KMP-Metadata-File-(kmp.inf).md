@@ -25,30 +25,30 @@
 **Type**: String,String  
 **String**: Package Name  
 **String**: Empty string (for legacy support)  
-**Example**: `Name=”NiDa Khmer”,””`
+**Example**: `Name="NiDa Khmer",""`
 
 ### Version
 **Type**: String,String  
 **String**: Version number of package in dotted number format. Defaults to "1.0" if missing.  
 **String**: Empty string (for legacy support)  
-**Example**: `Version=”1.1”,””`
+**Example**: `Version="1.1",""`
 
 ### Copyright
 **Type**: String  
 **String** Copyright information  
-**Example**: `Copyright=”© 2006 State Library of Victoria”`
+**Example**: `Copyright="© 2006 State Library of Victoria"`
 
 ### Author
 **Type**: String,String  
 **String**: Name  
 **String**: Email address  
-**Example**: `Author=”John Doe”,”mailto:mail@example.com”`
+**Example**: `Author="John Doe","mailto:mail@example.com"`
 
-### Website
+### WebSite
 **Type**: String,String  
 **String**: Description of URL  
 **String**: URL associated with keyboard  
-**Example**: `Website=”Sample Keyboard Home”,”https://samplekeyboard.com”`
+**Example**: `WebSite="Sample Keyboard Home","https://samplekeyboard.com"`
 
 ## [Files]
 ### *i*
