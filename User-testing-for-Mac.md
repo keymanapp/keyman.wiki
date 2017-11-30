@@ -51,7 +51,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] LibreOffice Vanilla (currently known compatibility issue for steps 3 & 5; any selection change made using the mouse will not be detected, so subsequent typing uses previous context).
 - [ ] Mail (message body)
 - [ ] MS Word (compatibility issue with step 1 - under investigation)
-- [ ] MS Powerpoint (known compatibility issues - need to investigate more)
+- [ ] MS Powerpoint
 
 ### ISIS-Devanagari ###
 Select the ISIS-Devanagari keyboard. For each of the following applications/contexts, test that 1) typing **jima** produces **जिमा**; 2) typing **ji**, left-arrow, **ma** produces **माजि**; 3) typing **jj**, left-arrow, **i** produces **जिज**; 4) typing **jj**, then mouse-clicking between the two **व** characters, and then typing **i** produces **जिज**. 5) typing **aj**, then mouse-clicking between the **अ** and **ज** characters, and then typing **i** produces **अइज**. In each of the last four cases, the insertion point should end up before the final **ज** character. 6) delete backspaces over a single Unicode character/code point. 7) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
