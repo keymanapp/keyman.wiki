@@ -64,7 +64,7 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177))
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
-- [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3 & 4. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
+- [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3 & 4. Step 1 will fail initially, but after a few keystrokes, it will start to work unless you type too fast.)
 - [ ] Safari browser Word Online
     1. [ ] a) Beginning of paragraph (currently known compatibility issues with steps 1-2. Step 1 works if there is following text on the line. So does step 2, but you have to click left-arrow twice.)
     2. [ ] b) Elsewhere in paragraph (Step 2 will work, but only if you click left-arrow twice, as the first once makes no visible difference, though it is presumably moving past the "i" character.)
