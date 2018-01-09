@@ -60,7 +60,7 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] Chrome browser Google Docs document (Steps 1, 2 & 4 will fail initially, but after a few keystrokes, will start to work unless you type too fast. Currently known compatibility issue with steps 3 & 5.)
 - [ ] Chrome browser Word Online
     1. [ ] a) Beginning of paragraph (Currently known compatibility issue with steps 1-4. There are generally lots of issues with Word in the Chrome)
-    2. [ ] b) Elsewhere in paragraph (Step 2 will work, but only if you click left-arrow twice, as the first once makes no visible difference, though it is presumably moving past the "i" character.)
+    2. [ ] b) Elsewhere in paragraph (Step 1 works sporadically; seems to depend on speed of typing, surrounding context, and/or random factors, perhaps on the server. May have gotten worse recently as a result of the Meltdown patch. Step 2 will work, but only if you click left-arrow twice, as the first once makes no visible difference, though it is presumably moving past the "i" character.)
 - [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177))
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
