@@ -89,7 +89,7 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] Safari / Word Online document
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
-- [ ] Chrome / Google Docs
+- [ ] Chrome / Google Docs (Step 2 works if selection is made with the mouse, but not if made using the keyboard.)
 - [ ] Chrome / Word Online document
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
