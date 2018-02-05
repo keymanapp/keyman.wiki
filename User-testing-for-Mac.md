@@ -32,7 +32,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
     1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1, 3, 4 & 5)
     2. [ ] b) Elsewhere in paragraph
 - [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177) for steps 3, 4 & 5)
-- [ ] Safari browser URL bar
+- [ ] Safari browser URL bar (issue with steps 7 & 8 under investigation)
 - [ ] Safari browser Facebook search control
 - [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
 - [ ] Safari browser Word Online
