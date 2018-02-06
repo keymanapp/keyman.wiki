@@ -31,10 +31,10 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Chrome browser Word Online _Note: Not using the Office Extension for Chrome - not sure if that would make a difference_
     1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1, 3, 4 & 5)
     2. [ ] b) Elsewhere in paragraph
-- [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177) for steps 3, 4 & 5)
+- [ ] Atom editor - test in Snippet editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177) for steps 3, 4 & 5)
 - [ ] Safari browser URL bar (issue with steps 7 & 8 under investigation)
 - [ ] Safari browser Facebook search control
-- [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5. Step 1 will fail initially, but after a few keystrokes, it will start to work.)
+- [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5. Any typing  involving text replacement, including steps 7 & 8, will fail initially, but after a few normal keystrokes, they will start to work.)
 - [ ] Safari browser Word Online
     1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1, 7 & 8)
     2. [ ] b) Elsewhere in paragraph (occasionally steps 4 & 5 deletes a preceding (space?) character, but I haven't figured out when/why. Step 7 is not relevant. Step 8 fails for the same reason it doesn't work at the beginning of the paragraph.)
@@ -61,10 +61,10 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] Chrome browser Word Online
     1. [ ] a) Beginning of paragraph (Currently known compatibility issue with steps 1-4. There are generally lots of issues with Word in the Chrome)
     2. [ ] b) Elsewhere in paragraph (Step 1 works sporadically; seems to depend on speed of typing, surrounding context, and/or random factors, perhaps on the server. May have gotten worse recently as a result of the Meltdown patch. Step 2 will work, but only if you click left-arrow twice, as the first once makes no visible difference, though it is presumably moving past the "i" character.)
-- [ ] Atom editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177))
+- [ ] Atom editor - test in Snippet editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177) with steps 1-5, though step 1 does occasionally work.)
 - [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
-- [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3 & 4. Steps 1 & 2 will fail initially, but after a few keystrokes, it will start to work unless you type too fast.)
+- [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3 & 4. Steps 1-4 will fail initially, but after a few keystrokes, it will start to work unless you type too fast.)
 - [ ] Safari browser Word Online
     1. [ ] a) Beginning of paragraph (currently known compatibility issues with steps 1-2. Step 1 works if there is following text on the line. So does step 2, but you have to click left-arrow twice.)
     2. [ ] b) Elsewhere in paragraph (Step 2 will work, but only if you click left-arrow twice, as the first once makes no visible difference, though it is presumably moving past the "i" character.)
