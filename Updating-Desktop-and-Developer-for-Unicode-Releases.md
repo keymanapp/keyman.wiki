@@ -3,5 +3,5 @@ For Unicode version `x.y.z`, download the following files from ftp://ftp.unicode
 * Blocks.txt
 * UnicodeData.txt
 
-and commit them at `windows\src\global\inst\data`
+and commit them at `resources/standards-data/unicode-character-database`
 
