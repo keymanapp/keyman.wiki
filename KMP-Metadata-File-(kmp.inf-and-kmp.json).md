@@ -91,10 +91,10 @@ This would then match `kbdkhmr.kmx`, `kbdkhmr.kldml`, `kbdkhmr-1.1.js`
 **Example**: `Version=1.1`
 
 ### RTL
-**Required**: No
-**Type**: Boolean  
-**String**: True (1) if the keyboard is RTL
-**Example**: `Version=1`
+**Required**: No  
+**Type**: Boolean   
+**String**: True (1) if the keyboard is RTL  
+**Example**: `Version=1` 
 
 ### Language*i*
 There is one key for each language that the keyboard supports. `i` is zero-indexed.
