@@ -84,13 +84,13 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] MS Powerpoint (known compatibility issues - need to investigate more)
 
 ### Special Google Docs/Word Online Compatibility Issues ###
-1) Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should be displayed but not be selected. 2) Using the Amharic keyboard, type **tt** (should produce **ትት**); select the second **ት** and type **a**. The selected **ት** should be removed, and the first **ት** should be replaced by **ታ**.
+1) Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should be displayed but not be selected. 2) Using the Amharic keyboard, type **tt** (should produce **ትት**); select the second **ት** and type **a**. The selected **ት** should be removed, and the first **ት** should be replaced by **ታ**. 3) Using the Amharic keyboard, type **ttttt**. Then shift click (with the mouse) right after the second **ት**. Type **a*. The result should be either **ትትአ** or, even better, **ትታ**.
 - [ ] Safari / Google Docs (currently known compatibility issue upon initial activation, but will correct itself after a few keystrokes.)
-- [ ] Safari / Word Online document
+- [ ] Safari / Word Online document (currently known compatibility issue: Step 3 results in ትታትትት)
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
 - [ ] Chrome / Google Docs (Step 2 works if selection is made with the mouse, but not if made using the keyboard.)
-- [ ] Chrome / Word Online document
+- [ ] Chrome / Word Online document (currently known compatibility issue: Step 3 results in ት)
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
 - [ ] Firefox / Google Docs
