@@ -89,11 +89,11 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] Safari / Word Online document (currently known compatibility issues: Step 1 appears to work, but the insertion point disappears and no more typing is possible; a subsequent mouse click or arrow key causes some of the deleted characters to reappear! Step 3 results in ትታትትት)
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph (currently known compatibility issue: Step 2 results in ታት, with the insertion point between the two characters.)
-- [ ] Chrome / Google Docs (Step 2 works if selection is made with the mouse, but not if made using the keyboard.)
+- [ ] Chrome / Google Docs (currently known compatibility issue with step 2: results in ትአ.)
 - [ ] Chrome / Word Online document (currently known compatibility issues: Step 2 deletes both characters, leaving nothing; Step 3 results in ት)
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
-- [ ] Firefox / Google Docs
+- [ ] Firefox / Google Docs (currently known compatibility issue with step 2: results in ትአ.)
 - [ ] Firefox / Word Online document
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
