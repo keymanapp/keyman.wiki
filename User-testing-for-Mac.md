@@ -90,7 +90,7 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph (currently known compatibility issue: Step 2 results in ታት, with the insertion point between the two characters.)
 - [ ] Chrome / Google Docs (Step 2 works if selection is made with the mouse, but not if made using the keyboard.)
-- [ ] Chrome / Word Online document (currently known compatibility issue: Step 3 results in ት)
+- [ ] Chrome / Word Online document (currently known compatibility issues: Step 2 deletes both characters, leaving nothing; Step 3 results in ት)
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
 - [ ] Firefox / Google Docs
