@@ -27,27 +27,27 @@ These test procedures are to be run before any beta or stable build is published
 Select the Amharic keyboard. For each of the following applications/contexts, test that 1) typing **ta** produces **ታ**; 2) typing **t**, left-arrow, **a** produces **አት**; 3) typing **tt**, left-arrow, **a** produces **ታት**; 4) typing **tt**, then mouse-clicking between the two **ታ** characters, and then typing **a** produces **ታት**. 5) typing **at**, then mouse-clicking between the **አ** and **ት** characters, and then typing **a** produces **ዓት**. In each of the last four cases, the insertion point should end up before the final **ት** character. 6) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.) 7) with a few characters displayed, ⌘-A followed by  typing **t** replaces selected characters with **ት**. 8) typing **at**, then ⌘-A, followed by **a** produces **አ**.
 - [ ] Chrome browser URL bar
 - [ ] Chrome browser Facebook search control
-- [ ] Chrome browser Google Docs document (currently known compatibility issue for steps 3 & 5; any selection change made using the mouse will not be detected, so subsequent typing uses previous context. Steps 1 & 4 will fail initially, but after a few keystrokes, will start to work.)
+- [ ] Chrome browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5 because any selection change will cause the context to be reset - Google docs can't report context.)
 - [ ] Chrome browser Word Online _Note: Not using the Office Extension for Chrome - not sure if that would make a difference_
     1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1, 3, 4 & 5)
     2. [ ] b) Elsewhere in paragraph
 - [ ] Atom editor - test in Snippet editor (currently [known compatibility issue](https://github.com/keymanapp/keyman/issues/177) for steps 3, 4 & 5)
-- [ ] Safari browser URL bar (issue with steps 7 & 8 under investigation)
+- [ ] Safari browser URL bar
 - [ ] Safari browser Facebook search control
-- [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5. Any typing  involving text replacement, including steps 7 & 8, will fail initially, but after a few normal keystrokes, they will start to work.)
+- [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5 because any selection change will cause the context to be reset - Google docs can't report context.)
 - [ ] Safari browser Word Online
-    1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1, 7 & 8)
+    1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1 (intermittent, sometimes results in ትታ), 7 & 8)
     2. [ ] b) Elsewhere in paragraph (occasionally steps 4 & 5 deletes a preceding (space?) character, but I haven't figured out when/why. Step 7 is not relevant. Step 8 fails for the same reason it doesn't work at the beginning of the paragraph.)
 - [ ] Firefox browser URL bar
 - [ ] Firefox browser Facebook search control
-- [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5.)
+- [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5 because any selection change will cause the context to be reset - Google docs can't report context.)
 - [ ] Firefox browser Word Online
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
 - [ ] Messages app
 - [ ] Notes app
 - [ ] TextEdit
-- [ ] Terminal (known compatibility issues: Steps 1 & 3 insert an extra leading space if there are no preceding characters. Skip step 4 - mouse doesn't move insertion point in Terminal. Step 5 can be done using left-arrow instead. Skip steps 7 & 8. If the Terminal window has LOTS of text in it, it won't provide any context, which leads to other compatibility problems.)
+- [ ] Terminal (known compatibility issues: Steps 1 & 3 insert an extra leading space if there are no preceding characters. Step 2 results in $ታት. Skip step 4 - mouse doesn't move insertion point in Terminal. Step 5 can be done using left-arrow instead. Skip steps 7 & 8. If the Terminal window has LOTS of text in it, it won't provide any context, which leads to other compatibility problems.)
 - [ ] LibreOffice Vanilla (currently known compatibility issue for steps 3 & 5; any selection change made using the mouse will not be detected, so subsequent typing uses previous context).
 - [ ] Mail (message body)
 - [ ] MS Word
