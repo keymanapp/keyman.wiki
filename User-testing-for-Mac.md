@@ -48,7 +48,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Notes app
 - [ ] TextEdit
 - [ ] Terminal (known compatibility issues: Steps 1 & 3 insert an extra leading space if there are no preceding characters. Step 2 results in $ታት. Skip step 4 - mouse doesn't move insertion point in Terminal. Step 5 can be done using left-arrow instead. Skip steps 7 & 8. If the Terminal window has LOTS of text in it, it won't provide any context, which leads to other compatibility problems.)
-- [ ] LibreOffice Vanilla (currently known compatibility issue for steps 3 & 5; any selection change made using the mouse will not be detected, so subsequent typing uses previous context).
+- [ ] LibreOffice Vanilla (currently known compatibility issue for steps 3, 4 & 5 because any selection change will cause the context to be reset - LibreOffice Vanilla can't report context.).
 - [ ] Mail (message body)
 - [ ] MS Word
 - [ ] MS Powerpoint
@@ -78,7 +78,7 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] Notes app
 - [ ] TextEdit
 - [ ] Terminal (skip step 4 - mouse doesn't move insertion point in Terminal. If the Terminal window has LOTS of text in it, it won't provide any context, which leads to other compatibility problems.)
-- [ ] LibreOffice Vanilla (currently known compatibility issue for step 3 and (causing **data loss**) step 5.
+- [ ] LibreOffice Vanilla (currently known compatibility issue for step 3 and 4 because it can't report context.)
 - [ ] Mail (message body)
 - [ ] MS Word
 - [ ] MS Powerpoint (known compatibility issues - need to investigate more)
