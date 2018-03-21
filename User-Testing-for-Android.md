@@ -112,5 +112,17 @@ This test is run with an external bluetooth keyboard paired to the device
 
 ----
 
+## Ad-hoc Keyboard Distribution Tests
+
+### Legacy distribution (Deprecated in 10.0, removed in 11.0)
+- [ ] Verify legacy `keyman://` protocol and json [distribution](https://help.keyman.com/developer/9.0/guides/distribute/mobile-apps)<br/>
+ Example: [GFF Amharic 7](https://keyman.com/keyboards/gff_amh_7)
+
+### KMP distribution
+- [ ] Verify kmp [distribution](https://help.keyman.com/developer/10.0/guides/distribute/) successfully installs<br/>
+ Example: [Khmer Angkor](https://downloads.keyman.com/keyboards/khmer_angkor/1.0.2/khmer_angkor.kmp)
+
+----
+
 ## What's New Tests
 - [ ] Refer to the new changes in `android/history.md` and verify functionality
