@@ -45,7 +45,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Firefox browser Word Online
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
-- [ ] Messages app
+- [ ] Messages app (compatibility issues with Step 1 if you start with an empty input box. I.e., any sequence that deletes the only character in the editor in an attempt to replace it will leave the editor blank.)
 - [ ] Notes app
 - [ ] TextEdit
 - [ ] Terminal (known compatibility issues: Steps 1 & 3 insert an extra leading space if there are no preceding characters. Step 2 results in $ታት. Skip step 4 - mouse doesn't move insertion point in Terminal. Step 5 can be done using left-arrow instead. Skip steps 7 & 8. If the Terminal window has LOTS of text in it, it won't provide any context, which leads to other compatibility problems.)
