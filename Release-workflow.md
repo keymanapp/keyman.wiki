@@ -40,7 +40,7 @@ The steps to move to beta, then, are:
 8. `git push -u origin alpha`
 9. On GitHub, protect the `beta` branch; subsequent changes will be accepted via PR.
 10. Unfreeze `master` branch
-11. Update VERSION.md with the new version.
+11. Update `VERSION.md`, `windows/src/Defines.mak`, `windows/src/global/delphi/general/KeymanVersion.pas` and `windows/src/global/inc/keymanversion.h` with the new version.
 12. Create a PR for `alpha`, merge it. This starts a n.1 alpha build for master.
 
 # Moving to stable release
