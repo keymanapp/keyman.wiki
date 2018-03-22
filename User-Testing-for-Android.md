@@ -26,7 +26,7 @@ These test procedures are to be run before any beta or stable build is published
 ## Menu Functionality Tests ##
 ### Get Started ###
 - [ ] Verify touching **Add a keyboard for your language** pulls up the **Add New Keyboard** menu
-- [ ] Verify touching **Enable Keyman as system-wide keyboard ** pulls up system dialog for keyboards
+- [ ] Verify touching **Enable Keyman as system-wide keyboard** pulls up system dialog for keyboards
 - [ ] Verify **Set Keyman as default keyboard** can be toggled on/off
 - [ ] Verify touching **More info** brings up the version page and Keyman Help page
 - [ ] Set **Don't show again** to checked, close and re-open Keyman, and verify **Get Started** menu does not appear
@@ -37,6 +37,7 @@ This menu is accessed via **Get Started** menu or the globe button on the OSK
 - [ ] Verify a new keyboard can be downloaded and selected
 - [ ] On the device, disable internet connectivity
 - [ ] Attempt to download another keyboard and verify device immediately displays a msg "No internet connection"
+- [ ] On the device, re-enable internet connectivity
 
 ### Share ###
 - [ ] Type and verify text can be shared to external app
