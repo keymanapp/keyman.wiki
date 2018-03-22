@@ -55,6 +55,6 @@ Ensure that all tests in the selections below are run on each of the following b
     - [ ] If using a touch-based keyboard, ensure that long-press `p` and SHIFT + long-press `g` displays properly and that the subkeys produce the expected output.
   - [ ] If using a touch-based keyboard, temporarily edit the page to exclude `attachType: 'auto'` from the initialization function's parameter object and ensure that KMW no longer activates for any controls on the page.
 
-- [ ] Utilize the `web/samples/keyboard-errors/uncompiled - error test.html` page to ensure the following:
+- [ ] Utilize the `web/testing/keyboard-errors/` page to ensure the following:
   - [ ] Select each 'debugging' keyboard and ensure the appropriate error is displayed.
   - [ ] Ensure that both the "wrong-filename" and "non-parsable" keyboards display immediate errors.
