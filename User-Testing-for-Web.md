@@ -45,7 +45,7 @@ Ensure that all tests in the selections below are run on each of the following b
   - [ ] KMW properly handles input to the controls.
   - [ ] Attempt to add the following keyboards:
     - [ ] By keyboard name:  "spanish".
-    - [ ] By language code:  "khm".  
+    - [ ] By language code:  "km".  
       - [ ] If using a physical keyboard, ensure the key sequence `CTRL ALT B` produces `ឞ`.
       - [ ] If using a touch-based keyboard, use long-press SHIFT and select the ALT CTRL layer.  Click on the `ឞ` key and ensure it outputs properly.
     - [ ] By language name:  "ipa".  Ensure the key sequence `n>` produces `ŋ`, regardless of device.
