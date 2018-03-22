@@ -6,6 +6,8 @@ While we are doing active development on a product, we will have per-commit alph
 
 Before any beta or stable build is published, a user test must be performed according to the documented protocol for the platform. The protocol will be documented on this wiki. Before any PRs are merged into the beta and stable branches, the raw markdown to the most recent protocol checklist should be added as a comment on the PR, with each item ticked off by the tester.
 
+- Windows [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-testing-for-Windows.md)
+- Mac [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-testing-for-Mac.md)
 - Web [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-Testing-for-Web.md)
 - Android [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-Testing-for-Android.md)
 - iOS [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-Testing-for-iOS.md)
