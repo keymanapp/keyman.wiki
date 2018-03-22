@@ -75,7 +75,7 @@ These tests are run in the context of typing in the Keyman app
 - [ ] Verify long-press `1` key works
 - [ ] Verify long-press `0` key works
 - [ ] Verify backspace, space, and enter keys work
-- [ ] Verify *Khmer, Central (NiDA)* keyboard can be added via globe button
+- [ ] Verify *Khmer* -> *NiDA Khmer* keyboard can be added via globe button
 - [ ] Repeat in landscape orientation
 
 #### Non-Latin script Keyboard
