@@ -28,17 +28,19 @@ The steps to move to beta, then, are:
 
    ii.  On the `master` build, increment the major or minor version number, and reset `build_counter`.
 6. ````
-   git checkout -b release-windows-beta-10.0 master
-   git push origin release-windows-beta-10.0
-   git checkout -b windows-alpha master
+   git checkout -b beta master
+   git push -u origin beta
+   git checkout -b alpha master
    ````
-7. Add a note to `windows/history.MD` to reflect the incremented version and commit it to `windows-alpha`. See https://github.com/keymanapp/keyman/wiki/history.MD-format for format.
-8. `git push origin windows-alpha`
-9. On GitHub, protect the `release-windows-beta-10.0` branch; subsequent changes will be accepted via PR.
+7. Add a note to `*/history.MD` to reflect the incremented version and commit it to `alpha`. See https://github.com/keymanapp/keyman/wiki/history.MD-format for format.
+8. `git push -u origin alpha`
+9. On GitHub, protect the `beta` branch; subsequent changes will be accepted via PR.
 10. Unfreeze `master` branch
-11. Create a PR for `windows-alpha`, merge it. This starts a 10.1 alpha build for master.
+11. Create a PR for `alpha`, merge it. This starts a n.1 alpha build for master.
 
 # Moving to stable release
+
+** This needs updating before 10.0 release **
 
 Note: this should never be done with PRs in beta that have not been merged.
 
