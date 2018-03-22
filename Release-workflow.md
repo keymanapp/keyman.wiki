@@ -14,7 +14,9 @@ Before any beta or stable build is published, a user test must be performed acco
 
 At a certain point, we will declare the alpha/nightly build to be approaching stability. At that point, we will fork to a new branch, e.g. `beta`. At the same time, the minor version number on the *master build* will be incremented (or major number if we are doing a major increment), and the build number will be reset on master. Typically no new features will be accepted into the release branch, just bug fixes, but multiple betas may be released. The branch will fork again to `stable-10.0`. After the fork to stable, the beta branch can be deleted, as no further work can be done in beta for that release.
 
-**Note:** For Android, the build counters are handled slightly differently. Given a product version mm.nn.bbbb, we use mmnnbbbb as our build number format. This covers the requirement that all versionCodes on Android differ. Make sure you update build counters appropriately on Master, Beta and Stable when moving between development phases for Android.
+**Note:** For Android, the build counters are handled slightly differently. Given a product version mm.nn.bbbb, we use mmnnbbbb as our build number format. This covers the requirement that all versionCodes on Android differ. Make sure you update build counters appropriately on Master, Beta and Stable when moving between development phases for Android. <-- this no longer seems correct?
+
+**Don't Forget:** The encumbered components also need to go through the same branching to `beta`/`stable-x.x`.
 
 The steps to move to beta, then, are:
 
