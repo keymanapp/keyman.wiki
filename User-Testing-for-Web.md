@@ -40,6 +40,7 @@ Ensure that all tests in the selections below are run on each of the following b
   - [ ] Each 'attached' control functions as expected for the keyboard(s) selected.
   - [ ] KeymanWeb properly attaches to and detaches from each relevant type of control with the page's API-interface controls.
   - [ ] Confirm that the independent-keyboard management API functions correctly.
+  - While we do have automated tests as a first layer of defense for Attachment API issues, the behavior and interactions are complex enough to warrant manual inspection as well.
 
 - [ ] Utilize the `web/samples/compiled.html` sample page to ensure the following:
   - [ ] KMW properly handles input to the controls.
@@ -54,7 +55,10 @@ Ensure that all tests in the selections below are run on each of the following b
     - [ ] If using a touch-based keyboard, use long-press `.` to output `'` and then press `e`.  The two characters should not combine.
     - [ ] If using a touch-based keyboard, ensure that long-press `p` and SHIFT + long-press `g` displays properly and that the subkeys produce the expected output.
   - [ ] If using a touch-based keyboard, temporarily edit the page to exclude `attachType: 'auto'` from the initialization function's parameter object and ensure that KMW no longer activates for any controls on the page.
+  - Automated tests now provide a first layer of defense against all of the key sequence output checks.
+  - It may be possible to additionally automate checks for keyboard requests, though this could destabilize the tests if issues among the test machine, the BrowserStack-based test server, and the Keyman server.
 
 - [ ] Utilize the `web/testing/keyboard-errors/` page to ensure the following:
   - [ ] Select each 'debugging' keyboard and ensure the appropriate error is displayed.
   - [ ] Ensure that both the "wrong-filename" and "non-parsable" keyboards display immediate errors.
+  - This latter point should be possible to automate without too much issue in the future.
