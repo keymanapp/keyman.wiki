@@ -55,6 +55,8 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Mail (message body)
 - [ ] MS Word
 - [ ] MS Powerpoint
+- [ ] Open Office
+- [ ] Adobe InDesign ([compatibility issues](keymanapp/keyman: Issue #782) with steps 1-5.)
 
 ### ISIS-Devanagari ###
 Select the ISIS-Devanagari keyboard. For each of the following applications/contexts, test that 1) typing **jima** produces **जिमा**; 2) typing **ji**, left-arrow, **ma** produces **माजि**; 3) typing **jj**, left-arrow, **i** produces **जिज**; 4) typing **jj**, then mouse-clicking between the two **व** characters, and then typing **i** produces **जिज**. 5) typing **aj**, then mouse-clicking between the **अ** and **ज** characters, and then typing **i** produces **अइज**. In each of the last four cases, the insertion point should end up before the final **ज** character. 6) delete backspaces over a single Unicode character/code point. 7) common keyboard shortcuts for the app work as expected. For example: ⌘-F (typically opens a Find dialog or control); ⌘-O (File Open); ⌘-X (Cut); ⌘-C (Copy); ⌘-V (Paste); ⌘-A (Select All). (Note that in Google Docs, these commands correspond to both a Google-Docs command and a browser command. The "normal" behavior in all three browsers is to activate the Google Docs command, not the browser command, with the exception that ⌘-O in Safari opens Safari's standard macOS Open file dialog.)
@@ -85,6 +87,8 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] Mail (message body)
 - [ ] MS Word
 - [ ] MS Powerpoint (known compatibility issues - need to investigate more)
+- [ ] Open Office
+- [ ] Adobe InDesign ([compatibility issues](keymanapp/keyman: Issue #782) with steps 1-5.)
 
 ### Special Google Docs/Word Online Compatibility Issues ###
 1) Select one or more characters. Using any keyboard, type a single keystroke that is expected to output a single special character (e.g. **t** in Amharic). The resulting character should be displayed but not be selected. 2) Using the Amharic keyboard, type **tt** (should produce **ትት**); select the second **ት** and type **a**. The selected **ት** should be removed, and the first **ት** should be replaced by **ታ**. 3) Using the Amharic keyboard, type **ttttt**. Then shift click (with the mouse) right after the second **ት**. Type **a*. The result should be either **ትትአ** or, even better, **ትታ**.
