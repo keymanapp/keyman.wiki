@@ -19,7 +19,7 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] Close Keyman configuration windows.
 - [ ] On device, re-enable Internet connectivity
 - [ ] Activate Keyman and select Keyman Configuration from the input methods menu. Click **Download keyboard**.
-- [ ] Verify that page displays correctly (should have a **Search by Language** box and a message: **Select a language from the lists above**.
+- [ ] Verify that page displays correctly (should have a **Keyboard Search** box with the prompt: **Enter language or keyboard**.
 - [ ] Search for Amharic. Should see several keyboards, including some by The Ge'ez Frontier Foundation and some by SIL.
 - [ ] Double-click any KMP file (in Finder). Should see a “Do you want the Keyman Input Method to install this Package?“ message. If you click Yes, the package should be installed (or updated) and the configuration window should display, showing that the keyboard(s) in the package are installed and enabled. If you click No, the configuration window should not be displayed (but there is a known issue that the very first time after Keyman loads, if the configuration window has not been shown, it will be displayed even if the user clicks No).
 
