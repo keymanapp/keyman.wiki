@@ -38,7 +38,7 @@ Select the Amharic keyboard. For each of the following applications/contexts, te
 - [ ] Safari browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5 because any selection change will cause the context to be reset - Google docs can't report context.)
 - [ ] Safari browser Word Online
     1. [ ] a) Beginning of paragraph (currently known compatibility issues: steps 1 (intermittent, sometimes results in ትታ), 7 & 8)
-    2. [ ] b) Elsewhere in paragraph (occasionally steps 4 & 5 deletes a preceding (space?) character, but I haven't figured out when/why. Step 7 is not relevant. Step 8 fails for the same reason it doesn't work at the beginning of the paragraph.)
+    2. [ ] b) Elsewhere in paragraph (occasionally steps 4 & 5 deletes a preceding (space?) character, but I haven't figured out when/why. Step 7 is not relevant. Step 8 fails for the same reason it doesn't work at the beginning of the paragraph. There seems to be a certain level of general twitchiness, with extra characters sometimes being displayed - sometimes only briefly - and characters being deleted.)
 - [ ] Firefox browser URL bar
 - [ ] Firefox browser Facebook search control
 - [ ] Firefox browser Google Docs document (currently known compatibility issue for steps 3, 4 & 5 because any selection change will cause the context to be reset - Google docs can't report context.)
