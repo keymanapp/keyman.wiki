@@ -1,4 +1,4 @@
-Each platform (/android /ios /mac /windows /web) has a `history.MD` file in its top level folder that tracks the human-readable change log for that project.
+Each platform (/android /ios /mac /windows /web /linux) has a `history.MD` file in its top level folder that tracks the human-readable change log for that project.
 
 The log will be automatically parsed by various CI tools and also help.keyman.com, so it must be in a machine-readable structure as well. The structure is as follows - newer versions at top.
 
@@ -29,11 +29,12 @@ Example:
   * Added a preference option for those preferring the original location.
 ````
 
-1. The `## major.minor alpha` section exists only once per file, at the top. This section is updated as we work on the current alpha version. We'll probably hide this section when the file is presented on help.keyman.com.
-
-2. When we move to beta, we review and rewrite the `## major.minor alpha` section and change the heading to a `beta` heading which includes a date and a build number.
-
-3. Strict adherence will be enforced by script for anything of version number 10.0 or above, as some of the old history data is incomplete and lost to time.
+1. When we move to beta, we add a new `## major.minor beta` section and like
+```
+## 2018-03-22 10.0.1054.0 beta
+* Initial beta release of Keyman Developer 10
+```
+2. Strict adherence will be enforced by script for anything of version number 10.0 or above, as some of the old history data is incomplete and lost to time.
 
 3. Where possible, issue numbers should be referenced with `#issue` as per the example above, within parentheses.
 
