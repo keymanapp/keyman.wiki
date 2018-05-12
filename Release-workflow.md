@@ -4,7 +4,7 @@ While we are doing active development on a product, we will have per-commit alph
 
 # User Test
 
-Before any beta or stable build is published, a user test must be performed according to the documented protocol for the platform. The protocol will be documented on this wiki. Before any PRs are merged into the beta and stable branches, the raw markdown to the most recent protocol checklist should be added as a comment on the PR, with each item ticked off by the tester.
+Before transitioning to beta or stable phase and announcing, a user test must be performed according to the documented protocol for the platform. The protocol will be documented on this wiki. ~Before any PRs are merged into the beta and stable branches, the raw markdown to the most recent protocol checklist should be added as a comment on the PR, with each item ticked off by the tester.~ GitHub won't let you create a PR involving no changes, so document the testing in a Trello card.
 
 - Windows [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-testing-for-Windows.md)
 - Mac [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-testing-for-Mac.md)
@@ -16,7 +16,18 @@ Before any beta or stable build is published, a user test must be performed acco
 
 At a certain point, we will declare the alpha/nightly build to be approaching stability. At that point, we will fork to a new branch, e.g. `beta`. At the same time, the minor version number on the *master build* will be incremented (or major number if we are doing a major increment), and the build number will be reset on master. Typically no new features will be accepted into the release branch, just bug fixes, but multiple betas may be released. The branch will fork again to `stable-10.0`. After the fork to stable, the beta branch can be deleted, as no further work can be done in beta for that release.
 
-**Note:** For Android, the build counters are handled slightly differently. Given a product version mm.nn.bbbb, we use mmnnbbbb as our build number format. This covers the requirement that all versionCodes on Android differ. Make sure you update build counters appropriately on Master, Beta and Stable when moving between development phases for Android. <-- this no longer seems correct?
+#### Notes for Android ####
+**Note:** The build counters are handled slightly differently given a product version mm.nn.bbbb (major.minor.build counter). The unique Nightly/Beta/Stable build number are used for the `versionCodes` in the Google Play store to distinguish builds. Make sure you adjust the CI `Build number` and `Build counters` appropriately (in this order):
+1. [Beta](https://build.palaso.org/admin/editBuild.html?id=buildType:KeymanAndroid_Beta)
+    * build number: update the major version
+    * build counter: manually set to next value of the current nightly build counter
+2. [Master](https://build.palaso.org/admin/editBuild.html?id=buildType:KeymanAndroid_Build)
+    * build number: new major version.0.%build.counter%
+    * build counter: Reset to 1
+3. [Nightly](https://build.palaso.org/admin/editBuild.html?id=buildType:KeymanAndroid_NightlyAlpha)
+    * build number: no change
+    * build counter: Increment to the nearest 2000. This reserves enough beta/stable builds.
+    * In the Google Play Store console, deactivate the list of closed-alpha testers, leaving only the `Placeholder` list. This way, Beta testers will not be served alpha versions during the beta phase.
 
 **Don't Forget:** The encumbered components also need to go through the same branching to `beta`/`stable-x.x`.
 
