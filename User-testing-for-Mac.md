@@ -105,10 +105,21 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
 
+### Optional test of Crashlytics error reporting ###
+1. In Keyman, turn on verbose logging.
+2. Optionally, in Console filter all messages from the **Keyman** process having the text **Crashlytics**
+3. Select a keyboard called **EnglishSpanish** (you could get this from Tom or just create one. Doesn't matter what it does as long as it's named that).
+4. Open an editable file in Xcode.
+5. Type **Crashlytics force now**
+- [ ] With each keystroke, Console messages should indicate that the character is being added to the Easter egg string.
+- [ ] When the final **w** is typed, a Console message should indicate: **Forcing crash now!**
+- [ ] After some delay (you may have to forcibly shut down and restart Keyman or even restart the computer), the new crash should appear in the console on Fabric.io.
+ 
 ## OSK UI/Functionality Tests ##
 - [ ] Verify behavior of "Always show on-screen keyboard" option
 - [ ] Verify behavior and appearance of On-Screen Keyboard and the menu that toggles it on and off.
 - [ ] With OSK visible, verify that switching keyboards updates the display to show the appropriate layout.
+- [ ] Verify that switching to system keyboard or other IM turns off Keyman OSK.
 
 ## What's New Tests
 - [ ] Refer to the new changes in `mac/history.md` and verify functionality
