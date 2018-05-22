@@ -105,8 +105,8 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
     1. [ ] a) Beginning of paragraph
     2. [ ] b) Elsewhere in paragraph
 
-### Optional test of Crashlytics error reporting ###
-## Keyman IM ##
+## Optional test of Crashlytics error reporting ##
+### Keyman IM ###
 1. In Keyman, turn on verbose logging.
 2. Optionally, in Console filter all messages from the **Keyman** process having the text **Crashlytics**
 3. Select a keyboard called **EnglishSpanish** (you could get this from Tom or just create one. Doesn't matter what it does as long as it's named that).
@@ -116,7 +116,7 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
 - [ ] When the final **w** is typed, a Console message should indicate: **Forcing crash now!**
 - [ ] After some delay (you may have to forcibly shut down and restart Keyman or even restart the computer), the new crash should appear in the console on Fabric.io.
 
-## Keyman Engine ##
+### Keyman Engine ###
 1. In Keyman, select a keyboard called **EnglishSpanish** (you could get this from Tom or just create one. Doesn't matter what it does as long as it's named that).
 2. Turn on verbose logging. (If it's already on, you'll have to explicitly turn it off and back on.)
 2. Optionally, in Console filter all messages from the **Keyman** process having the text **Crashlytics - KME:**
