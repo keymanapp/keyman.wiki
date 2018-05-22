@@ -106,12 +106,23 @@ Select the ISIS-Devanagari keyboard. For each of the following applications/cont
     2. [ ] b) Elsewhere in paragraph
 
 ### Optional test of Crashlytics error reporting ###
+## Keyman IM ##
 1. In Keyman, turn on verbose logging.
 2. Optionally, in Console filter all messages from the **Keyman** process having the text **Crashlytics**
 3. Select a keyboard called **EnglishSpanish** (you could get this from Tom or just create one. Doesn't matter what it does as long as it's named that).
 4. Open an editable file in Xcode.
 5. Type **Crashlytics force now**
 - [ ] With each keystroke, Console messages should indicate that the character is being added to the Easter egg string.
+- [ ] When the final **w** is typed, a Console message should indicate: **Forcing crash now!**
+- [ ] After some delay (you may have to forcibly shut down and restart Keyman or even restart the computer), the new crash should appear in the console on Fabric.io.
+
+## Keyman Engine ##
+1. In Keyman, select a keyboard called **EnglishSpanish** (you could get this from Tom or just create one. Doesn't matter what it does as long as it's named that).
+2. Turn on verbose logging. (If it's already on, you'll have to explicitly turn it off and back on.)
+2. Optionally, in Console filter all messages from the **Keyman** process having the text **Crashlytics - KME:**
+4. Open any app where you can type (into a blank document or whatever).
+5. Type **Cr@shlyt!cs crash#KME**
+- [ ] With each keystroke, Console messages should indicate that the character is being added to KME's Easter egg string.
 - [ ] When the final **w** is typed, a Console message should indicate: **Forcing crash now!**
 - [ ] After some delay (you may have to forcibly shut down and restart Keyman or even restart the computer), the new crash should appear in the console on Fabric.io.
  
