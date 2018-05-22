@@ -6,27 +6,31 @@ The log will be automatically parsed by various CI tools and also help.keyman.co
 # Project Name Version History
 
 ## major.minor alpha
-* release note (#issue)
+* release note (#pull)
 
 ## yyyy-mm-dd major.minor.build tier
-* release note (#issue)
+* release note (#pull)
 ````
 
 Example:
 
 ````
-# Keyman for iOS Version History
+# Keyman Desktop Version History
+
+## 2018-04-16 10.0.1091.0 beta
+* Fixes Ctrl+Alt simulation regression (#835)
+
+## 2018-05-11 10.0.1090.0 beta
+* No changes in Keyman Desktop
 
 ## 10.0 alpha
-* Tweaked the Facebook SDK to avoid fooing the bar (#45)
+* Keyman Desktop moved to open source (#121)
+* Support for custom BCP 47 language codes: you can now associate a keyboard with any valid language code in Windows 8 and later
 
-## 2017-08-11 2.8.123 stable
-* No changes, just published latest beta as stable
-
-## 2017-08-11 2.8.120 beta
-### New Features
-* Moved the icon left by one pixel (#22)
-  * Added a preference option for those preferring the original location.
+## 9.0.522 stable
+* Keyboard hotkey toggles are not working in 9.0 (I5086)
+* Improve compatibility with Firefox 42 and Internet Explorer 11 (I4933)
+* Fix hang when closing Keyman if Windows compatibility flag is incorrectly set (I5018)
 ````
 
 1. When we move to beta, we add a new `## major.minor beta` section and like
@@ -36,7 +40,7 @@ Example:
 ```
 2. Strict adherence will be enforced by script for anything of version number 10.0 or above, as some of the old history data is incomplete and lost to time.
 
-3. Where possible, issue numbers should be referenced with `#issue` as per the example above, within parentheses.
+3. Where possible, pull request numbers should be referenced with `#pull` as per the example above, within parentheses. When multiple pull requests are fixing an issue, just separate them with commas.
 
 4. Newer releases go further up in the file.
 
