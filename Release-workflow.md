@@ -56,14 +56,13 @@ The steps to move to beta, then, are:
 
 # Moving to stable release
 
-** This needs updating before 10.0 release **
-
 Note: this should never be done with PRs in beta that have not been merged.
 
 1. Freeze the beta branch
-2. In TeamCity, update `build_counter` on the *stable build* to be one higher than the current *beta build*.
+2. In TeamCity, update `build_counter` on the *stable build* to be higher than the current *beta build*, for all projects. We are moving up to the next round number, e.g. instead of 167 we go to 200. This is for mnemonic purposes only.
 3. ````
-   git checkout -b release-windows-stable-10.0 release-windows-beta-10.0
-   git push origin release-windows-stable-10.0
+   git checkout -b stable-10.0 beta
+   git push origin stable-10.0
    ````
-4. Done (well, apart from all the website work around it)
+4. Protect the branch in GitHub
+
