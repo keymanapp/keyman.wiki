@@ -1,4 +1,3 @@
-/*
 # Keyman Keyboard Processor API
 
 ## Requirements
@@ -821,4 +820,3 @@ km_kbp_status km_kbp_process_event(km_kbp_state *state,
 } // extern "C"
 #endif
 /*```
-*/
