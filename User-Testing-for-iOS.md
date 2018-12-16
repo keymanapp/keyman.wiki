@@ -85,8 +85,6 @@ Note that the shown EuroLatin2 is a highly customized keyboard explicitly design
 - [ ] From the French `>` menu, follow the "Help link" and ensure it connects properly to help.keyman.com.
 - [ ] Returning to the app, delete the **French: French** keyboard.
 
-Note that at this time, the long press layer keys may not display properly:  reference https://github.com/keymanapp/keyman/issues/238 for details.
-
 Note that the specified French keyboard lacks a customized keyboard layout for mobile, relying instead upon the default one provided by KeymanWeb.
 
 ## What's New Tests
