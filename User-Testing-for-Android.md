@@ -7,7 +7,7 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] Verify `android/history.md` contains all the current changes
 
 ## Gather Assets for Testing ##
-- [ ] Record device's Android version (between 4.0.3 Icecream Sandwich and 7.1 Nougat)
+- [ ] Record device's Android version (between 4.0.3 Icecream Sandwich and up)
 - [ ] External bluetooth keyboard that's paired with the Android device
 
 ## Setup Steps ##
@@ -46,8 +46,6 @@ This menu is accessed via **Get Started** menu or the globe button on the OSK
 - [ ] On default page, click on text field and set system keyboard to Keyman
 - [ ] Verify can type with Keyman as system keyboard
 - [ ] Close and reopen Keyman app
-
-note: there's currently issue [#231](https://github.com/keymanapp/keyman/issues/231) where the globe button doesn't work when exiting the browser
 
 ### Text Size ###
 - [ ] Verify text can be rescaled from Text Size 16 to 72
