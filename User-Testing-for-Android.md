@@ -64,7 +64,7 @@ This menu is accessed via **Get Started** menu or the globe button on the OSK
 ### In-app Keyboards
 These tests are run in the context of typing in the Keyman app
 
-#### English(Eurolatin2)
+#### English(EuroLatin SIL)
 - [ ] In portrait orientation, verify OSK is visible and fills the width the bottom of the screen
 - [ ] Verify long-press `q` key works
 - [ ] Verify long-press `p` key works
@@ -73,7 +73,7 @@ These tests are run in the context of typing in the Keyman app
 - [ ] Verify long-press `1` key works
 - [ ] Verify long-press `0` key works
 - [ ] Verify backspace, space, and enter keys work
-- [ ] Verify *Khmer* -> *NiDA Khmer* keyboard can be added via globe button
+- [ ] Verify *Khmer* -> *Khmer Angkor* keyboard can be added via globe button
 - [ ] Repeat in landscape orientation
 
 #### Non-Latin script Keyboard
@@ -84,7 +84,7 @@ These tests are run in the context of typing in the Keyman app
 ### System Keyboards
 These tests are run with Keyman selected as a system keyboard, and in the context of typing in an external app (like Google Keep)
 
-#### English(Eurolatin2)
+#### English(EuroLatin SIL)
 - [ ] In portrait orientation, verify OSK is visible and fills the width the bottom of the screen
 - [ ] Verify long-press `q` key works
 - [ ] Verify long-press `p` key works
@@ -96,15 +96,24 @@ These tests are run with Keyman selected as a system keyboard, and in the contex
 - [ ] Verify a random non-Latin script keyboard can be added via globe button
 - [ ] Repeat in landscape orientation
 
+#### "Close Keyman" and Switch to next system keyboard
+This tests the "CLOSE KEYMAN" button that's only available when Keyman is a system keyboard.
+- [ ] Click the globe button
+- [ ] Verify the bottom left of the Keyboards picker has a button "CLOSE KEYMAN"
+- [ ] Click the "CLOSE KEYMAN" button
+- [ ] Verify the Keyman system keyboard is closed
+- [ ] Display the OSK and verify the next system keyboard is enabled (e.g Google Gboard)
+
 #### External (Bluetooth) keyboard
 This test is run with an external bluetooth keyboard paired to the device
-- [ ] Start with English(Eurolatin2) as the selected keyboard
+- [ ] Start with English(EuroLatin SIL) as the selected keyboard
 - [ ] Verify OSK is not visible
 - [ ] Verify can type with numbers, letters, and punctuation
 - [ ] Verify `caps lock` has no effect when typing
 - [ ] Verify long-press on a character repeats that character
 - [ ] Verify `tab` toggles to next field
 - [ ] Verify `enter` adds a newline
+- [ ] Verify `backspace` removes a character
 - [ ] Verify `ctrl` + `tab` brings up the menu to add new keyboard
 - [ ] Select a non-Latin keyboard
 - [ ] Resume typing and verify new script appears
@@ -112,10 +121,6 @@ This test is run with an external bluetooth keyboard paired to the device
 ----
 
 ## Ad-hoc Keyboard Distribution Tests
-
-### Legacy distribution (Deprecated in 10.0, removed in 11.0)
-- [ ] Verify legacy `keyman://` protocol and json [distribution](https://help.keyman.com/developer/9.0/guides/distribute/mobile-apps)<br/>
- Example: [GFF Amharic 7](https://keyman.com/keyboards/gff_amh_7)
 
 ### KMP distribution
 - [ ] Verify kmp [distribution](https://help.keyman.com/developer/10.0/guides/distribute/) successfully installs<br/>
