@@ -1,5 +1,7 @@
 `kmp.inf` is based on the [INI format](https://en.wikipedia.org/wiki/INI_file).
 
+NOTE: Replaced by https://help.keyman.com/developer/11.0/reference/file-types/metadata
+
 `kmp.json` is a parallel format but in a more easily parseable JSON format. ([Schema](https://api.keyman.com/schemas/package.json))
 
 # Fields
