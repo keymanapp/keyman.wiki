@@ -8,6 +8,7 @@ Before transitioning to beta or stable phase and announcing, a user test must be
 
 - Windows [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-testing-for-Windows.md)
 - Mac [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-testing-for-Mac.md)
+- Linux [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-Testing-for-Linux.md)
 - Web [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-Testing-for-Web.md)
 - Android [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-Testing-for-Android.md)
 - iOS [checklist](https://raw.githubusercontent.com/wiki/keymanapp/keyman/User-Testing-for-iOS.md)
