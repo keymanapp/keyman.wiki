@@ -34,9 +34,8 @@ sudo apt-get install keyman onboard
     - [ ] Search for the language for the new keyboard under "Other"
     - [ ] Click "Add"
     - [ ] Verify the language tag for the current keyboard appears on the top right of the screen (`"en"` for English")
-    - [ ] Click Windows-spacebar to switch keyboards
-    - [ ] Start a text editor (gedit)
-    - [ ] Verify that the newly installed keyboard can type in the text editor
+- [ ] Click Windows-spacebar to switch to the newly installed keyboard
+- [ ] In a text editor (gedit), verify that the newly installed keyboard can type
 
 ## Install a package from disk
 - [ ] From the "Keyman Configuration" panel, click "Install"
@@ -44,5 +43,24 @@ sudo apt-get install keyman onboard
 - [ ] If the package includes a readme file, verify that it appears in the install window
 - [ ] If the package includes a welcome file, verify that it appears after installation
 - [ ] Add the keyboard to IBus (follow steps above)
-- [ ] Start a text editor (gedit)
-- [ ] Verify that the newly installed keyboard can type in the text editor
+- [ ] Click Windows-spacebar to switch to the newly installed keyboard
+- [ ] In a text editor, verify that the newly installed keyboard can type
+
+## About keyboard
+- [ ] From the "Keyman Configuration" panel, select a keyboard and click "About"
+- [ ] Verify package and keyboard information is displayed
+
+## Keyboard help
+- [ ] From the "Keyman Configuration" panel, select a keyboard and click "Help"
+- [ ] If the package includes a welcome file, verify that it appears
+
+## On Screen Keyboard tests
+- [ ] From the launcher, start "onboard"
+- [ ] Verify the OSK for the current keyboard appears at the bottom of the screen
+- [ ] Click Windows-spacebar to switch to another keyboard
+- [ ] Verify the OSK switches to match the current keyboard
+- [ ] In a text editor, verify clicking on an OSK key produces expected output
+
+# What's New Tests
+- [ ] Refer to the new changes in `linux/history.md` and verify functionality
+
