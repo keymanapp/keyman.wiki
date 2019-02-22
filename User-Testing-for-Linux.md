@@ -61,6 +61,10 @@ sudo apt-get install keyman onboard
 - [ ] Verify the OSK switches to match the current keyboard
 - [ ] In a text editor, verify clicking on an OSK key produces expected output
 
-# What's New Tests
+## On Screen Keyboard configuration
+- [ ] From the launcher, start "onboard settings"
+- [ ] Verify the "Onboard Preferences" panel appears
+
+## What's New Tests
 - [ ] Refer to the new changes in `linux/history.md` and verify functionality
 
