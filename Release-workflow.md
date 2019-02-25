@@ -41,8 +41,8 @@ The steps to move to beta, then, are:
 5. In TeamCity:
 
    i.  Update `build_counter` on the *beta build* to be one higher than the current *master build*.
-
-   ii.  On the `master` build, increment the major or minor version number, and reset `build_counter`.
+   ii. Update the TeamCity variables `keyman.major.version.beta` and `keyman.major.version.alpha`.
+   iii.  On the `master` build, reset `build_counter`.
 6. ````
    git checkout -b beta master
    git push -u origin beta
