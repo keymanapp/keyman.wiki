@@ -39,10 +39,9 @@ The steps to move to beta, then, are:
 3. Freeze `master` branch so no one pushes to it (freeze can be either through technology or by communicating this to the team).
 4. Run the user test protocol against the `master` branch.
 5. In TeamCity:
-
-   i.  Update `build_counter` on the *beta build* to be one higher than the current *master build*.
-   ii. Update the TeamCity variables `keyman.major.version.beta` and `keyman.major.version.alpha`.
-   iii.  On the `master` build, reset `build_counter`.
+   1. Update `build_counter` on the *beta build* to be one higher than the current *master build*.
+   2. Update the TeamCity variables `keyman.major.version.beta` and `keyman.major.version.alpha`.
+   3. On the `master` build, reset `build_counter`.
 6. ````
    git checkout -b beta master
    git push -u origin beta
