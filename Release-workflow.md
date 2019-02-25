@@ -61,6 +61,7 @@ Note: this should never be done with PRs in beta that have not been merged.
 
 1. Freeze the beta branch
 2. In TeamCity, update `build_counter` on the *stable build* to be higher than the current *beta build*, for all projects. We are moving up to the next round number, e.g. instead of 167 we go to 200. This is for mnemonic purposes only.
+3. Update the teamcity variable `keyman.major.version.stable`
 3. ````
    git checkout -b stable-10.0 beta
    git push origin stable-10.0
