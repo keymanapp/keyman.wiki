@@ -28,7 +28,7 @@ sudo apt-get install keyman onboard
 - [ ] If the package includes a readme file, verify that it appears in the install window
 - [ ] If the package includes a welcome file, verify that it appears after installation
 - [ ] Verify the new keyboard appears in "Keyman Configuration"
-- [ ] Add the keyboard to IBus
+- [ ] Add the keyboard to GNOME
     - [ ] From Ubuntu, start "Settings" --> "Region & Language"
     - [ ] In "Input Sources", click "+" to add input source
     - [ ] Search for the language for the new keyboard under "Other"
@@ -42,7 +42,7 @@ sudo apt-get install keyman onboard
 - [ ] Browse to a local .kmp file on disk and click "Open" to install it
 - [ ] If the package includes a readme file, verify that it appears in the install window
 - [ ] If the package includes a welcome file, verify that it appears after installation
-- [ ] Add the keyboard to IBus (follow steps above)
+- [ ] Add the keyboard to GNOME (follow steps above)
 - [ ] Click Windows-spacebar to switch to the newly installed keyboard
 - [ ] In a text editor, verify that the newly installed keyboard can type
 
@@ -52,12 +52,14 @@ sudo apt-get install keyman onboard
 
 ## Keyboard help
 - [ ] From the "Keyman Configuration" panel, select a keyboard and click "Help"
-- [ ] If the package includes a welcome file, verify that it appears
+- [ ] If the package does not include a welcome file verify that the "Help" button is disabled
+- [ ] If the package includes a welcome file, verify that it appears.
 
 ## On Screen Keyboard tests
 - [ ] From the launcher, start "onboard"
 - [ ] Verify the OSK for the current keyboard appears at the bottom of the screen
-- [ ] Click Windows-spacebar to switch to another keyboard
+- [ ] Verify that the default OSK (en-US) is shown if the current keyboard doesn't have one
+- [ ] Click Windows-spacebar to switch to another keyboard than has an OSK
 - [ ] Verify the OSK switches to match the current keyboard
 - [ ] In a text editor, verify clicking on an OSK key produces expected output
 
