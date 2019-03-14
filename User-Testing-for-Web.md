@@ -55,7 +55,7 @@ Ensure that all tests in the selections below are run on a representative set of
     - [ ] If using a touch-based keyboard, use long-press `.` to output `'` and then press `e`.  The two characters should not combine.
     - [ ] If using a touch-based keyboard, ensure that long-press `p` and SHIFT + long-press `g` displays properly and that the subkeys produce the expected output.
   - [ ] If using a touch-based keyboard, temporarily edit the page to exclude `attachType: 'auto'` from the initialization function's parameter object and ensure that KMW no longer activates for any controls on the page.
-  - [ ] If using a touch-based keyboard, add the following keyboard:  "sil_cameroon_qwerty"
+  - [ ] If using a touch-based keyboard, add the following keyboard by name:  "sil_cameroon_qwerty"
     - [ ] Ensure the top two rows of the symbol layer work correctly.
     - [ ] Ensure that the tri-color key (on both 'default' and 'shift' layers) changes layer appropriately and that keys pressed automatically transition back to the default layer.
     - [ ] Test that a subkey on the 'default' and on the 'shift' layers output the expected character.
