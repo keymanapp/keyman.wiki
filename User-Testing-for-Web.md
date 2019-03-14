@@ -12,7 +12,7 @@ Remember that KeymanWeb is embedded into the iOS and Android apps, thus we need 
 
 ## Testing Platforms
 
-Ensure that all tests in the selections below are run on each of the following browsers and setups:
+Ensure that all tests in the selections below are run on a representative set of the following browsers and setups:
 
 - [ ] Windows / Internet Explorer (v11+, as earlier versions do not support MutationObservers)
   - [ ] Testing with v10 may be worth it for the second and third page below; the first page will not be supported.
@@ -57,6 +57,10 @@ Ensure that all tests in the selections below are run on each of the following b
   - [ ] If using a touch-based keyboard, temporarily edit the page to exclude `attachType: 'auto'` from the initialization function's parameter object and ensure that KMW no longer activates for any controls on the page.
   - Automated tests now provide a first layer of defense against all of the key sequence output checks.
   - It may be possible to additionally automate checks for keyboard requests, though this could destabilize the tests if issues among the test machine, the BrowserStack-based test server, and the Keyman server.
+- [ ] If using a touch-based keyboard, add the following keyboard:  "sil_cameroon_qwerty"
+  - [ ] Ensure the top two rows of the symbol layer work correctly.
+  - [ ] Ensure that the tri-color key (on both 'default' and 'shift' layers) changes layer appropriately and that keys pressed automatically transition back to the default layer.
+  - [ ] Test that a subkey on the 'default' and on the 'shift' layers output the expected character.
 
 - [ ] Utilize the `web/testing/keyboard-errors/` page to ensure the following:
   - [ ] Select each 'debugging' keyboard and ensure the appropriate error is displayed.
