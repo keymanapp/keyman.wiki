@@ -54,6 +54,9 @@ The steps to move to beta, then, are:
 11. Update `VERSION.md`, `windows/src/Defines.mak`, `windows/src/global/delphi/general/KeymanVersion.pas` and `windows/src/global/inc/keymanversion.h` with the new version.
 12. Create a PR for `alpha`, merge it. This starts a n.1 alpha build for master.
 
+#### Notes for Linux ####
+Make sure the environment variable `TIER` is correctly set on the build agent. (Refer to PR [#1670](https://github.com/keymanapp/keyman/pull/1670) )
+
 # Moving to stable release
 
 Note: this should never be done with PRs in beta that have not been merged.
