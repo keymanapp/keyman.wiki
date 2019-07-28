@@ -30,10 +30,20 @@ At this time, Keyman for iOS does not support external keyboard input.
 - [ ] Verify touching **More info** brings up an accurate version and "Getting Started" page.
 - [ ] Set **Don't show again** to checked, close and re-open Keyman, and verify **Get Started** menu does not appear
 
+### Settings ###
+- [ ] Installed Languages ... Add Language
+- [ ] Select an installed language ... Add (another) Keyboard
+- [ ] Select an installed language ... Dictionary
+- [ ] Turn on/off 'Enable Predictions' and validate each
+- [ ] Turn on/off 'Enable Corrections' and validate each
+- [ ] Validate that when both predictions and corrections are off, banner is not visible
+- [ ] Add/Remove dictionaries - validate
+- [ ] If multiple dictionaries are available, test swapping between them
+
 Note that the stated version will be inaccurate if run within the Simulator instead of on a physical device.
 
 ### Add New Keyboard ###
-This menu is accessed via **Get Started** menu or the globe button on the OSK
+This menu is accessed via **Get Started** menu or **Settings** menu
 - [ ] On the device, enable internet connectivity
 - [ ] Verify a new keyboard can be downloaded and selected
 - [ ] Return to the text input screen and confirm that it operates correctly.
@@ -86,6 +96,9 @@ Note that the shown EuroLatin2 is a highly customized keyboard explicitly design
 - [ ] Returning to the app, delete the **French: French** keyboard.
 
 Note that the specified French keyboard lacks a customized keyboard layout for mobile, relying instead upon the default one provided by KeymanWeb.
+
+### Predictive Text
+- [ ] **TODO**
 
 ## What's New Tests
 - [ ] Refer to the new changes in `ios/history.md` and verify functionality
