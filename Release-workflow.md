@@ -4,7 +4,11 @@ While we are doing active development on a product, we will have per-commit alph
 
 # User Test
 
-Before transitioning to beta or stable phase and announcing, a user test must be performed according to the documented protocol for the platform. The protocol will be documented on this wiki. ~Before any PRs are merged into the beta and stable branches, the raw markdown to the most recent protocol checklist should be added as a comment on the PR, with each item ticked off by the tester.~ GitHub won't let you create a PR involving no changes, so document the testing in a Trello card.
+Before transitioning to beta or stable phase and announcing, a user test must be performed according to the documented protocol for the platform. The protocol will be documented on this wiki.
+
+Copy the checklist into an issue before starting the transition. When creating PRs that target beta, add the checklist as a comment to the PR. Each item should ideally be checked off by the tester before beta is started or the PR is merged.
+
+When going into beta, make sure that the checklist in the Wiki is updated to reflect recent feature changes.
 
 - Windows [checklist](User-testing-for-Windows)
 - Mac [checklist](User-testing-for-Mac)
