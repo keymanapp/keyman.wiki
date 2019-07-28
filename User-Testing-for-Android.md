@@ -7,11 +7,11 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] Verify `android/history.md` contains all the current changes
 
 ## Gather Assets for Testing ##
-- [ ] Record device's Android version (between 4.0.3 Icecream Sandwich and up)
+- [ ] Physical Android phone (record device's Android -- version 4.4 KitKat or later)
 - [ ] External bluetooth keyboard that's paired with the Android device
 
 ## Setup Steps ##
-- [ ] Uninstall previous version of Keyman on the device
+- [ ] Uninstall previous version of Keyman on the device (don't forget to reset user settings for the app; in Android Pie: Settings>Storage>Other apps>Keyman>Clear Storage)
 - [ ] Install test build APK
 - [ ] On device, disable internet connectivity
 - [ ] Start Keyman and select **Add a keyboard for your language**
@@ -32,12 +32,22 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] Set **Don't show again** to checked, close and re-open Keyman, and verify **Get Started** menu does not appear
 
 ### Add New Keyboard ###
-This menu is accessed via **Get Started** menu or the globe button on the OSK
+This menu is accessed via **Get Started** menu or the Settings button on the OSK
 - [ ] On the device, enable internet connectivity
 - [ ] Verify a new keyboard can be downloaded and selected
 - [ ] On the device, disable internet connectivity
 - [ ] Attempt to download another keyboard and verify device immediately displays a msg "No internet connection"
 - [ ] On the device, re-enable internet connectivity
+
+### Settings ###
+- [ ] Installed Languages ... Add Language
+- [ ] Select an installed language ... Add (another) Keyboard
+- [ ] Select an installed language ... Dictionary
+- [ ] Turn on/off 'Enable Predictions' and validate each
+- [ ] Turn on/off 'Enable Corrections' and validate each
+- [ ] Validate that when both predictions and corrections are off, banner is not visible
+- [ ] Add/Remove dictionaries - validate
+- [ ] If multiple dictionaries are available, test swapping between them
 
 ### Share ###
 - [ ] Type and verify text can be shared to external app
@@ -73,7 +83,7 @@ These tests are run in the context of typing in the Keyman app
 - [ ] Verify long-press `1` key works
 - [ ] Verify long-press `0` key works
 - [ ] Verify backspace, space, and enter keys work
-- [ ] Verify *Khmer* -> *Khmer Angkor* keyboard can be added via globe button
+- [ ] Verify *Khmer* -> *Khmer Angkor* keyboard can be added via Settings menu
 - [ ] Repeat in landscape orientation
 
 #### Non-Latin script Keyboard
@@ -123,6 +133,7 @@ This test is run with an external bluetooth keyboard paired to the device
 ## Ad-hoc Keyboard Distribution Tests
 
 ### KMP distribution
+- [ ] Reset app settings (in Android Pie: Settings>Storage>Other apps>Keyman>Clear Storage)
 - [ ] Verify kmp [distribution](https://help.keyman.com/developer/10.0/guides/distribute/) successfully installs<br/>
  Example: [Khmer Angkor](https://downloads.keyman.com/keyboards/khmer_angkor/1.0.2/khmer_angkor.kmp)
 
