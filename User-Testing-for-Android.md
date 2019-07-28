@@ -29,7 +29,7 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] Verify touching **Enable Keyman as system-wide keyboard** pulls up system dialog for keyboards
 - [ ] Verify **Set Keyman as default keyboard** can be toggled on/off
 - [ ] Verify touching **More info** brings up the version page and Keyman Help page
-- [ ] Set **Don't show again** to checked, close and re-open Keyman, and verify **Get Started** menu does not appear
+- [ ] Clear **Show 'Get Started' on startup** checkbox, close and re-open Keyman, and verify **Get Started** menu does not appear
 
 ### Add New Keyboard ###
 This menu is accessed via **Get Started** menu or the Settings button on the OSK
