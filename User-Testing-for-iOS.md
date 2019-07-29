@@ -47,10 +47,8 @@ This menu is accessed via **Get Started** menu or **Settings** menu
 - [ ] On the device, enable internet connectivity
 - [ ] Verify a new keyboard can be downloaded and selected
 - [ ] Return to the text input screen and confirm that it operates correctly.
-- [ ] Without changing selected language, confirm that it can be cleanly deleted via the keyboard's `>` option menu.  
-- [ ] Confirm that EuroLatin2 is selected afterward.
-- [ ] On the device, disable internet connectivity
-- [ ] Attempt to download another keyboard and verify device immediately displays a msg "No internet connection"
+- [ ] Without changing selected language, confirm that it can be cleanly deleted via the Settings menu.
+- [ ] Confirm that another keyboard is correctly selected afterward.
 
 ### Share ###
 - [ ] Type and verify text can be copied and shared to external app
@@ -83,7 +81,7 @@ This menu is accessed via **Get Started** menu or **Settings** menu
 - [ ] Verify long-press `1` key works
 - [ ] Verify long-press `0` key works
 - [ ] Verify backspace, space, and enter keys work
-- [ ] Verify **French: French** keyboard can be added via globe button
+- [ ] Verify **French: French** keyboard can be added via Settings
 
 Note that the shown EuroLatin2 is a highly customized keyboard explicitly designed for mobile.
 
@@ -92,8 +90,8 @@ Note that the shown EuroLatin2 is a highly customized keyboard explicitly design
 - [ ] Ensure key inputs from the right-most selectable long-press layer works.
 - [ ] Revert to the default layer and ensure basic key inputs work.
 - [ ] Use the globe key to access the keyboard menu.
-- [ ] From the French `>` menu, follow the "Help link" and ensure it connects properly to help.keyman.com.
-- [ ] Returning to the app, delete the **French: French** keyboard.
+- [ ] From the `Settings > Languages > French > French >` menu, follow the "Help link" and ensure it connects properly to help.keyman.com.
+- [ ] Returning to the app, delete the **French: French** keyboard via Settings.
 
 Note that the specified French keyboard lacks a customized keyboard layout for mobile, relying instead upon the default one provided by KeymanWeb.
 
