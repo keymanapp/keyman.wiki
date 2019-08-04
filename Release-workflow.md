@@ -24,13 +24,10 @@ At a certain point, we will declare the alpha/nightly build to be approaching st
 #### Notes for Android ####
 **Note:** The build counters are handled slightly differently given a product version mm.nn.bbbb (major.minor.build counter). The unique Nightly/Beta/Stable build number are used for the `versionCodes` in the Google Play store to distinguish builds. Make sure you adjust the CI `Build number` and `Build counters` appropriately (in this order):
 1. [Beta](https://build.palaso.org/admin/editBuild.html?id=buildType:KeymanAndroid_Beta)
-    * build number: update the major version
     * build counter: manually set to next value of the current nightly build counter
 2. [Master](https://build.palaso.org/admin/editBuild.html?id=buildType:KeymanAndroid_Build)
-    * build number: new major version.0.%build.counter%
     * build counter: Reset to 1
 3. [Nightly](https://build.palaso.org/admin/editBuild.html?id=buildType:KeymanAndroid_NightlyAlpha)
-    * build number: no change
     * build counter: Increment to the nearest 2000. This reserves enough beta/stable builds.
     * In the Google Play Store console, deactivate the list of closed-alpha testers, leaving only the `Placeholder` list. This way, Beta testers will not be served alpha versions during the beta phase.
 
