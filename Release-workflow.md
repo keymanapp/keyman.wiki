@@ -43,17 +43,18 @@ The steps to move to beta, then, are:
    1. Update `build_counter` on the *beta build* to be one higher than the current *master build*.
    2. Update the TeamCity variables `keyman.major.version.beta` and `keyman.major.version.alpha`.
    3. On the `master` build, reset `build_counter`.
-6. ````
+6. Delete the existing `beta` branch on keymanapp/keyman repo (including unprotecting it as necessary).
+7. ````
    git checkout -b beta master
    git push -u origin beta
    git checkout -b alpha master
    ````
-7. Add a note to `*/history.MD` to reflect the incremented version and commit it to `alpha`. See https://github.com/keymanapp/keyman/wiki/history.MD-format for format.
-8. `git push -u origin alpha`
-9. On GitHub, protect the `beta` branch; subsequent changes will be accepted via PR.
-10. Unfreeze `master` branch
-11. Update `VERSION.md`, `windows/src/Defines.mak`, `windows/src/global/delphi/general/KeymanVersion.pas` and `windows/src/global/inc/keymanversion.h` with the new version.
-12. Create a PR for `alpha`, merge it. This starts a n.1 alpha build for master.
+8. Add a note to `*/history.MD` to reflect the incremented version and commit it to `alpha`. See https://github.com/keymanapp/keyman/wiki/history.MD-format for format.
+9. `git push -u origin alpha`
+10. On GitHub, protect the `beta` branch; subsequent changes will be accepted via PR.
+11. Unfreeze `master` branch
+12. Update `VERSION.md`, `windows/src/Defines.mak`, `windows/src/global/delphi/general/KeymanVersion.pas` and `windows/src/global/inc/keymanversion.h` with the new version.
+13. Create a PR for `alpha`, merge it. This starts a n.1 alpha build for master.
 
 #### Notes for Linux ####
 Make sure the environment variable `TIER` is correctly set on the build agent. (Refer to PR [#1670](https://github.com/keymanapp/keyman/pull/1670) )
