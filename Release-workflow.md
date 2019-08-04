@@ -59,6 +59,10 @@ The steps to move to beta, then, are:
 #### Notes for Linux ####
 Make sure the environment variable `TIER` is correctly set on the build agent. (Refer to PR [#1670](https://github.com/keymanapp/keyman/pull/1670) )
 
+## Website updates ##
+
+1. `keyman.com/_includes/includes.servervars.php`: update stable and beta version numbers
+
 # Moving to stable release
 
 Note: this should never be done with PRs in beta that have not been merged.
