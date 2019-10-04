@@ -9,6 +9,7 @@ These test procedures are to be run before any beta or stable build is published
 ## Gather Assets for Testing ##
 - [ ] Physical Android phone (record device's Android -- version 4.4 KitKat or later)
 - [ ] External bluetooth keyboard that's paired with the Android device
+- [ ] External keyboard (European AZERTY layout with 102nd key)
 
 ## Setup Steps ##
 - [ ] Uninstall previous version of Keyman on the device (don't forget to reset user settings for the app; in Android Pie: Settings>Storage>Other apps>Keyman>Clear Storage)
@@ -127,6 +128,16 @@ This test is run with an external bluetooth keyboard paired to the device
 - [ ] Verify `ctrl` + `tab` brings up the menu to add new keyboard
 - [ ] Select a non-Latin keyboard
 - [ ] Resume typing and verify new script appears
+
+### External European Azerty keyboard
+This test is run with an external European Azerty keyboard paired to the device. It should contain the 102nd key `<>` on the bottom row next to the left-shift.
+- [ ] Start Keyman and Install French -> French keyboard
+- [ ] From the physical keyboard, type on the top letter row (azerty)
+- [ ] Verify `azerty` appears
+- [ ] Type on the 102nd key
+- [ ] Verify `<` appears
+- [ ] Type shift-102nd key
+- [ ] Verify `>` appears
 
 ----
 
