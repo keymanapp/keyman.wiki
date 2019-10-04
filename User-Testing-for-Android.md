@@ -129,8 +129,8 @@ This test is run with an external bluetooth keyboard paired to the device
 - [ ] Select a non-Latin keyboard
 - [ ] Resume typing and verify new script appears
 
-### External European Azerty keyboard
-This test is run with an external European Azerty keyboard paired to the device. It should contain the 102nd key `<>` on the bottom row next to the left-shift.
+#### External European AZERTY keyboard
+This test is run with an external European AZERTY keyboard paired to the device. It should contain the 102nd key `<>` on the bottom row next to the left-shift.
 - [ ] Start Keyman and Install French -> French keyboard
 - [ ] From the physical keyboard, type on the top letter row (azerty)
 - [ ] Verify `azerty` appears
