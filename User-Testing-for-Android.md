@@ -136,7 +136,7 @@ This test is run with an external bluetooth keyboard paired to the device
 - [ ] Reset app settings (in Android Pie: Settings>Storage>Other apps>Keyman>Clear Storage)
 - [ ] Verify kmp [distribution](https://help.keyman.com/developer/10.0/guides/distribute/) successfully installs<br/>
  Example: [Khmer Angkor](https://downloads.keyman.com/keyboards/khmer_angkor/1.0.2/khmer_angkor.kmp)
-
+- [ ] Verify kmp successfully installs from Settings --> Add Keyboard from Device
 ----
 
 ## What's New Tests
