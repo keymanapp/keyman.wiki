@@ -101,3 +101,7 @@ updates version.txt for true release builds.
 The following locations are API versions and should be adjusted with caution:
   - Compiler.cpp VERSION_100 generation -> this is important to track because the versioning here is API level, not presentation.
   - kmcomapi.ridl - API version, stick with 10.0 I think? --> this is important to track because again the versioning here is API level.
+
+# Preparing Linux build for new major version
+Jenkins must be updated to track the new `stable-` branch. The Groovy scripts for configuring it are at
+https://github.com/sillsdev/ci-builder-scripts with changes made via [Gerrit](https://gerrit.lsdev.sil.org/#/q/project:ci-builder-scripts).
