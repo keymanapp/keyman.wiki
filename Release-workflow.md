@@ -104,4 +104,9 @@ The following locations are API versions and should be adjusted with caution:
 
 # Preparing Linux build for new major version
 Jenkins must be updated to track the new `stable-` branch. The Groovy scripts for configuring it are at
-https://github.com/sillsdev/ci-builder-scripts with changes made via [Gerrit](https://gerrit.lsdev.sil.org/#/q/project:ci-builder-scripts).
+https://github.com/sillsdev/ci-builder-scripts with changes made via [Gerrit](https://gerrit.lsdev.sil.org/#/q/project:ci-builder-scripts). Follow [CONTRIBUTING.md](https://github.com/sillsdev/ci-builder-scripts/blob/master/CONTRIBUTING.md) for setup. You will also need the following commit hook to push to Jenkins:
+```
+curl -Lo .git/hooks/commit-msg https://gerrit.lsdev.sil.org/tools/hooks/commit-msg
+```
+
+Note for the new stable-x branch, the regex in the `/linux/*/debian/watch` files will need to be modified to only watch stable. Otherwise, the scripts will detect the latest beta versions first.
