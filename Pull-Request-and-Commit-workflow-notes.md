@@ -27,6 +27,10 @@
 
 * Include text "Fixes #1234" in the commit message to automatically link and close issue #1234 when the PR merges.
 
+* Try and make your first line 50 chars or less, and wrap subsequent lines at 72 chars. The "Fixes #1234" text does not have to be on the first line.
+
+* Tip: If you use VS Code as your default editor for Git for Windows (an option at install time), then it will turns your text red when it overflows and shows a 72 character margin in the commit message editor.
+
 # Pull Request body
 
 * Include the same "Fixes #1234" in the body of the initial PR comment to make it more visible to reviewers.
