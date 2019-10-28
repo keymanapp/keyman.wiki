@@ -7,6 +7,7 @@
   * `fix:` addresses a bug in the codebase. Should almost always have a corresponding issue. GitHub label `bug` should be applied.
   * `feat:` adds a new feature to the codebase. GitHub label `enhancement` should be applied.
   * `change:` makes a modification that is neither a bug fix nor a feature. Corresponds to GitHub label `modification`. You may find `docs:`, `style:`, or `refactor:` are a better fit.
+  * `chore:` makes a change to infrastructure which doesn't fit the above categories.
   * `docs:` changes documentation only. Use GitHub label `modification`.
   * `style:` is a format-only change. No change to code behaviour! Use GitHub label `modification`.
   * `refactor:` applies for any small or large refactoring of the codebase, renaming variables, restructuring code. Use GitHub label `modification`.
