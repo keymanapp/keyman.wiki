@@ -15,7 +15,7 @@ Once configured, updates to the hook configuration will automatically be applied
 
 To setup the hook, start a shell (Git Bash on Windows), navigate to the root of your local keymanapp/keyman repo clone and run:
 ```
-./configure-repo.sh -global
+./configure-repo.sh --global
 ```
 
 ## Local setup
@@ -23,7 +23,7 @@ To setup the hook, start a shell (Git Bash on Windows), navigate to the root of 
 This will work only for the keyman repo, not other related repos. On Windows, start an elevated Git Bash shell (`mklink` requires Administrator level access). On other operating systems, start a shell. Navigate to the root of your local keymanapp/keyman repo clone and run:
 
 ```
-./configure-repo.sh -local
+./configure-repo.sh --local
 ```
 
 That's it.
