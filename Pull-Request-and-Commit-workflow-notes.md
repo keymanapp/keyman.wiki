@@ -32,9 +32,23 @@
 
 * Tip: If you use VS Code as your default editor for Git for Windows (an option at install time), then it will turns your text red when it overflows and shows a 72 character margin in the commit message editor.
 
-# Pull Request body
+# Pull Requests
 
-* Include the same "Fixes #1234" in the body of the initial PR comment to make it more visible to reviewers.
+## Workflow - draft and work-in-progress pull requests
+
+* Push early to a draft PR: it's a backup, it helps with tracking progress, and keeps us thinking about getting our PRs to completion.
+* While in draft, feel free to rebase and force push in order to better organise commits.
+* Once a PR exits draft, do not use force pushes. Force pushes make it hard for reviewers to track changes in response to reviews.
+* If a (non-draft) PR needs significant work, then apply the `work-in-progress` label to help others.
+
+## Pull Request body
+
+* Include "Fixes #1234" in the body of the initial PR comment to make it more visible to reviewers.
+* Make sure that you detail what is changing in the PR and what the potential impacts are.
+
+## Pull Request Reviews
+
+* When a PR is ready for review, you can request a review using GitHub, but also share a link to the PR in Slack #general and include the `:stampy:` emoji. Be witty.
 
 ## Requesting User Tests
 
