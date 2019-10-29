@@ -13,15 +13,15 @@
   * `refactor:` applies for any small or large refactoring of the codebase, renaming variables, restructuring code. Use GitHub label `modification`.
   * `test:` applies for unit test changes. Use GitHub label `modification`.
 
-* If appropriate, include one scope in your commit message. These correspond roughly to folder names.
+* If appropriate, include one scope in your commit message. These correspond roughly to folder names. For `oem` projects, use the platform the project targets.
   * `android`
   * `ci` -- Continuous Integration; use a platform scope in preference to this scope if possible
-  * `common`
+  * `common` -- use this for `resources` and `common` folders and any other common code
   * `developer` -- Keyman Developer
   * `ios`
   * `linux`
   * `mac`
-  * `web`
+  * `web` -- use `web` for `lm-layer` in preference to `common`
   * `windows`
 
 * If your commit crosses multiple scopes, consider breaking it into multiple commits. This helps reviewers!
