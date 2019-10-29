@@ -13,14 +13,14 @@ Once configured, updates to the hook configuration will automatically be applied
 
 **Warning:** the global hook configuration will override any other global git hooks that you have configured because it will update your `core.hooksPath` git global setting. If you have existing global hooks, then you should manually configure your commit-msg hook to call the `keymanapp/keyman/resources/git-hooks/commit-msg` hook in your existing global hooks folder.
 
-To setup the hook, start a shell, navigate to the root of your local keymanapp/keyman repo clone and run:
+To setup the hook, start a shell (Git Bash on Windows), navigate to the root of your local keymanapp/keyman repo clone and run:
 ```
 ./configure-repo.sh -global
 ```
 
 ## Local setup
 
-This will work only for the keyman repo, not other related repos. On Windows, start an elevated shell (`mklink` requires Administrator level access). On other operating systems, start a shell. Navigate to the root of your local keymanapp/keyman repo clone and run:
+This will work only for the keyman repo, not other related repos. On Windows, start an elevated Git Bash shell (`mklink` requires Administrator level access). On other operating systems, start a shell. Navigate to the root of your local keymanapp/keyman repo clone and run:
 
 ```
 ./configure-repo.sh -local
