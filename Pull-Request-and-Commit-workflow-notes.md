@@ -32,6 +32,8 @@
 
 * Tip: If you use VS Code as your default editor for Git for Windows (an option at install time), then it will turns your text red when it overflows and shows a 72 character margin in the commit message editor.
 
+* (How to setup up a git commit-msg hook to enforce conventional commits)[https://github.com/keymanapp/keyman/wiki/How-to-setup-conventional-commits-git-commit-msg-hook]
+
 # Pull Requests
 
 ## Workflow - draft and work-in-progress pull requests
