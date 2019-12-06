@@ -17,4 +17,4 @@ Visiting this link will redirect through existing internal API on keyman.com thr
 
     https://keyman.com/go/keyboard/<id>/share
 
-This will open the /keyboard/<id> package for those keyboard packages that are in the keyboards repository. If the keyboard package is not listed in the repository, it instead shows a page explaining why the keyboard is not available and explaining other routes for sharing.
+This will open the home page for the /keyboard/<id> package for those keyboard packages that are in the keyboards repository. If the keyboard package is not listed in the repository, it instead shows a page explaining why the keyboard is not available and explaining other routes for sharing.
