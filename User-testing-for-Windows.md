@@ -49,7 +49,7 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] Verify that typing characters by clicking on OSK produces expected output
 
 ## What's New Tests
-- [ ] Refer to the new changes in `windows/history.md` and verify functionality
+- [ ] Refer to the new changes in `windows/src/desktop/history.md` and verify functionality
 
 
 # Keyman Developer
@@ -57,4 +57,4 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] Open a .kpj project, load keyboards and verify that you can compile them
 
 ## What's New Tests
-- [ ] Refer to the new changes in `windows/history.md` and verify functionality
+- [ ] Refer to the new changes in `windows/src/developer/history.md` and verify functionality
