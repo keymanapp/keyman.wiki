@@ -3,7 +3,7 @@
 These test procedures are to be run before any beta or stable build is published. Copy these checklists of tests before PRs are merged into the beta and stable branches.
 
 ## Visual Inspection of master branch
-- [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanAndroid_Build)/statusIcon) Verify latest CI build of [master](https://build.palaso.org/viewType.html?buildTypeId=KeymanAndroid_Build) is successful 
+- [ ] Verify latest CI Android build of master is successful on https://status.keyman.com/
 - [ ] Verify `android/history.md` contains all the current changes
 
 ## Gather Assets for Testing ##
@@ -43,6 +43,10 @@ This menu is accessed via **Get Started** menu or the Settings button on the OSK
 ### Settings ###
 - [ ] Installed Languages ... Add Language
 - [ ] Select an installed language ... Add (another) Keyboard
+- [ ] Select keyboard settings menu
+- [ ] Verify Info appears with keyboard version, help link, and QR code
+- [ ] If keyboard update is available, click on version and verify update
+- [ ] If help link is available, click on link
 - [ ] Select an installed language ... Dictionary
 - [ ] Turn on/off 'Enable Predictions' and validate each
 - [ ] Turn on/off 'Enable Corrections' and validate each
@@ -67,6 +71,12 @@ This menu is accessed via **Get Started** menu or the Settings button on the OSK
 ### Info ###
 - [ ] Verify Keyman Android version briefly appears and record the version
 - [ ] Verify Help documentation appears with base URL https://help.keyman.com/
+
+### Install Updates ###
+This menu option only appears when a language resource (keyboard or lexical-model) update is available
+- [ ] Click on "Install Updates"
+- [ ] Accept "Download" on the dialogue
+- [ ] Verify resource is updated after background download complete
 
 ----
 
@@ -104,7 +114,7 @@ These tests are run with Keyman selected as a system keyboard, and in the contex
 - [ ] Verify long-press `1` key works
 - [ ] Verify long-press `0` key works
 - [ ] Verify backspace, space, and enter keys work
-- [ ] Verify a random non-Latin script keyboard can be added via globe button
+- [ ] Verify can change to random non-Latin script keyboard via globe button
 - [ ] Repeat in landscape orientation
 
 #### "Close Keyman" and Switch to next system keyboard
