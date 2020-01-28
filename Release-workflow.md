@@ -86,17 +86,7 @@ Note: this should never be done with PRs in beta that have not been merged.
    ````
 4. Protect the branch in GitHub
 
-# Preparing Windows build for new major version
-
-When starting a new major version, the following files need to be updated:
-  - windows/src/version.txt (Master version number)
-  - windows/src/global/delphi/general/KeymanVersion.pas (Add new version and update macro references)
-  - windows/src/global/inc/keymanversion.h (Add new version and update macro references)
-  - windows/src/README.md (Any documentation about new version)
-
-The default build number is also stored in windows/src/version.txt, so when doing
-local test builds you may want to adjust it accordingly. The CI infrastructure automatically
-updates version.txt for true release builds.
+# Windows Keyman API versions
 
 The following locations are API versions and should be adjusted with caution:
   - Compiler.cpp VERSION_100 generation -> this is important to track because the versioning here is API level, not presentation.
