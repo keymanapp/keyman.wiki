@@ -12,6 +12,7 @@
   * `style:` is a format-only change. No change to code behaviour! Use GitHub label `modification`.
   * `refactor:` applies for any small or large refactoring of the codebase, renaming variables, restructuring code. Use GitHub label `modification`.
   * `test:` applies for unit test changes. Use GitHub label `modification`.
+  * `auto:` for automatically-created PRs, such as version increments. Use GitHub label 'auto'
 
 * If appropriate, include one scope in your commit message. These correspond roughly to folder names. For `oem` projects, use the platform the project targets.
   * `android`
