@@ -12,15 +12,15 @@ so it would stay in more firmly.
 ## Commit 
 
 * We use the following commit types:
-  * `fix:` addresses a bug in the codebase. Should almost always have a corresponding issue. GitHub label `bug` should be applied.
-  * `feat:` adds a new feature to the codebase. GitHub label `enhancement` should be applied.
-  * `change:` makes a modification that is neither a bug fix nor a feature. Corresponds to GitHub label `modification`. You may find `docs:`, `style:`, or `refactor:` are a better fit.
+  * `fix:` addresses a bug in the codebase. Should almost always have a corresponding issue. GitHub label **bug** should be applied.
+  * `feat:` adds a new feature to the codebase. GitHub label **enhancement** should be applied.
+  * `change:` makes a modification that is neither a bug fix nor a feature. Corresponds to GitHub label **modification**. You may find `docs:`, `style:`, or `refactor:` are a better fit.
   * `chore:` makes a change to infrastructure which doesn't fit the above categories.
-  * `docs:` changes documentation only. Use GitHub label `modification`.
-  * `style:` is a format-only change. No change to code behaviour! Use GitHub label `modification`.
-  * `refactor:` applies for any small or large refactoring of the codebase, renaming variables, restructuring code. Use GitHub label `modification`.
-  * `test:` applies for unit test changes. Use GitHub label `modification`.
-  * `auto:` for automatically-created PRs, such as version increments. Use GitHub label 'auto'
+  * `docs:` changes documentation only. Use GitHub label **modification**.
+  * `style:` is a format-only change. No change to code behaviour! Use GitHub label **modification**.
+  * `refactor:` applies for any small or large refactoring of the codebase, renaming variables, restructuring code. Use GitHub label **modification**.
+  * `test:` applies for unit test changes. Use GitHub label **modification**.
+  * `auto:` for automatically-created PRs, such as version increments. Use GitHub label **auto**
 
 * If appropriate, include one scope in your commit message. A scope may include a sub-scope; if the work does not belong in a sub-scope, use the parent scope. Scopes correspond roughly to folder names.
 
