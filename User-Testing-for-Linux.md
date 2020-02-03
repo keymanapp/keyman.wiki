@@ -49,6 +49,7 @@ sudo apt-get install keyman onboard
 ## About keyboard
 - [ ] From the "Keyman Configuration" panel, select a keyboard and click "About"
 - [ ] Verify package and keyboard information is displayed
+- [ ] For a keyboard downloaded from keyman.com, verify a QR Code link is displayed
 
 ## Keyboard help
 - [ ] From the "Keyman Configuration" panel, select a keyboard and click "Help"
