@@ -1,4 +1,5 @@
 # Keyman Keyboard Processor API
+(Note: This content now resides at https://help.keyman.com/developer/core/desktop/11.0/)
 
 ## Requirements
 1. Cross platform.
