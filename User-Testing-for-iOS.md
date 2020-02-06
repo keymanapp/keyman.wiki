@@ -91,7 +91,7 @@ Note that the shown EuroLatin2 is a highly customized keyboard explicitly design
 - [ ] Revert to the default layer and ensure basic key inputs work.
 - [ ] Use the globe key to access the keyboard menu.
 - [ ] From the `Settings > Languages > French > French` menu, follow the "Help link" and ensure it connects properly to help.keyman.com.
-- [ ] Scan the QR code with a phone (also at `Settings > Languages > French > French` and test that it links to the current version of that keyboard's public download page on keyman.com.
+- [ ] From the `Settings > Languages > French > French` menu, scan the QR code with a phone and test that it links to the current version of that keyboard's public download page on keyman.com.
 - [ ] Returning to the app, delete the **French: French** keyboard via Settings.
 
 Note that the specified French keyboard lacks a customized keyboard layout for mobile, relying instead upon the default one provided by KeymanWeb.
