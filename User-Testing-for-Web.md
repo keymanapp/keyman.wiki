@@ -5,36 +5,36 @@ These test procedures are to be run before any beta or stable build is published
 Remember that KeymanWeb is embedded into the iOS and Android apps, thus we need to ensure that those work properly with a KMW release as well.  See the [Android](https://github.com/keymanapp/keyman/wiki/User-Test---Android) and [iOS](https://github.com/keymanapp/keyman/wiki/User-Testing-for-iOS/) instructions.
 
 ## Visual Inspection of master branch
-- [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keymanweb_Build)/statusIcon) Verify latest CI build of [the KeymanWeb master](https://build.palaso.org/viewType.html?buildTypeId=Keymanweb_Build) is successful
-- [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanAndroid_Build)/statusIcon) Verify latest CI build of [the Android master](https://build.palaso.org/viewType.html?buildTypeId=KeymanAndroid_Build) is successful
-- [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_iOS_Master)/statusIcon) Verify latest CI build of [the iOS master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_iOS_Master) is successful
-- [ ] Verify `web/history.md` contains information on all the current changes.
+- [x] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keymanweb_Build)/statusIcon) Verify latest CI build of [the KeymanWeb master](https://build.palaso.org/viewType.html?buildTypeId=Keymanweb_Build) is successful
+- [x] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanAndroid_Build)/statusIcon) Verify latest CI build of [the Android master](https://build.palaso.org/viewType.html?buildTypeId=KeymanAndroid_Build) is successful
+- [x] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_iOS_Master)/statusIcon) Verify latest CI build of [the iOS master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_iOS_Master) is successful
+- [x] Verify `web/history.md` contains information on all the current changes.
 
 ## Testing Platforms
 
 Ensure that all tests in the selections below are run on a representative set of the following browsers and setups:
 
-- [ ] Windows / Internet Explorer (v11+, as earlier versions do not support MutationObservers)
+- [x] Windows / Internet Explorer (v11+, as earlier versions do not support MutationObservers)
   - [ ] Testing with v10 may be worth it for the second and third page below; the first page will not be supported.
 - [ ] Windows / Edge
-- [ ] Windows / Firefox
-- [ ] Windows / Chrome
-- [ ] MacOS / Safari
-- [ ] MacOS / Chrome
-- [ ] MacOS / Firefox
+- [x] Windows / Firefox
+- [x] Windows / Chrome
+- [x] MacOS / Safari
+- [x] MacOS / Chrome
+- [x] MacOS / Firefox
 - [ ] Linux / *
 - [ ] Android / native browser (without external keyboard)
 - [ ] Android / native browser (with external keyboard)
 - [ ] Android / Chrome (without external keyboard)
 - [ ] Android / Chrome (with external keyboard)
-- [ ] iPhone / Safari (without external keyboard)
-- [ ] iPhone / Safari (with external keyboard)
-- [ ] iPad / Safari (without external keyboard)
-- [ ] iPad / Safari (with external keyboard)
+- [x] iPhone / Safari (without external keyboard)
+- [x] iPhone / Safari (with external keyboard)
+- [x] iPad / Safari (without external keyboard)
+- [x] iPad / Safari (with external keyboard)
 
 ## Tests
 
-- [ ] Utilize the `web/samples/attachment-api` samples page to ensure the following:
+- [ ] Utilize the `web/testing/attachment-api` samples page to ensure the following:
   - [ ] `'auto'` attachment mode properly and automatically attaches to each dynamically-added control.
   - [ ] `'manual'` attachment mode results in a page with no KMW-activated controls.
   - [ ] Each 'attached' control functions as expected for the keyboard(s) selected.
@@ -42,14 +42,22 @@ Ensure that all tests in the selections below are run on a representative set of
   - [ ] Confirm that the independent-keyboard management API functions correctly.
   - While we do have automated tests as a first layer of defense for Attachment API issues, the behavior and interactions are complex enough to warrant manual inspection as well.
 
-- [ ] Utilize the `web/samples/compiled.html` sample page to ensure the following:
+- [ ] Utilize the `web/samples/minified.html` sample page to ensure the following:
   - [ ] KMW properly handles input to the controls.
   - [ ] Attempt to add the following keyboards:
-    - [ ] By keyboard name:  "spanish".
-    - [ ] By language code:  "km".  
+    - [ ] By keyboard name:  "sil_ipa".  (For our currently-deprecated IPA keyboard.)
+      - [ ] For physical devices, ensure the key sequence `n>` produces `ŋ`.
+      - [ ] For touch devices, `ŋ` should be a subkey of `n` - ensure it works.
+    - [ ] By language code:  "km".
+      - Note that if "km" doesn't return the `khmer_angkor` keyboard, you'll want to load that one by keyboard name for these tests.
       - [ ] If using a physical keyboard, ensure the key sequence `CTRL ALT B` produces `ឞ`.
-      - [ ] If using a touch-based keyboard, use long-press SHIFT and select the ALT CTRL layer.  Click on the `ឞ` key and ensure it outputs properly.
-    - [ ] By language name:  "qab".  (For our currently-deprecated IPA keyboard.)  Ensure the key sequence `n>` produces `ŋ`, regardless of device.
+      - [ ] Type in the following sequence on touch:  ស, ុ, ្រ (subkey of រ), ក.  You should see ស្រុក.
+        - [ ] On a physical device, typing the following (US) keys in sequence performs the same test:  s, u, j, r, k.
+      - [ ] Continuing from the last test, hit backspace in sequence.  As this is a reorder (keyboard) rule test, you should see:
+        - ស្រុ
+        - ស្រ
+        - ស
+    - [ ] By language name:  "spanish".
   - [ ] Swap to the Swedish keyboard.
     - [ ] If using a physical keyboard, ensure the key sequence `'e` produces `é` and that `o\e` produces `œ`.
     - [ ] If using a touch-based keyboard, use long-press `.` to output `'` and then press `e`.  The two characters should not combine.
