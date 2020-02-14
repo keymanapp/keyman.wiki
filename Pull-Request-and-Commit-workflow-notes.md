@@ -52,9 +52,9 @@ so it would stay in more firmly.
     * `mac/engine` -- Keyman Engine for macOS
     * `mac/oem` -- macOS projects in oem folder
   * `web` -- KeymanWeb
-    `web/engine` -- KeymanWeb Engine; components common to web, android and ios
-    `web/oem` -- web projects in oem folder
-    `web/ui` -- KeymanWeb UI components
+    * `web/engine` -- KeymanWeb Engine; components common to web, android and ios
+    * `web/oem` -- web projects in oem folder
+    * `web/ui` -- KeymanWeb UI components
   * `windows` -- Keyman Desktop
     * `windows/config` -- Keyman Configuration
     * `windows/engine` -- keyman, keyman32, keyman64, keymanx64, kmcomapi, tsysinfo and other Engine projects
