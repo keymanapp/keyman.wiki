@@ -1,4 +1,4 @@
-Each platform (/android /ios /mac /windows /web /linux) has a `history.MD` file in its top level folder that tracks the human-readable change log for that project.
+Each platform (/android /ios /mac /windows /web /linux) has a `history.md` file in its top level folder that tracks the human-readable change log for that project.
 
 The log will be automatically parsed by various CI tools and also help.keyman.com, so it must be in a machine-readable structure as well. The structure is as follows - newer versions at top.
 
@@ -44,4 +44,4 @@ Example:
 
 4. Newer releases go further up in the file.
 
-5. Lines without any heading markers (`#`, `##`, `###`) or bullet marks (indentation optional) will be ignored by related history.MD processing scripts.
+5. Lines without any heading markers (`#`, `##`, `###`) or bullet marks (indentation optional) will be ignored by related `history.md` processing scripts.
