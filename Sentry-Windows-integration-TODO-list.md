@@ -21,9 +21,9 @@ Not creating this as issues for now. This is a dump spot for a bunch of bits and
     | **Developer**
     |   tike.exe              | Tools/Debug Tests (Ctrl+Shift)   | On startup        | GOOD              | GOOD         | GOOD         | GOOD         |
     |   **kmcomp.exe**            | -sentry-client-test-exception    | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
-  |                         |   av (test access violation)     | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
-  |                         |   fp (test floating point)       | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
-  |                         |   dll (test kmcmpdll)            | On startup        | GOOD              | no lines(pas)| GOOD         | GOOD         |
+    |                         |   av (test access violation)     | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
+    |                         |   fp (test floating point)       | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
+    |                         |   dll (test kmcmpdll)            | On startup        | GOOD              | no lines(pas)| GOOD         | GOOD         |
     |   **kmcomp.x64.exe**    | -sentry-client-test-exception    | On startup        | Capture - no upload [NOT YET SUPPORTED]
     |   kmanalyze.exe         | -sentry-client-test-exception    | On startup        | GOOD             | GOOD         | GOOD          | GOOD         | (no feedback shown; no dist)
     |   kmconvert.exe         | -sentry-client-test-exception    | On startup        | GOOD             | GOOD         | GOOD          | GOOD         |
