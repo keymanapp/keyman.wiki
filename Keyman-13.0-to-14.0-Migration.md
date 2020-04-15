@@ -49,6 +49,7 @@ Include major new functionality that they may need to cater to, and anything tha
 ## Android
 
 * **BREAKING**: Moved from API 19 to minimum API level 21 (Lollipop / Android 5.0) with corresponding Chromium minimum release M37.
+* **BREAKING**: Ceased using Fabric/Crashlytics for crash reporting
 
 ## Linux
 
