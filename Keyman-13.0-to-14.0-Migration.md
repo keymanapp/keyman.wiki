@@ -36,6 +36,7 @@ Include major new functionality that they may need to cater to, and anything tha
 * Keyman Desktop now uses Chromium to host all web-based UI (e.g. Keyman Configuration).
   * Help, Hint dialogs were moved from keyman.exe to kmshell.exe to facilitate this. This means a small change in keyman.exe's shutdown sequence.
   * Hint banners in the On Screen Keyboard were removed. This is a minor loss in functionality.
+  * IE-specific weirdisms in the UI .xsl files may need to be resolved for Keyman Engine users.
   * **BREAKING**: Keyman Engine no longer supports the keyboard usage page (usage.htm). This was a security and architectural decision which we were forced to take when we integrated with Chromium -- keyman.exe necessarily operates in a higher security level (uiAccess=true in the manifest) in order to interop with other process keyboard input. This means that hosting arbitrary web pages (usage.htm) is dangerous and Chromium does not run in this context without modification. However, only one keyboard published in the repository included a usage.htm: sil_euro_latin 'European Latin' (and its variants). This is a loss in functionality for which we are considering ways to address in the future, but it is currently unlikely that we can reintroduce web-based functionality like this.
   * On a more positive note, Keyman Engine now has no dependencies on Chromium or IE. All web-based UI interactions are in kmshell.exe.
 
