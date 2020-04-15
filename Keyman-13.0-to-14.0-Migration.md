@@ -10,7 +10,7 @@ This does not necessarily need to correspond to pull request IDs as in many case
 
 You can make good use of HISTORY.md for populating this initially.
 
-## Versioning
+# Versioning
 
 Keyman 14.0 moves to a synchronized build number across all platforms. This means that for some critical fixes there may be a release that impacts only one platform, but all platforms will have a version bump. We considered the advantages of having consistent versioning outweighed this one situation. The plan going forward is that we will bundle sets of bug fixes across multiple platforms for stable releases, to avoid this situation.
 
