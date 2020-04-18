@@ -1,26 +1,30 @@
 # TODO for Sentry Windows integration. [MD]
 
+```
+make build
+sentry-cli upload-dif -p keyman-windows --include-sources desktop engine
+sentry-cli upload-dif -p keyman-developer --include-sources developer
+```
+
 Not creating this as issues for now. This is a dump spot for a bunch of bits and pieces.
 
-1. Call stacks need to be dropped after a second or two so that the latest stack is shown (otherwise handled exceptions may override the unhandled exception case).
-2. UUIDs are now ordered wrong-endianly when presented to user: e.g. 4FF48B41FB54E24B38CD816A6ED8DFE1 vs https://sentry.keyman.com/organizations/keyman/issues/215/events/418bf44f54fb4be238cd816a6ed8dfe1/
+1. Test on Win7
+   a) Test if we can go to using VC redist DLL instead of static link to improve size
+   b) Test basic functionality
+
 4. Do x64 processes need crashpad_handler.x64?
-5. Add crashpad_handler to installers
-6. Test if we can go to using VC redist DLL instead of static link to improve size
 7. Add .dpr line mapping (itext segment)
 12. Delete all existing DIFs and reports for Windows/Developer once finished. [and on sentry.io too]
 13. Adjust Android's release tagging to match Windows'
+
 14. Add crash test and event test functions to every significant process:
 
-    1. make build
-    2. sentry-cli upload-dif -p keyman-windows --include-sources desktop engine
-    3. sentry-cli upload-dif -p keyman-developer --include-sources developer
 
     | Process                 | Exception test                   | Event test        | Exception Capture | Stack Result | Symbol check | Source check |
     | ----------------------- | -------------------------------- | ----------------- | ----------------- | ------------ | ------------ | ------------ |
     | **Developer**
     |   tike.exe              | Tools/Debug Tests (Ctrl+Shift)   | On startup        | GOOD              | GOOD         | GOOD         | GOOD         |
-    |   **kmcomp.exe**            | -sentry-client-test-exception    | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
+    |   **kmcomp.exe**        | -sentry-client-test-exception    | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
     |                         |   av (test access violation)     | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
     |                         |   fp (test floating point)       | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
     |                         |   dll (test kmcmpdll)            | On startup        | GOOD              | no lines(pas)| GOOD         | GOOD         |
@@ -56,18 +60,20 @@ Not creating this as issues for now. This is a dump spot for a bunch of bits and
     |   setup.exe (Developer) | N/A                              | N/A               |
     |   setup.exe (Desktop)   | N/A                              | N/A               |
 
-15. Manual send report in tsysinfo
-16. Investigate broken exception reporting in Native API at https://forum.sentry.io/t/corrupted-display-when-exception-data-is-set-using-native-sdk/9167/2
-18. sentry_modulefinder_windows does not cater for changes in dynamically loaded modules (https://github.com/getsentry/sentry-native/pull/216) (#213)
 
 # LATER
 
+
+16. Investigate broken exception reporting in Native API at https://forum.sentry.io/t/corrupted-display-when-exception-data-is-set-using-native-sdk/9167/2.
+    Reported bug at: https://github.com/getsentry/sentry-native/issues/235 against 0.2.3
+
 4. Look at cleaning up old symbols. How we do this - by debugId? (or by date?) ref https://forum.sentry.io/t/wish-add-tags-to-debug-information-files/9191/2
 6. Diagnostic reports?
-7. Minidumps?
-8. Crashpad?
+7. Minidumps for Delphi?
+8. Crashpad for Delphi?
 11. c++ source view does not seem to be working correctly. Need to chase on forum.sentry.io
 12. Backups
+15. Manual send report in tsysinfo
 
 
 DONE 8. Update Delphi sentry wrapper to 2.0 decl
@@ -110,6 +116,14 @@ DONE 4. 64-bit crashes:
    DONE * kmcomapi.x64.dll
    DONE * Include sentry.x64.dll in installers
 DONE 10. Allow user to turn off automatic reporting and control privacy level
+DONE 1. Call stacks need to be dropped after a second or two so that the latest stack is shown (otherwise handled exceptions may override the unhandled exception case).
+DONE 2. UUIDs are now ordered wrong-endianly when presented to user: e.g. 4FF48B41FB54E24B38CD816A6ED8DFE1 vs https://sentry.keyman.com/organizations/keyman/issues/215/events/418bf44f54fb4be238cd816a6ed8dfe1/
+DONE 5. Add crashpad_handler to installers
+DONE 18. sentry_modulefinder_windows does not cater for changes in dynamically loaded modules (https://github.com/getsentry/sentry-native/pull/216) (#213)
+DONE 8. sentry.dll still has dependencies on win10 functions -- may need additional flag set?
+
+
+
 
 >> hub pull-request -op -M P10S3 -l windows,developer,enhancement
 
