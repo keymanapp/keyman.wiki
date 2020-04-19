@@ -2,16 +2,17 @@
 
 ```
 make build
-sentry-cli upload-dif -p keyman-windows --include-sources desktop engine
-sentry-cli upload-dif -p keyman-developer --include-sources developer
+sentry-cli upload-dif -p keyman-windows -t breakpad -t pdb -t sourcebundle --include-sources desktop engine
+sentry-cli upload-dif -p keyman-developer -t breakpad -t pdb -t sourcebundle --include-sources developer
 ```
 
 Not creating this as issues for now. This is a dump spot for a bunch of bits and pieces.
 
+
 1. Test on Win7
    a) Test if we can go to using VC redist DLL instead of static link to improve size
    b) Test basic functionality
-
+2. Add environment (Stable | Beta | Alpha | Test | Local)
 4. Do x64 processes need crashpad_handler.x64?
 7. Add .dpr line mapping (itext segment)
 12. Delete all existing DIFs and reports for Windows/Developer once finished. [and on sentry.io too]
