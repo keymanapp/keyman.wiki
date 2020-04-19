@@ -19,48 +19,7 @@ Not creating this as issues for now. This is a dump spot for a bunch of bits and
 13. Adjust Android's release tagging to match Windows'
 
 14. Add crash test and event test functions to every significant process:
-
-
-    | Process                 | Exception test                   | Event test        | Exception Capture | Stack Result | Symbol check | Source check |
-    | ----------------------- | -------------------------------- | ----------------- | ----------------- | ------------ | ------------ | ------------ |
-    | **Developer**
-    |   tike.exe              | Tools/Debug Tests (Ctrl+Shift)   | On startup        | GOOD              | GOOD         | GOOD         | GOOD         |
-    |   **kmcomp.exe**        | -sentry-client-test-exception    | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
-    |                         |   av (test access violation)     | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
-    |                         |   fp (test floating point)       | On startup        | GOOD              | no lines     | GOOD         | GOOD         |
-    |                         |   dll (test kmcmpdll)            | On startup        | GOOD              | no lines(pas)| GOOD         | GOOD         |
-    |   **kmcomp.x64.exe**    | -sentry-client-test-exception    | On startup        | Capture - no upload [NOT YET SUPPORTED]
-    |   kmanalyze.exe         | -sentry-client-test-exception    | On startup        | GOOD             | GOOD         | GOOD          | GOOD         | (no feedback shown; no dist)
-    |   kmconvert.exe         | -sentry-client-test-exception    | On startup        | GOOD             | GOOD         | GOOD          | GOOD         |
-    |   kmdecomp.exe          | -sentry-client-test-exception    | On startup        | GOOD             | GOOD         | GOOD          | GOOD         | (no feedback shown; no dist)
-    |   Libraries:
-    |     kmcmpdll.dll        | Tools/Debug Tests (Ctrl+Shift)   | N/A               | GOOD             | GOOD         | GOOD          | GOOD         |
-    |   Browser contexts      | F12, keymanEnableDiagnostics()   | ditto             |
-    | | | | |
-    | **Engine**
-    |   mcompile.exe          | -sentry-client-test-exception    | On startup        | GOOD             | GOOD         | GOOD          | GOOD         | (no feedback shown; no dist)
-    |   tsysinfo.exe          | Options/Debug Tests (Ctrl+Shift) | On startup        | GOOD             | GOOD         | GOOD          | GOOD         |
-    |   keyman.exe            | -sentry-client-test-exception,   | On startup        | GOOD             | GOOD         | GOOD          | GOOD         |
-    |                         |  then menu / Help (Ctrl+Shift)
-    |   **keymanx64.exe**     | -sentry-client-test-exception    | On startup        | fail                                                           | Does not start
-    |   **tsysinfox64.exe**   | -sentry-client-test-exception    | On startup        | GOOD             | no symbolication [NOT YET SUPPORTED]        | Very slow start
-    |   Libraries:
-    |    **kmcomapi.dll**     | Config Diagnostics (Ctrl+Shift)  | N/A               | fail                                                           | Does not crash
-    |     kmcomapi.x64.dll    | N/A                              | N/A               |
-    |     keyman32.dll        | Config Diagnostics (Ctrl+Shift)  | N/A               | GOOD             | GOOD         | GOOD          | GOOD         |
-    |     keyman64.dll        | N/A                              | N/A               |
-    |   **kmtip.dll**         | Config Diagnostics (Ctrl+Shift)  | N/A               | fail                                                           | Does not crash
-    |     kmtip.x64.dll       | N/A                              | N/A               |
-    | | | | |
-    | **Desktop**
-    |   kmshell.exe           | Diagnostics (Ctrl+Shift)         | On startup        | GOOD             | GOOD         | GOOD          | GOOD         |
-    | **kmbrowserhost.exe**   | -sentry-client-test-exception    | On startup        | fail                                                           | Does not crash
-    |   Browser               | F12, keymanEnableDiagnostics()   | ditto             |
-    | | | | |
-    | **Installers**
-    |   setup.exe (Developer) | N/A                              | N/A               |
-    |   setup.exe (Desktop)   | N/A                              | N/A               |
-
+    https://drive.google.com/open?id=19xfurbn4cGubSCD68EGuKhcR5HrjaUcY
 
 # LATER
 
