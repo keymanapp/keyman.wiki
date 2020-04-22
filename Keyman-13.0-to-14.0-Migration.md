@@ -50,6 +50,8 @@ Include major new functionality that they may need to cater to, and anything tha
 
 * **BREAKING**: Moved from API 19 to minimum API level 21 (Lollipop / Android 5.0) with corresponding Chromium minimum release M37.
 * **BREAKING**: Ceased using Fabric/Crashlytics for crash reporting
+* **BREAKING**: KMManager API (deprecating use of cloud keyboard catalog info and using embedded browser for keyboard search)
+  * - [showLanguageList()](https://help.keyman.com/developer/engine/android/current-version/KMManager/showLanguageList)
 
 ## Linux
 
