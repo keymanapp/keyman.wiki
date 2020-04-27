@@ -6,6 +6,10 @@ GET https://downloads.keyman.com/api/history/<platform>
 
 Obtains the latest available history.md file contents for the specified platform.
   
+## API Use Notice
+
+This internal-use-only API is intended for use by api.keyman.com and (*.)keyman.com and by maintenance tasks. It may change without notice. Do not use this API within Keyman or other apps or on 3rd party web sites.
+
 ## Parameters
 * `<platform>`    The target platform.
 * `[version]`     The content format version to return. If omitted, returns version 1.0 format.
