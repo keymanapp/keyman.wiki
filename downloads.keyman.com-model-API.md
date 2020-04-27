@@ -6,6 +6,10 @@ GET https://downloads.keyman.com/api/model[/version]/id
 
 Finds the available downloads for a given model id.
   
+## API Use Notice
+
+This internal-use-only API is intended for use by api.keyman.com and (*.)keyman.com and by maintenance tasks. It may change without notice. Do not use this API within Keyman or other apps or on 3rd party web sites.
+
 ## Parameters
 * `[id]`          The model we want to find downloads for.
 * `[version]`     The content format version to return. If omitted, returns version 1.0 format.
