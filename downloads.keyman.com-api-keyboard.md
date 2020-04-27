@@ -38,7 +38,6 @@ Finds the available downloads for a given keyboard id.
 ## To do
 
 * Add .download_info files for each file and reference those for v2.0 of the api
-* Support .kmp based downloads for Android, iOS once supported by apps
 * Report on multiple versions of the keyboards
 
 ## History
