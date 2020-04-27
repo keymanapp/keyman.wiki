@@ -6,6 +6,10 @@ GET https://downloads.keyman.com/api/version[/platform][/version]
 
 Finds the latest versions of downloads and returns a JSON blob with the data. The first *.download_info file in each folder will be checked.
   
+## API Use Notice
+
+This internal-use-only API is intended for use by api.keyman.com and (*.)keyman.com and by maintenance tasks. It may change without notice. Do not use this API within Keyman or other apps or on 3rd party web sites.
+
 ## Parameters
 * `[platform]`    The target platform. If omitted, returns data for all platforms.
 * `[version]`     The content format version to return. If omitted, returns version 1.0 format.
