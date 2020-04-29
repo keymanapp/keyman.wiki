@@ -23,11 +23,11 @@ The valid blob will contain latest version and url for the keyboards/lexical mod
   "keyboards": {
     "khmer_angkor": { 
       "version": "1.0.3", 
-      "url": "https://downloads.keyman.com/keyboard/khmer_angkor/1.0.3/khmer_angkor.kmp" 
+      "kmp": "https://downloads.keyman.com/keyboard/khmer_angkor/1.0.3/khmer_angkor.kmp" 
     }, 
     "sil_euro_latin": { 
       "version": "2.0",
-      "url": "https://downloads.keyman.com/keyboard/sil_euro_latin/2.0/sil_euro_latin.kmp"
+      "kmp": "https://downloads.keyman.com/keyboard/sil_euro_latin/2.0/sil_euro_latin.kmp"
     },
     "foo": {
       "error": "not found" 
@@ -36,7 +36,7 @@ The valid blob will contain latest version and url for the keyboards/lexical mod
   "models": {
     "nrc.en.mtnt": {
       "version": "1.0.2",
-      "url": "https://downloads.keyman.com/models/nrc.en.mtnt/1.0.2/nrc.en.mtnt.model.kmp"
+      "kmp": "https://downloads.keyman.com/models/nrc.en.mtnt/1.0.2/nrc.en.mtnt.model.kmp"
     }
   }
 }
@@ -46,4 +46,5 @@ The valid blob will contain latest version and url for the keyboards/lexical mod
 https://medium.com/raml-api/arrays-in-query-params-33189628fa68
 
 ## History
+* 30 April 2020 - changed 'url' to 'kmp' to allow for other download types in future -- e.g. bundles?
 * 22 April 2020 - Draft
