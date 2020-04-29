@@ -59,12 +59,13 @@ The valid blob will contain latest version and url for the keyboards/lexical mod
     "package-version": {
       "type": "object",
       "properties": {
-        "keyboard": { 
+        "keyboard": {
           "ref": "#/definitions/package-version-package"
         },
-        "package": { 
+        "model": {
           "ref": "#/definitions/package-version-package"
-        }
+        },
+        "additionalProperties": false
       }
     },
 
@@ -82,7 +83,8 @@ The valid blob will contain latest version and url for the keyboards/lexical mod
             },
             "error": {
               "type": "string"
-            }
+            },
+            "additionalProperties": false
           }
         }
       }
