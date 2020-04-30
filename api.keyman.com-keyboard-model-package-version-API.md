@@ -26,11 +26,11 @@ The valid blob will contain latest version and url for the keyboards/lexical mod
   "keyboards": {
     "khmer_angkor": { 
       "version": "1.0.3", 
-      "kmp": "https://downloads.keyman.com/keyboard/khmer_angkor/1.0.3/khmer_angkor.kmp" 
+      "kmp": "https://downloads.keyman.com/keyboards/khmer_angkor/1.0.3/khmer_angkor.kmp" 
     }, 
     "sil_euro_latin": { 
-      "version": "2.0",
-      "kmp": "https://downloads.keyman.com/keyboard/sil_euro_latin/2.0/sil_euro_latin.kmp"
+      "version": "1.9",
+      "kmp": "https://downloads.keyman.com/keyboards/sil_euro_latin/1.9/sil_euro_latin.kmp"
     },
     "foo": {
       "error": "not found" 
@@ -41,8 +41,8 @@ The valid blob will contain latest version and url for the keyboards/lexical mod
   },
   "models": {
     "nrc.en.mtnt": {
-      "version": "1.0.2",
-      "kmp": "https://downloads.keyman.com/models/nrc.en.mtnt/1.0.2/nrc.en.mtnt.model.kmp"
+      "version": "0.1.2",
+      "kmp": "https://downloads.keyman.com/models/nrc.en.mtnt/0.1.2/nrc.en.mtnt.model.kmp"
     }
   }
 }
