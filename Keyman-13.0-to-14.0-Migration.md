@@ -51,7 +51,7 @@ Include major new functionality that they may need to cater to, and anything tha
 * **BREAKING**: Moved from API 19 to minimum API level 21 (Lollipop / Android 5.0) with corresponding Chromium minimum release M37.
 * **BREAKING**: Replaced Fabric/Crashlytics with Sentry for crash reporting
   * build.gradle changes:
-    ```
+    ```gradle
     android {
       compileOptions {
         sourceCompatibility = JavaVersion.VERSION_1_8
@@ -65,10 +65,21 @@ Include major new functionality that they may need to cater to, and anything tha
     ```
 * **BREAKING**: KMManager API (deprecating use of cloud keyboard catalog info and using embedded browser for keyboard search)
   * - [showLanguageList()](https://help.keyman.com/developer/engine/android/current-version/KMManager/showLanguageList)
-* KMManager API ("Custom" property for keyboards/lexical models no longer tracked)
-  * Deprecated `KMManager.KMKey_CustomKeyboard` and `KMManager.KMKey_CustomModel` properties
+* Deprecated KMManager API ("Custom" property for keyboards/lexical models no longer tracked)
+  * `KMManager.KMKey_CustomKeyboard`
+  * `KMManager.KMKey_CustomModel`
 * Use keyboard / lexical model packages instead of standalone .js files
   * Keyboards now strictly installed from .kmp keyboard packages. 3rd party apps should include their "default" keyboard and lexical model packages at the project's `assets/` level. KMManager will extract them into `assets/packages/` and `assets/models/` respectively. (No longer append version string to .js keyboard file and manually copy to `assets/cloud/` folder)
+    * build.gradle changes:
+    ```gradle
+    android {
+      // Don't compress kmp files so they can be copied via AssetManager
+      aaptOptions {
+        noCompress "kmp"
+      }
+    }
+    ```
+
 
 ## Linux
 
