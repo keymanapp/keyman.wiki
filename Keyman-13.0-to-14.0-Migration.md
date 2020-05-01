@@ -65,8 +65,8 @@ Include major new functionality that they may need to cater to, and anything tha
     ```
 * **BREAKING**: KMManager API (deprecating use of cloud keyboard catalog info and using embedded browser for keyboard search)
   * - [showLanguageList()](https://help.keyman.com/developer/engine/android/current-version/KMManager/showLanguageList)
-* **BREAKING**: KMManager API ("Custom" property for keyboards/lexical models no longer tracked)
-  * Remove `KMManager.KMKey_CustomKeyboard` and `KMManager.KMKey_CustomModel` properties
+* KMManager API ("Custom" property for keyboards/lexical models no longer tracked)
+  * Deprecated `KMManager.KMKey_CustomKeyboard` and `KMManager.KMKey_CustomModel` properties
 
 ## Linux
 
