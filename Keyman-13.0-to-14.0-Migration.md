@@ -63,11 +63,10 @@ Include major new functionality that they may need to cater to, and anything tha
       implementation 'io.sentry:sentry-android:2.0.1'
     }
     ```
-* **BREAKING**: KMManager API (deprecating use of cloud keyboard catalog info and using embedded browser for keyboard search)
-  * - [showLanguageList()](https://help.keyman.com/developer/engine/android/current-version/KMManager/showLanguageList)
-* Deprecated KMManager API ("Custom" property for keyboards/lexical models no longer tracked)
-  * `KMManager.KMKey_CustomKeyboard`
-  * `KMManager.KMKey_CustomModel`
+* **BREAKING**: Deprecated KMManager APIs
+  * [KMManager.showLanguageList()](https://help.keyman.com/developer/engine/android/current-version/KMManager/showLanguageList) - KMEA no longer uses cloud keyboard catalog, so showLanguageList() no longer displays. (Embedded browser used to search for keyboards)
+  * `KMManager.KMKey_CustomKeyboard` - "Custom" property for keyboards no longer tracked
+  * `KMManager.KMKey_CustomModel` - "Custom" property for lexical models no longer tracked
 * Use keyboard / lexical model packages instead of standalone .js files
   * Keyboards now strictly installed from .kmp keyboard packages. 3rd party apps should include their "default" keyboard and lexical model packages at the project's `assets/` level. KMManager will extract them into `assets/packages/` and `assets/models/` respectively. (No longer append version string to .js keyboard file and manually copy to `assets/cloud/` folder)
     * build.gradle changes:
