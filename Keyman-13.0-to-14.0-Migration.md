@@ -67,6 +67,8 @@ Include major new functionality that they may need to cater to, and anything tha
   * - [showLanguageList()](https://help.keyman.com/developer/engine/android/current-version/KMManager/showLanguageList)
 * KMManager API ("Custom" property for keyboards/lexical models no longer tracked)
   * Deprecated `KMManager.KMKey_CustomKeyboard` and `KMManager.KMKey_CustomModel` properties
+* Use keyboard / lexical model packages instead of standalone .js files
+  * Keyboards now strictly installed from .kmp keyboard packages. 3rd party apps should include their "default" keyboard and lexical model packages at the project's `assets/` level. KMManager will extract them into `assets/packages/` and `assets/models/` respectively. (No longer append version string to .js keyboard file and manually copy to `assets/cloud/` folder)
 
 ## Linux
 
