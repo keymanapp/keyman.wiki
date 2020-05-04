@@ -45,6 +45,7 @@ Include major new functionality that they may need to cater to, and anything tha
 ## macOS
 
 ## iOS
+Requires linking with Sentry.framework.
 
 ## Android
 
