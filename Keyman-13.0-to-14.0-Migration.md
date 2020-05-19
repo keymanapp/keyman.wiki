@@ -79,6 +79,7 @@ Requires linking with Sentry.framework.
       }
     }
     ```
+  * KMEA no longer includes sil_euro_latin as a default installed keyboard.
 
 
 ## Linux
