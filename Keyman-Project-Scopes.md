@@ -4,7 +4,7 @@ The Keyman project is quite large. At last count, there were over 1800 different
 
 We have defined a nested set of project scopes. At the top level, we use platform targets (e.g. `android`, `windows`), `developer`, and a couple of umbrella categories (`common`, `oem`). Within each of these scopes, we have further broken down into sub scopes that attempt to bucket the logical layout of the projects within the parent scope.
 
-Not everything gets a scope. Once we get down a couple of layers, we start to use project-level namespacing. These project-level namespaces should inherit from the parent scope, but are currently inconsistent. See [Project-level scopes]() for more detail.
+Not everything gets a scope. Once we get down a couple of layers, we start to use project-level namespacing. These project-level namespaces should inherit from the parent scope, but are currently inconsistent. See [Project-level scopes](#Project-level-scopes) for more detail.
 
 Scopes appear in various places:
 
@@ -182,40 +182,39 @@ Delphi (Windows/Developer):
 | Keyman.UI
 | Keyman.Winapi
 
-
-
 Notes on Delphi scopes:
-console.	a meta-scope that allows console interaction
-ui.		a meta-scope that allows UI interaction
-system.	a meta-scope that prohibits UI or console interaction
+* **console.**	a meta-scope that allows console interaction
+* **ui.**		a meta-scope that allows UI interaction
+* **system.**       a meta-scope that prohibits UI or console interaction
 
 Windows (C++): 
-?
+    **?**
 
 iOS:
-Swift doesn’t do namespaces.
+    Swift doesn’t do namespaces.
 
 macOS:
-?
+    ?
 
 Linux:
-?
+    ?
 
 Web:
-com.keyman.?
-.dom, .dom.targets, .dom.utils (for browser-focused code)
-.keyboards
-Currently split between keyboard-processor (keyboard definitions) and Web (resource management).
-As a low priority, I’ve noted that keyboard-processor’s .keyboards classes could serve as their own package… a “keyboard-types” to mirror “lexical-model-types.”
-.osk (OSK-related)
-.text, .text.prediction (for text processing)
-.text: keyboard-processor and input-processor
-.text.prediction:  input-processor and lexical-model-layer
-.utils
-Common utility code.  After #3130 and #3132 (both in review), specified entirely within web-utils.
+* com.keyman.?
+    * .dom, .dom.targets, .dom.utils (for browser-focused code)
+    * .keyboards
+        * Currently split between keyboard-processor (keyboard definitions) and Web (resource management).
+            * As a low priority, I’ve noted that keyboard-processor’s .keyboards classes could serve as their own package… a “keyboard-types” to mirror "lexical-model-types."
+    * .osk (OSK-related)
+    * .text, .text.prediction (for text processing)
+        * .text: keyboard-processor and input-processor
+        * .text.prediction:  input-processor and lexical-model-layer
+    * .utils
+        * Common utility code.  After [#3130](https://github.com/keymanapp/keyman/pull/3130) and [#3132](https://github.com/keymanapp/keyman/pull/3132) (both in review), specified entirely within web-utils.
 
 	Of course, these (for Web) may be (mostly) going the way of the dodo (i.e, extinct, like IE) in the near future.
-Other places we use scopes
+
+## Other places we use scopes ##
 We should be seeking to use consistent scoping for other locations as well. For example, on help.keyman.com MD recently introduced some namespacing to PHP.
 
 com\keyman
