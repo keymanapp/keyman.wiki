@@ -22,43 +22,9 @@ so it would stay in more firmly.
   * `test:` applies for unit test changes. Use GitHub label **modification**.
   * `auto:` for automatically-created PRs, such as version increments. Use GitHub label **auto**
 
-* If appropriate, include one scope in your commit message. A scope may include a sub-scope; if the work does not belong in a sub-scope, use the parent scope. Scopes correspond roughly to folder names.
+* The master source for commit types is in /resources/scopes/commit-types.json.
 
-  * `android` -- Keyman for Android
-    * `android/app` -- KMAPro project, including configuration
-    * `android/browser` -- Web browser in KMAPro project
-    * `android/engine` -- KMEA project, including system keyboard extension
-    * `android/oem` -- Android projects in oem folder
-  * `ci` -- Continuous Integration; use a platform scope in preference to this scope if possible
-  * `common` -- use this for `resources` and `common` folders and other common code
-    * `common/core` -- Keyman Core project
-    * `common/lmlayer` -- Predictive Text components (note GitHub label is currently **web-lm-layer**)
-  * `developer` -- Keyman Developer (including Windows and JS components)
-    * `developer/compiler` -- Compilers (command line and within IDE)
-    * `developer/ide` -- Any IDE-related work
-    * `developer/tools` -- Other tools (e.g. kmdecomp, kmconvert)
-  * `ios` -- Keyman for iPhone and iPad
-    * `ios/app` -- Keyman project 
-    * `ios/browser` -- Web browser within Keyman project
-    * `ios/engine` -- KeymanEngine project
-    * `ios/oem` -- iOS projects in oem folder
-  * `linux` -- Keyman for Linux
-    * `linux/config` -- Configuration scripts
-    * `linux/engine` -- Keyman Engine
-    * `linux/ibus` -- Ibus Integration
-    * `linux/oem` -- Linux projects in oem folder
-  * `mac` -- Keyman for macOS
-    * `mac/config` -- Configuration utility
-    * `mac/engine` -- Keyman Engine for macOS
-    * `mac/oem` -- macOS projects in oem folder
-  * `web` -- KeymanWeb
-    * `web/engine` -- KeymanWeb Engine; components common to web, android and ios
-    * `web/oem` -- web projects in oem folder
-    * `web/ui` -- KeymanWeb UI components
-  * `windows` -- Keyman Desktop
-    * `windows/config` -- Keyman Configuration
-    * `windows/engine` -- keyman, keyman32, keyman64, keymanx64, kmcomapi, tsysinfo and other Engine projects
-    * `windows/oem` -- Windows projects in oem folder
+* If appropriate, include one [scope](https://github.com/keymanapp/keyman/wiki/Keyman-Project-Scopes) in your commit message.
 
 * If your commit crosses multiple scopes, consider breaking it into multiple commits. This helps reviewers!
 
