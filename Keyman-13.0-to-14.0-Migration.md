@@ -47,6 +47,10 @@ Include major new functionality that they may need to cater to, and anything tha
 ## iOS
 Requires linking with Sentry.framework.
 
+- The old `LanguageResource` `protocol` has been reworked, with `AnyLanguageResource` taking its place.
+   - `LanguageResource` still exists, but now uses an `associatedtype`, which restricts its use in return types and some variable declarations.
+   - `AnyLanguageResource` is equivalent for cases that don't rely upon the specific resource type, perfectly matching the original version of the `protocol`.
+
 ## Android
 
 * **BREAKING**: Moved from API 19 to minimum API level 21 (Lollipop / Android 5.0) with corresponding Chromium minimum release M37.
