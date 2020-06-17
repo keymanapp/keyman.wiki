@@ -51,6 +51,19 @@ Requires linking with Sentry.framework.
    - `LanguageResource` still exists, but now uses an `associatedtype`, which restricts its use in return types and some variable declarations.
    - `AnyLanguageResource` is equivalent for cases that don't rely upon the specific resource type, perfectly matching the original version of the `protocol`.
 
+#### Deprecated APIs (still functional, but designated for future removal)
+- `KeymanPackage.parse` no longer needs a completion block
+   - The new version has been added that is explicitly synchronous and directly returns the old completion block's parameter.
+   - The old version is still in-place and functions as before - synchronously.
+- Similarly, multiple `ResourceFileManager` methods no longer need completion blocks, also directly returning the values they provided.
+  - Exception:  `promptPackageInstall`, which is asynchronous due to user interaction.
+  - Affects two `prepareKMPInstall` versions and `finalizePackageInstall`.
+- `Manager`:
+  - `addKeyboard` and `addLexicalModel` deprecated in favor of the new `ResourceFileManager.install` variants
+  - `preloadFiles` also deprecated in favor of KMP-based installation, which should also use the method listed above.
+
+Note that applications using the KeymanEngine framework should consider use of the `Migrations.migrate(storage:)` method, as the file organization scheme and file lookup patterns used internally by KeymanEngine have changed slightly.
+
 ## Android
 
 * **BREAKING**: Moved from API 19 to minimum API level 21 (Lollipop / Android 5.0) with corresponding Chromium minimum release M37.
