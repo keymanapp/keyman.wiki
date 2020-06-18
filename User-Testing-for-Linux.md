@@ -7,7 +7,7 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] Verify `linux/history.md` contains all the current changes
 
 ## Gather Assets for Testing ##
-- [ ] Ubuntu 18.04 Bionic - VMN or physical okay
+- [ ] Ubuntu 18.04 Bionic or Ubuntu 20.04 Focal - VMN or physical okay
 
 ## Setup Steps ##
 - [ ] Uninstall previous versions of Keyman for Linux on the system
