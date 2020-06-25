@@ -63,7 +63,7 @@ Make sure the environment variable `TIER` is correctly set on the build agent. (
 
 ## Website updates ##
 
-1. `keyman.com/_includes/includes.servervars.php`: update stable and beta version numbers
+1. `keyman.com/_includes/2020/KeymanVersion.php`: update stable and beta version numbers
 
 # Moving to stable release
 
