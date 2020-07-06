@@ -14,7 +14,7 @@ You can make good use of HISTORY.md for populating this initially.
 
 Keyman 14.0 moves to a synchronized build number across all platforms. This means that for some critical fixes there may be a release that impacts only one platform, but all platforms will have a version bump. We considered the advantages of having consistent versioning outweighed this one situation. The plan going forward is that we will bundle sets of bug fixes across multiple platforms for stable releases, to avoid this situation.
 
-We anticipate renaming the Keyman Desktop and Keyman Developer installers to exclude the final `.0`, e.g. `keymandesktop-14.0.99.exe` instead of `keymandesktop-14.0.99.0.exe`.
+We anticipate renaming the Keyman for Windows and Keyman Developer installers to exclude the final `.0`, e.g. `keyman-14.0.99.exe` instead of `keymandesktop-14.0.99.0.exe`. See Windows section for more on the name of Keyman Desktop.
 
 # Significant and Breaking Changes for Developers
 
@@ -33,14 +33,17 @@ Include major new functionality that they may need to cater to, and anything tha
 
 ## Windows
 
-* Keyman Desktop now uses Chromium to host all web-based UI (e.g. Keyman Configuration).
+* **BREAKING**: Keyman Desktop will be known as Keyman for Windows from version 14.0 and later. Some filenames may change as a result. No APIs will change.
+* **BREAKING**: Keyman for Windows version numbers will be presented with only three components rather than four, matching other platforms. Executable files will continue to use Windows standard resource four-component versions.
+
+* Keyman for Windows now uses Chromium to host all web-based UI (e.g. Keyman Configuration).
   * Help, Hint dialogs were moved from keyman.exe to kmshell.exe to facilitate this. This means a small change in keyman.exe's shutdown sequence.
   * Hint banners in the On Screen Keyboard were removed. This is a minor loss in functionality.
   * IE-specific weirdisms in the UI .xsl files may need to be resolved for Keyman Engine users.
   * **BREAKING**: Keyman Engine no longer supports the keyboard usage page (usage.htm). This was a security and architectural decision which we were forced to take when we integrated with Chromium -- keyman.exe necessarily operates in a higher security level (uiAccess=true in the manifest) in order to interop with other process keyboard input. This means that hosting arbitrary web pages (usage.htm) is dangerous and Chromium does not run in this context without modification. However, only one keyboard published in the repository included a usage.htm: sil_euro_latin 'European Latin' (and its variants). This is a loss in functionality for which we are considering ways to address in the future, but it is currently unlikely that we can reintroduce web-based functionality like this.
   * On a more positive note, Keyman Engine now has no dependencies on Chromium or IE. All web-based UI interactions are in kmshell.exe.
 
-* User interface localization is now managed through Crowdin and updates and new translations are bundled with Keyman Desktop. The old tavultesoft.com-based online localization tool has been retired. Manual editing of the localization files may lead to inconsistencies with the Crowdin sources.
+* User interface localization is now managed through Crowdin and updates and new translations are bundled with Keyman for Windows. The old tavultesoft.com-based online localization tool has been retired. Manual editing of the localization files may lead to inconsistencies with the Crowdin sources.
 
 * **BREAKING**: The bootstrap installer has been significantly rewritten. It now supports a streamlined download and install experience, with a small initial download that then downloads both the .msi and relevant keyboards. The website will provide this file with a name that allows for a 'bundled' download experience, such as `keyman-setup.khmer_angkor.km.exe`. (**TBD**: new command line and file naming experience). Furthermore, the bootstrap installer will locate .kmp files in the same folder as it, and offer them for installation at the same time. Finally, the bootstrap installer will allow the user to pick a specific language to associate with a keyboard at first install; the initial value will also be propagated from the website with the 'bundled' experience noted above.
 
@@ -121,4 +124,4 @@ Note that applications using the KeymanEngine framework should consider use of t
 
 ## Windows
 
-* The delineation between Keyman Engine and Keyman Desktop is currently blurry and needs further work. It is likely that embedders of Keyman Engine will need kmshell.exe for some operations but this has not yet been assessed.
+* The delineation between Keyman Engine for Windows and Keyman for Windows is currently blurry and needs further work. It is likely that embedders of Keyman Engine will need kmshell.exe for some operations but this has not yet been assessed.
