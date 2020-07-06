@@ -42,6 +42,10 @@ Include major new functionality that they may need to cater to, and anything tha
 
 * User interface localization is now managed through Crowdin and updates and new translations are bundled with Keyman Desktop. The old tavultesoft.com-based online localization tool has been retired. Manual editing of the localization files may lead to inconsistencies with the Crowdin sources.
 
+* **BREAKING**: The bootstrap installer has been significantly rewritten. It now supports a streamlined download and install experience, with a small initial download that then downloads both the .msi and relevant keyboards. The website will provide this file with a name that allows for a 'bundled' download experience, such as `keyman-setup.khmer_angkor.km.exe`. (TBD: new interface)
+
+* Keyman Engine for Windows now supports `IKeymanKeyboardsInstalled2`, `IKeymanKeyboardFile2`, `IKeymanPackagesInstalled2` and `IKeymanPackageFile2`, all of which add a single new method `Install2`. This new method enables installation of a Keyman keyboard without a corresponding install of the input method for the default language, allowing for a single user step install of keyboard + specific language.
+
 ## macOS
 
 ## iOS
