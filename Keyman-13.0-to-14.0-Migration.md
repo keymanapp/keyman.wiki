@@ -55,19 +55,25 @@ Include major new functionality that they may need to cater to, and anything tha
 Requires linking with Sentry.framework.
 
 - The old `LanguageResource` `protocol` has been reworked, with `AnyLanguageResource` taking its place.
-   - `LanguageResource` still exists, but now uses an `associatedtype`, which restricts its use in return types and some variable declarations.
-   - `AnyLanguageResource` is equivalent for cases that don't rely upon the specific resource type, perfectly matching the original version of the `protocol`.
+    - `LanguageResource` still exists, but now uses an `associatedtype`, which restricts its use in return types and some variable declarations.
+    - `AnyLanguageResource` is equivalent for cases that don't rely upon the specific resource type, perfectly matching the original version of the `protocol`.
+- New API: `ResourceDownloadManager.downloadPackage(forFullID:from:withNotifications:completionBlock)`
+    - This function downloads a package for a known resource from a known location and automatically parses it (as with `KeymanPackage.parse`), preparing it for installation or returning errors that arise during such attempts.
+    - This pairs well with...
+- New API:  `ResourceFileManager.install(resourceWithID:from:)`
+    - Given a parsed/prepared package and the ID of a resource within it it, this function installs that resource within KeymanEngine.
+    - It will also examine the contents of the package for potential updates and perform them automatically.
 
 #### Deprecated APIs (still functional, but designated for future removal)
 - `KeymanPackage.parse` no longer needs a completion block
-   - The new version has been added that is explicitly synchronous and directly returns the old completion block's parameter.
-   - The old version is still in-place and functions as before - synchronously.
+    - The new version has been added that is explicitly synchronous and directly returns the old completion block's parameter.
+    - The old version is still in-place and functions as before - synchronously.
 - Similarly, multiple `ResourceFileManager` methods no longer need completion blocks, also directly returning the values they provided.
-  - Exception:  `promptPackageInstall`, which is asynchronous due to user interaction.
-  - Affects two `prepareKMPInstall` versions and `finalizePackageInstall`.
+   - Exception:  `promptPackageInstall`, which is asynchronous due to user interaction.
+   - Affects two `prepareKMPInstall` versions and `finalizePackageInstall`.
 - `Manager`:
-  - `addKeyboard` and `addLexicalModel` deprecated in favor of the new `ResourceFileManager.install` variants
-  - `preloadFiles` also deprecated in favor of KMP-based installation, which should also use the method listed above.
+   - `addKeyboard` and `addLexicalModel` deprecated in favor of the new `ResourceFileManager.install` variants
+   - `preloadFiles` also deprecated in favor of KMP-based installation, which should also use the method listed above.
 
 Note that applications using the KeymanEngine framework should consider use of the `Migrations.migrate(storage:)` method, as the file organization scheme and file lookup patterns used internally by KeymanEngine have changed slightly.
 
