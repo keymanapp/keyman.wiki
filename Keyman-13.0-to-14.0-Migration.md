@@ -95,12 +95,14 @@ Note that applications using the KeymanEngine framework should consider use of t
     }
     ```
 * **BREAKING**: Deprecated KMManager APIs
-  * [KMManager.showLanguageList()](https://help.keyman.com/developer/engine/android/current-version/KMManager/showLanguageList) - KMEA no longer uses cloud keyboard catalog, so showLanguageList() no longer displays. (Embedded browser used to search for keyboards)
-  * `KMManager.KMKey_CustomKeyboard` - "Custom" property for keyboards no longer tracked
-  * `KMManager.KMKey_CustomModel` - "Custom" property for lexical models no longer tracked
+  * [KMManager.showLanguageList()](https://help.keyman.com/developer/engine/android/current-version/KMManager/showLanguageList) - KMEA no longer uses cloud keyboard catalog, so showLanguageList() no longer displays. (Embedded browser used to search for keyboards) (Updated)
+  * `KMManager.KMKey_CustomKeyboard` - "Custom" property for keyboards no longer tracked (no change to help.keyman.com)
+  * `KMManager.KMKey_CustomModel` - "Custom" property for lexical models no longer tracked (no change to help.keyman.com)
+  * `addKeyboard` - Deprecate syntax using HashMap<string, string>. Replace with &lt;Keyboard>
 * **BREAKING**: Changed KMManager APIs
   * [KMManager.getLatestKeyboardFileVersion()] - Syntax **may** change from (String packageID, String keyboardID) to (String languageID, String keyboardID)
-* Feature: Add action GLOBE_KEY_ACTION_SHOW_SYSTEM_KEYBOARDS that brings up Android input method picker
+* Feature: Add getDefaultKeyboard() and setDefaultKeyboard (wip)
+* Feature: Add action GLOBE_KEY_ACTION_SHOW_SYSTEM_KEYBOARDS that brings up Android input method picker (Updated)
 * Use keyboard / lexical model packages instead of standalone .js files
   * Keyboards now strictly installed from .kmp keyboard packages. 3rd party apps should include their "default" keyboard and lexical model packages at the project's `assets/` level. KMManager will extract them into `assets/packages/` and `assets/models/` respectively. (No longer append version string to .js keyboard file and manually copy to `assets/cloud/` folder)
     * build.gradle changes:
