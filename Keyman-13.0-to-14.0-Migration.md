@@ -57,12 +57,14 @@ Requires linking with Sentry.framework.
 - The old `LanguageResource` `protocol` has been reworked, with `AnyLanguageResource` taking its place.
     - `LanguageResource` still exists, but now uses an `associatedtype`, which restricts its use in return types and some variable declarations.
     - `AnyLanguageResource` is equivalent for cases that don't rely upon the specific resource type, perfectly matching the original version of the `protocol`.
-- New API: `ResourceDownloadManager.downloadPackage(forFullID:from:withNotifications:completionBlock)`
-    - This function downloads a package for a known resource from a known location and automatically parses it (as with `KeymanPackage.parse`), preparing it for installation or returning errors that arise during such attempts.
+- New API: `ResourceDownloadManager.downloadPackage(withKey:from:withNotifications:completionBlock)`
+    - This function downloads a package from a known location and automatically parses it (as with `KeymanPackage.parse`), preparing it for installation or returning errors that arise during such attempts.
+    - If the `completionBlock` parameter's closure declares its first parameter as a specific type of package, `downloadPackage` will perform error-handling should the package type not match.
     - This pairs well with...
 - New API:  `ResourceFileManager.install(resourceWithID:from:)`
     - Given a parsed/prepared package and the ID of a resource within it it, this function installs that resource within KeymanEngine.
     - It will also examine the contents of the package for potential updates and perform them automatically.
+- The KeymanPackage class is now much more fully fleshed-out, providing many package-oriented properties and methods.
 
 #### Deprecated APIs (still functional, but designated for future removal)
 - `KeymanPackage.parse` no longer needs a completion block
