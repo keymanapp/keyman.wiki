@@ -65,6 +65,9 @@ Requires linking with Sentry.framework.
     - Given a parsed/prepared package and the ID of a resource within it it, this function installs that resource within KeymanEngine.
     - It will also examine the contents of the package for potential updates and perform them automatically.
 - The KeymanPackage class is now much more fully fleshed-out, providing many package-oriented properties and methods.
+- The keyboard and lexical model download notifications (such as `KeyboardDownloadCompleted` have been removed in favor of package-oriented variants (such as `PackageDownloadCompleted`).
+    - They generally return a `KeymanPackage.Key` identifying the triggering package.
+    - As the `Completed` version represents a successful download, it will instead provide the downloaded `KeymanPackage` instance.
 
 #### Deprecated APIs (still functional, but designated for future removal)
 - `KeymanPackage.parse` no longer needs a completion block
