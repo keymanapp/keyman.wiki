@@ -68,6 +68,8 @@ Requires linking with Sentry.framework.
 - The keyboard and lexical model download notifications (such as `KeyboardDownloadCompleted` have been removed in favor of package-oriented variants (such as `PackageDownloadCompleted`).
     - They generally return a `KeymanPackage.Key` identifying the triggering package.
     - As the `Completed` version represents a successful download, it will instead provide the downloaded `KeymanPackage` instance.
+    - Technically **BREAKING**, though with low likelihood of actual use.  (Did not affect FV apps)
+- User installation of new keyboards should utilize the new `KeyboardSearchViewController`.
 
 #### Deprecated APIs (still functional, but designated for future removal)
 - `KeymanPackage.parse` no longer needs a completion block
@@ -79,6 +81,11 @@ Requires linking with Sentry.framework.
 - `Manager`:
    - `addKeyboard` and `addLexicalModel` deprecated in favor of the new `ResourceFileManager.install` variants
    - `preloadFiles` also deprecated in favor of KMP-based installation, which should also use the method listed above.
+- `APIKeyboardRepository` and related classes/protocols are now deprecated.
+- `APILexicalModelRepository` and related classes/protocols are now outright obsoleted.
+    - pending #3402
+- `LanguageViewController` and `LanguageDetailViewController`, both views previously used by users to install keyboards, are now outright obsoleted.
+    - pending #3402
 
 Note that applications using the KeymanEngine framework should consider use of the `Migrations.migrate(storage:)` method, as the file organization scheme and file lookup patterns used internally by KeymanEngine have changed slightly.
 
