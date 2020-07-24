@@ -82,9 +82,9 @@ Requires linking with Sentry.framework.
    - `addKeyboard` and `addLexicalModel` deprecated in favor of the new `ResourceFileManager.install` variants
    - `preloadFiles` also deprecated in favor of KMP-based installation, which should also use the method listed above.
 - `APIKeyboardRepository` and related classes/protocols are now deprecated.
-- `APILexicalModelRepository` and related classes/protocols are now outright obsoleted.
+- **BREAKING** `APILexicalModelRepository` and related classes/protocols are now outright obsoleted.
     - pending #3402
-- `LanguageViewController` and `LanguageDetailViewController`, both views previously used by users to install keyboards, are now outright obsoleted.
+- **BREAKING** `LanguageViewController` and `LanguageDetailViewController`, both views previously used by users to install keyboards, are now outright obsoleted.
     - pending #3402
 
 Note that applications using the KeymanEngine framework should consider use of the `Migrations.migrate(storage:)` method, as the file organization scheme and file lookup patterns used internally by KeymanEngine have changed slightly.
