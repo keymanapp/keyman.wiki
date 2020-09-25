@@ -115,6 +115,7 @@ Note that applications using the KeymanEngine framework should consider use of t
   * [KMManager.getLatestKeyboardFileVersion()] - Syntax **may** change from (String packageID, String keyboardID) to (String languageID, String keyboardID)
 * Feature: Add getDefaultKeyboard() and setDefaultKeyboard (wip)
 * Feature: Add action GLOBE_KEY_ACTION_SHOW_SYSTEM_KEYBOARDS that brings up Android input method picker (Updated)
+* Addition: Add getLanguagePredictionPreferenceKey and getLanguageCorrectionPreferenceKey but note they're intended only for KMAPro
 * Use keyboard / lexical model packages instead of standalone .js files
   * Keyboards now strictly installed from .kmp keyboard packages. 3rd party apps should include their "default" keyboard and lexical model packages at the project's `assets/` level. KMManager will extract them into `assets/packages/` and `assets/models/` respectively. (No longer append version string to .js keyboard file and manually copy to `assets/cloud/` folder)
     * build.gradle changes:
