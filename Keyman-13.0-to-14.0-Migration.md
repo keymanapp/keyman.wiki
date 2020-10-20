@@ -138,6 +138,10 @@ Note that applications using the KeymanEngine framework should consider use of t
 * **BREAKING**: No longer testing against legacy Edge.
 * **DEPRECATED**:  When language-specific wordbreaking is needed, custom lexical models (dictionaries) should specify a core `wordbreaker` algorithm that can break all words in a string at once, rather than only the last word in a context.
   - `wordbreak` will still be useful when running under Keyman 12 and 13. 
+  - if `wordbreak` is specified but `wordbreaker` is not, it will be incompatible with version 14.0's enhanced correction features.
+* 14.0 brings significant enhancements to predictive text when models are able to provide a way to efficiently "traverse" the lexicon.
+  - This is handled automatically for compiled wordlist-based models, even those compiled in previous versions of Keyman.
+  - Custom models (which are currently not possible to compile within Developer) should refer to the new `LexiconTraversal` type specified within the `@keymanapp/models-types` package.  Models must implement this type and the related `LexicalModel.traverseFromRoot()` to be compatible with these enhancements.
 
 ## Developer
 
