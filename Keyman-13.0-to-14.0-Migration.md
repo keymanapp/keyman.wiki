@@ -136,7 +136,7 @@ Note that applications using the KeymanEngine framework should consider use of t
 
 * **BREAKING**: Ceased support for Internet Explorer altogether.
 * **BREAKING**: No longer testing against legacy Edge.
-* **DEPRECATED**:  Custom lexical models (dictionaries) should specify a core `wordbreaker` algorithm that can break all words in a string at once, rather than only the last word in a context.
+* **DEPRECATED**:  When language-specific wordbreaking is needed, custom lexical models (dictionaries) should specify a core `wordbreaker` algorithm that can break all words in a string at once, rather than only the last word in a context.
   - `wordbreak` will still be useful when running under Keyman 12 and 13. 
 
 ## Developer
