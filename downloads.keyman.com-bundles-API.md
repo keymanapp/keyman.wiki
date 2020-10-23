@@ -17,7 +17,7 @@ This internal-use-only API is intended for use by api.keyman.com and (*.)keyman.
     * `current`: returns latest version of each bundle
     * `missing`: returns bundles that have never been built
     * `outdated`: returns bundles that contain old versions of either Keyman Desktop or keyboard
-    * `expired`: returns bundles that could be deleted because they are no longer offered for downlaod through keyman.com
+    * `expired`: returns bundles that could be deleted because they are no longer offered for download through keyman.com
 
 ## Returns
 
@@ -42,6 +42,10 @@ This internal-use-only API is intended for use by api.keyman.com and (*.)keyman.
   }, ...
 }
 ```
+
+## Maintenance Use
+
+Maintenance repository at https://github.com/mcdurdin/keyman-sprint-management includes a script `remove-expired-downloads.php` that can be used to generate a shell script to remove expired downloads from the download server.
 
 ## History
 
