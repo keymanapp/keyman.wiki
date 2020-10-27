@@ -12,14 +12,14 @@ so it would stay in more firmly.
 ## Commit 
 
 * We use the following commit types:
-  * `fix:` addresses a bug in the codebase. Should almost always have a corresponding issue. GitHub label **bug** should be applied.
-  * `feat:` adds a new feature to the codebase. GitHub label **enhancement** should be applied.
-  * `change:` makes a modification that is neither a bug fix nor a feature. Corresponds to GitHub label **modification**. You may find `docs:`, `style:`, or `refactor:` are a better fit.
-  * `chore:` makes a change to infrastructure which doesn't fit the above categories.
-  * `docs:` changes documentation only. Use GitHub label **modification**.
-  * `style:` is a format-only change. No change to code behaviour! Use GitHub label **modification**.
-  * `refactor:` applies for any small or large refactoring of the codebase, renaming variables, restructuring code. Use GitHub label **modification**.
-  * `test:` applies for unit test changes. Use GitHub label **modification**.
+  * `fix:` addresses a bug in the codebase. Should almost always have a corresponding issue. GitHub label **fix** should be applied.
+  * `feat:` adds a new feature to the codebase. GitHub label **feat** should be applied.
+  * `change:` makes a modification that is neither a bug fix nor a feature. Corresponds to GitHub label **chore**. You may find `docs:`, `style:`, or `refactor:` are a better fit.
+  * `chore:` makes a change to infrastructure which doesn't fit the above categories. (GH label **chore**).
+  * `docs:` changes documentation only. Use GitHub label **chore**.
+  * `style:` is a format-only change. No change to code behaviour! Use GitHub label **chore**.
+  * `refactor:` applies for any small or large refactoring of the codebase, renaming variables, restructuring code. Use GitHub label **chore**.
+  * `test:` applies for unit test changes. Use GitHub label **test**.
   * `auto:` for automatically-created PRs, such as version increments. Use GitHub label **auto**
 
 * The master source for commit types is in /resources/scopes/commit-types.json.
@@ -87,10 +87,9 @@ For cherry-picked branches we should add the `cherry-pick/` component. If the br
 
 ## Labels
 
-* Make sure your pull request labels correspond to the commits included. We have scoping labels for each platform, a few sub-scopes, and type labels `bug`, `enhancement`, and `modification`.
+* Make sure your pull request labels correspond to the commits included. We have scoping labels for each platform, a few sub-scopes, and type labels `bug`, `feat`, and `chore`.
 * If your PR is a cherry pick of another PR to another branch (e.g. from `master` to `stable-12.0`), include `cherry-pick`.
 * For PRs that target a stable release, include `stable`.
-* We prefer to leave a PR in draft if it is not ready, but you can mark a PR with `work-in-progress` if it is no longer in draft but is not ready (e.g. significant work has been identified on it)
 
 ## Milestone
 
