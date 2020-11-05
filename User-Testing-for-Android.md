@@ -4,18 +4,19 @@ These test procedures are to be run before any beta or stable build is published
 
 ## Visual Inspection of master branch
 - [ ] Verify latest CI Android build of master is successful on https://status.keyman.com/
-- [ ] Verify `android/history.md` contains all the current changes
+- [ ] Verify `/history.md` contains all the current changes
 
 ## Gather Assets for Testing ##
-- [ ] Physical Android phone (record device's Android -- version 4.4 KitKat or later)
-- [ ] External bluetooth keyboard that's paired with the Android device
-- [ ] External keyboard (European AZERTY layout with 102nd key)
+- [ ] Physical Android phone (record device's Android -- version 5.0 Lollipop or later)
+- [ ] External Bluetooth or USB QWERTY keyboard
+- [ ] External Bluetooth or USB AZERTY keyboard (European AZERTY layout with 102nd key)
 
 ## Setup Steps ##
 - [ ] Uninstall previous version of Keyman on the device (don't forget to reset user settings for the app; in Android Pie: Settings>Storage>Other apps>Keyman>Clear Storage)
 - [ ] Install test build APK
 - [ ] On device, disable internet connectivity
-- [ ] Start Keyman and select **Add a keyboard for your language**
+- [ ] Start Keyman and accept all the permission requests
+- [ ] On the initial **Get Started** menu, select **Add a keyboard for your language**
 - [ ] Verify error message "Cannot connect to Keyman server!" is displayed
 - [ ] Click OK to dismiss.  Close Keyman app
 - [ ] On device, enable internet connectivity
