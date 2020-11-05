@@ -17,7 +17,9 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] On device, disable internet connectivity
 - [ ] Start Keyman and accept all the permission requests
 - [ ] On the initial **Get Started** menu, select **Add a keyboard for your language**
-- [ ] Verify error message "Cannot connect to Keyman server!" is displayed
+- [ ] Verify "Install keyboard or dictionary" menu is displayed
+- [ ] Click on "Install from keyman.com"
+- [ ] Verify error message "Cannot connect to Keyman server!" is displayed"
 - [ ] Click OK to dismiss.  Close Keyman app
 - [ ] On device, enable internet connectivity
 - [ ] Start Keyman
