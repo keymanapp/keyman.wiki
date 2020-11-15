@@ -148,6 +148,8 @@ Note that applications using the KeymanEngine framework should consider use of t
 * Added ISO9995 key ids (e.g. `+ [SHIFT E01] > 'ooh'`). These compile down to their US VKeys so there is no change in compiled keyboards, but parsers of .kmn files may need to be aware of this.
 * KeymanWeb, Keyman for Android, and Keyman for iOS will no longer inject a U+25CC onto key caps that contain plain diacritics (#3039).
 * KeymanWeb, Keyman for Android, and Keyman for iOS will no longer inject the base key into the popup menu on phone devices (#3718).
+* notany() and context() are now supported for KeymanWeb, iOS, Android (#3816)
+* BCP 47 tags work better in Keyman Developer (#3818, #3819)
 
 # Known Issues
 
