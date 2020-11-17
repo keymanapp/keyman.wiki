@@ -1,4 +1,4 @@
-Nightly packages of Keyman for Linux are available on llso.
+Nightly alpha packages of Keyman for Linux are available on llso.
 
 ## Warning
 
