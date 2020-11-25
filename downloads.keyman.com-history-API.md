@@ -1,7 +1,7 @@
 # https://downloads.keyman.com/api/history
 
 ````
-GET https://downloads.keyman.com/api/history/<platform>
+GET https://downloads.keyman.com/api/history/<platform>/[version]
 ````
 
 Obtains the latest available history.md file contents for the specified platform.
@@ -13,6 +13,8 @@ This internal-use-only API is intended for use by api.keyman.com and (*.)keyman.
 ## Parameters
 * `<platform>`    The target platform.
 * `[version]`     The content format version to return. If omitted, returns version 1.0 format.
+    * 1.0 - Returns Keyman version history up to 13.0
+    * 2.0 - Returns Keyman version history from 14.0 onward
 
 ## Returns
 * JSON blob or HTTP/400 on invalid parameters
@@ -27,4 +29,5 @@ See [https://github.com/keymanapp/keyman/wiki/history.MD-format](https://github.
 
 ## History
 
+* API Version 2.0, 26 Nov 2020
 * API Version 1.0, 29 Sept 2017
