@@ -11,10 +11,10 @@ Obtains the latest available history.md file contents for the specified platform
 This internal-use-only API is intended for use by api.keyman.com and (*.)keyman.com and by maintenance tasks. It may change without notice. Do not use this API within Keyman or other apps or on 3rd party web sites.
 
 ## Parameters
-* `<platform>`    The target platform.
+* `<platform>`    The target platform. Required for API version 1.0.
 * `[version]`     The content format version to return. If omitted, returns version 1.0 format.
     * 1.0 - Returns Keyman version history up to 13.0
-    * 2.0 - Returns Keyman version history from 14.0 onward
+    * 2.0 - Returns Keyman version history from 14.0 onward. If platform isn't specified, the entire Keyman history for 14.0+ is returned.
 
 ## Returns
 * JSON blob or HTTP/400 on invalid parameters
