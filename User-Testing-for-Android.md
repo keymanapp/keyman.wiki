@@ -14,6 +14,10 @@ These test procedures are to be run before any beta or stable build is published
 ## Setup Steps ##
 - [ ] Uninstall previous version of Keyman on the device (don't forget to reset user settings for the app; in Android Pie: Settings>Storage>Other apps>Keyman>Clear Storage)
 - [ ] Install test build APK
+- [ ] Accept all the Android permission requests for storage (applies to Android 6.0 Marshmallow onward)
+
+### Network connectivity test 
+Skip testing this section for now, as these steps will be integrated into later tests.
 - [ ] On device, disable internet connectivity
 - [ ] Start Keyman and accept all the permission requests
 - [ ] On the initial **Get Started** menu, select **Add a keyboard for your language**
@@ -26,14 +30,31 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] On initial **Get Started** menu, select "Enable Keyman as system-wide keyboard" and do any necessary system steps to enable Keyman
 
 ----
+UI for these tests assume default English locale
 
 ## Menu Functionality Tests ##
 ### Get Started ###
-- [ ] Verify touching **Add a keyboard for your language** pulls up the **Add New Keyboard** menu
-- [ ] Verify touching **Enable Keyman as system-wide keyboard** pulls up system dialog for keyboards
-- [ ] Verify **Set Keyman as default keyboard** can be toggled on/off
-- [ ] Verify touching **More info** brings up the version page and Keyman Help page
-- [ ] Clear **Show 'Get Started' on startup** checkbox, close and re-open Keyman, and verify **Get Started** menu does not appear
+This tests the "Get Started" menu from a fresh installation
+- [ ] When the app loads, verify the "Get Started" menu is visible
+- [ ] From the "Get Started" menu, touch "Add a keyboard for your language"
+- [ ] Verify "Install Keyboard or Dictionary" menu appears
+- [ ] From the "Install Keyboard or Dictionary" menu, click the back arrow to return to "Get Started"
+- [ ] From the "Get Started" menu, touch "Enable Keyman as system-wide keyboard"
+- [ ] Verify Android system menus appear for controlling virtual keyboard
+- [ ] Scroll down and enable Keyman as a system keyboard.
+- [ ] On the "Attention" dialog, read and hit "OK" to dismiss the dialogs.
+- [ ] Touch the back button to return to "Get Started"
+- [ ] Verify "Enable Keyman as system-wide keyboard" now has a ticked checkbox.
+- [ ] From the "Get Started" menu,  touch "Set Keyman as default keyboard"
+- [ ] On the "Change keyboard" dialog, select Keyman
+- [ ] Verify on the "Get Started" menu that "Set Keyman as default keyboard" now has a ticked checkbox.
+- [ ] From the "Get Started" menu,  touch "More info"
+- [ ] Verify the Info page appears with a version string at the bottom of the page
+- [ ] Touch the back button to return to "Get Started"
+- [ ] From the "Get Started" menu, untick the last option 'Show "Get Started" on startup'
+- [ ] Close the "Get Started" menu and exit the app.
+- [ ] From the Android device, start Keyman for Android
+- [ ] Verify the "Get Started" menu does not appear.
 
 ### Add New Keyboard ###
 This menu is accessed via **Get Started** menu or the Settings button on the OSK
