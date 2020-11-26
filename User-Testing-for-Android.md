@@ -56,12 +56,14 @@ This tests the "Get Started" menu from a fresh installation
 - [ ] From the Android device, start Keyman for Android
 - [ ] Verify the "Get Started" menu does not appear.
 
-### Add New Keyboard ###
-This menu is accessed via **Get Started** menu or the Settings button on the OSK
+### Install Keyboard or Dictionary ###
+This menu is accessed via **Get Started** menu or the Settings button-->"Install Keyboard or Dictionary"
 - [ ] On the device, enable internet connectivity
+- [ ] Touch "Install from keyman.com"
 - [ ] Verify a new keyboard can be downloaded and selected
 - [ ] On the device, disable internet connectivity
-- [ ] Attempt to download another keyboard and verify device immediately displays a msg "No internet connection"
+- [ ] From "Install Keyboard or Dictionary", touch "Install from keyman.com"
+- [ ] Verify device displays a message "Cannot connect to Keyman server!"
 - [ ] On the device, re-enable internet connectivity
 
 ### Settings ###
