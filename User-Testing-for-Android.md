@@ -152,7 +152,7 @@ This tests the "CLOSE KEYMAN" button that's only available when Keyman is a syst
 - [ ] Display the OSK and verify the next system keyboard is enabled (e.g Google Gboard)
 
 #### External (Bluetooth) keyboard
-This test is run with an external bluetooth keyboard paired to the device
+This test is run with an external keyboard (USB or bluetooth) connected to the device
 - [ ] Start with English(EuroLatin SIL) as the selected keyboard
 - [ ] Verify OSK is not visible
 - [ ] Verify can type with numbers, letters, and punctuation
@@ -167,7 +167,7 @@ This test is run with an external bluetooth keyboard paired to the device
 
 #### External European AZERTY keyboard
 This test is run with an external European AZERTY keyboard paired to the device. It should contain the 102nd key `<>` on the bottom row next to the left-shift.
-- [ ] Start Keyman and Install French -> French keyboard
+- [ ] Start Keyman and install the French Basic keyboard
 - [ ] From the physical keyboard, type on the top letter row (azerty)
 - [ ] Verify `azerty` appears
 - [ ] Type on the 102nd key
@@ -181,10 +181,10 @@ This test is run with an external European AZERTY keyboard paired to the device.
 
 ### KMP distribution
 - [ ] Reset app settings (in Android Pie: Settings>Storage>Other apps>Keyman>Clear Storage)
-- [ ] Verify kmp [distribution](https://help.keyman.com/developer/10.0/guides/distribute/) successfully installs<br/>
+- [ ] Verify kmp [distribution](https://help.keyman.com/developer/current-version/guides/distribute/) successfully installs<br/>
  Example: [Khmer Angkor](https://downloads.keyman.com/keyboards/khmer_angkor/1.0.2/khmer_angkor.kmp)
-- [ ] Verify kmp successfully installs from Settings --> Add Keyboard from Device
+- [ ] Verify kmp successfully installs from Settings --> Install Keyboard or Dictionary --> Install from local file
 ----
 
 ## What's New Tests
-- [ ] Refer to the new changes in `android/history.md` and verify functionality
+- [ ] Refer to the new changes in `/HISTORY.md` and verify functionality
