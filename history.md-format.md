@@ -1,3 +1,11 @@
+
+## Keyman 14.0 onward
+All changes are kept in the `HISTORY.md` file at the repo's top level folder. The human-readable change log is automatically updated by the nightly build task. 
+
+Scopes should conform to the ones in `/resources/scopes/scopes.json`.
+
+## Keyman 13.0 and earlier
+
 Each platform (/android /ios /mac /windows /web /linux) has a `history.md` file in its top level folder that tracks the human-readable change log for that project.
 
 The log will be automatically parsed by various CI tools and also help.keyman.com, so it must be in a machine-readable structure as well. The structure is as follows - newer versions at top.
