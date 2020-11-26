@@ -28,21 +28,42 @@ sudo apt-get install keyman onboard
 - [ ] If the package includes a readme file, verify that it appears in the install window
 - [ ] If the package includes a welcome file, verify that it appears after installation
 - [ ] Verify the new keyboard appears in "Keyman Configuration"
-- [ ] Add the keyboard to GNOME
+- [ ] Verify the keyboard was added to GNOME
     - [ ] From Ubuntu, start "Settings" --> "Region & Language"
-    - [ ] In "Input Sources", click "+" to add input source
-    - [ ] Search for the language for the new keyboard under "Other"
-    - [ ] Click "Add"
+    - [ ] Verify the keyboard appears in the "Input Sources" list
     - [ ] Verify the language tag for the current keyboard appears on the top right of the screen (`"en"` for English")
 - [ ] Click Windows-spacebar to switch to the newly installed keyboard
 - [ ] In a text editor (gedit), verify that the newly installed keyboard can type
+
+## Add a keyboard for an additional language
+
+- [ ] From the launcher, start "Keyman Keyboard"
+- [ ] Verify "Keyman Configuration" panel appears
+- [ ] Click "Download", search for "EuroLatin", and click the "EuroLatin (SIL)" keyboard
+- [ ] Click "Install keyboard"
+- [ ] Verify that the readme appears in the install window
+- [ ] Click "Install" button
+- [ ] Verify that the welcome file appears after installation
+- [ ] Verify the new keyboard appears in "Keyman Configuration"
+- [ ] Add the keyboard for an additional language in GNOME
+    - [ ] From Ubuntu, start "Settings" --> "Region & Language"
+    - [ ] In "Input Sources", click "+" to add input source
+    - [ ] Search for the language (e.g. German) and select the "EuroLatin (SIL)" keyboard for that language (e.g. "German (EuroLatin (SIL))")
+    - [ ] Click "Add"
+    - [ ] Verify the language/keyboard combination appears in the "Input Sources" list
+    - [ ] Verify the language tag for the current keyboard appears on the top right of the screen (`"en"` for English")
+- [ ] Click Windows-spacebar to switch to the newly installed keyboard
+- [ ] In a text editor (gedit), verify that the newly installed keyboard can type (e.g. typing `:a` should result in `ä`)
 
 ## Install a package from disk
 - [ ] From the "Keyman Configuration" panel, click "Install"
 - [ ] Browse to a local .kmp file on disk and click "Open" to install it
 - [ ] If the package includes a readme file, verify that it appears in the install window
 - [ ] If the package includes a welcome file, verify that it appears after installation
-- [ ] Add the keyboard to GNOME (follow steps above)
+- [ ] Verify the keyboard was added to GNOME
+    - [ ] From Ubuntu, start "Settings" --> "Region & Language"
+    - [ ] Verify the keyboard appears in the "Input Sources" list
+    - [ ] Verify the language tag for the current keyboard appears on the top right of the screen
 - [ ] Click Windows-spacebar to switch to the newly installed keyboard
 - [ ] In a text editor, verify that the newly installed keyboard can type
 
@@ -55,6 +76,12 @@ sudo apt-get install keyman onboard
 - [ ] From the "Keyman Configuration" panel, select a keyboard and click "Help"
 - [ ] If the package does not include a welcome file verify that the "Help" button is disabled
 - [ ] If the package includes a welcome file, verify that it appears.
+
+## Options
+- [ ] From the "Keyman Configuration" panel, select the "EuroLatin (SIL)" keyboard and click "Options"
+- [ ] Verify the Options dialog appears.
+- [ ] Select a different keyboard that doesn't provide options
+- [ ] Verify the Options button is disabled.
 
 ## On Screen Keyboard tests
 - [ ] From the launcher, start "onboard"
