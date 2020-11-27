@@ -30,16 +30,6 @@ At this time, Keyman for iOS does not support external keyboard input.
 - [ ] Verify touching **More info** brings up an accurate version and "Getting Started" page.
 - [ ] Set **Don't show again** to checked, close and re-open Keyman, and verify **Get Started** menu does not appear
 
-### Settings ###
-- [ ] Installed Languages ... Add Language
-- [ ] Select an installed language ... Add (another) Keyboard
-- [ ] Select an installed language ... Dictionary
-- [ ] Turn on/off 'Enable Predictions' and validate each
-- [ ] Turn on/off 'Enable Corrections' and validate each
-- [ ] Validate that when both predictions and corrections are off, banner is not visible
-- [ ] Add/Remove dictionaries - validate
-- [ ] If multiple dictionaries are available, test swapping between them
-
 Note that the stated version will be inaccurate if run within the Simulator instead of on a physical device.
 
 ### Add New Keyboard ###
@@ -65,8 +55,19 @@ This menu is accessed via **Get Started** menu or **Settings** menu
 - [ ] Verify text can be cleared
 
 ### Info ###
-- [ ] Verify that the Keyman IOS version briefly appears and record the version
+- [ ] Verify that the Keyman iOS version briefly appears and record the version
 - [ ] Verify that the Info menu options matches that of the **More Info...** option from the **Get Started** menu option.
+- [ ] Verify that the Keyman iOS version matches the version string seen at (Home Screen) > [iOS] Settings > Keyman.
+
+### Settings ###
+- [ ] Installed Languages ... Add Language
+- [ ] Select an installed language ... Add (another) Keyboard
+- [ ] Select an installed language ... Dictionary
+- [ ] Turn on/off 'Enable Predictions' and validate each
+- [ ] Turn on/off 'Enable Corrections' and validate each
+- [ ] Validate that when both predictions and corrections are off, banner is not visible
+- [ ] Add/Remove dictionaries - validate
+- [ ] If multiple dictionaries are available, test swapping between them
 
 ## Keyboard Tests
 
@@ -81,20 +82,32 @@ This menu is accessed via **Get Started** menu or **Settings** menu
 - [ ] Verify long-press `1` key works
 - [ ] Verify long-press `0` key works
 - [ ] Verify backspace, space, and enter keys work
-- [ ] Verify **French: French** keyboard can be added via Settings
 
 Note that the shown EuroLatin2 is a highly customized keyboard explicitly designed for mobile.
 
-### **French: French** in-app
-- [ ] Verify that long-press `SHIFT` key works and allows selection of layers.
-- [ ] Ensure key inputs from the right-most selectable long-press layer works.
+### English: **US Basic** in-app
+- [ ] Verify that the **US Basic** keyboard can be downloaded through Settings > Installed Languages > `+`
+- [ ] Install the package for both English and Tagalog.
+- [ ] Set **English: US Basic** as the active in-app keyboard.
+- [ ] Verify that predictive text suggestions appear.
+- [ ] Set **Tagalog: US Basic** as the active in-app keyboard.
+- [ ] Verify that predictive text suggestions do _not_ appear.
+- [ ] Verify that long-press `123` key works, presenting options for a currency layer and a symbol layer.
+- [ ] Select the currency layer, then press the `£` key.
+- [ ] Verify that the keyboard outputs correctly and returns to the default layer.
+- [ ] Go to the symbol layer and press the `©` key.
+- [ ] Verify that the keyboard outputs correctly and remains on the symbol layer.
 - [ ] Revert to the default layer and ensure basic key inputs work.
-- [ ] Use the globe key to access the keyboard menu.
-- [ ] From the `Settings > Languages > French > French` menu, follow the "Help link" and ensure it connects properly to help.keyman.com.
-- [ ] From the `Settings > Languages > French > French` menu, scan the QR code with a phone and test that it links to the current version of that keyboard's public download page on keyman.com.
-- [ ] Returning to the app, delete the **French: French** keyboard via Settings.
-
-Note that the specified French keyboard lacks a customized keyboard layout for mobile, relying instead upon the default one provided by KeymanWeb.
+- [ ] Long-press `e` on the default layer and select a subkey.
+- [ ] Verify that the selected key produces the correct output.
+- [ ] From the `Settings > Languages > English > US Basic` menu, follow the "Help link" and ensure it displays appropriate help.
+  - (Should work both online and offline)
+- [ ] From the `Settings > Languages > English > US Basic` menu, scan the QR code with a phone and test that it links to the current version of that keyboard's public download page on keyman.com.
+- [ ] Returning to the app, delete the **US Basic** keyboard via Settings for Tagalog.
+- [ ] Set **English: US Basic** as the active in-app keyboard.
+- [ ] Verify that the keyboard appears correctly and ensure basic key inputs work.
+  - This is to ensure that uninstalling for one language doesn't adversely affect installations of the same resource for another language.
+- [ ] Delete the **US Basic** keyboard via Settings for English.
 
 ### Predictive Text
 - [ ] **TODO**
