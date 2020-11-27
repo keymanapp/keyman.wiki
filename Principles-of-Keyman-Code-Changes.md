@@ -54,13 +54,13 @@ Now you can probably see some potential for conflict between these principles. W
 
 These may be illustrated with real case studies.
 
-## U+25CC (#xxxx)
+## U+25CC ([#3039](https://github.com/keymanapp/keyman/pull/3039))
 
 We started adding a dotted circle to unattached diacritics to try and fix an issue on Android where unattached diacritics would display off-key. This however violates Principle 1 (and 5).
 
 In Keyman 14, we are winding this back, which in theory is a backward compatibility violation (principle 3). The keyboard may not display as intended on older versions of Keyman, where a keyboard designer has assumed the presence of the U+25CC. However, this conflict can be resolved by the keyboard designer if it is important, by including a custom OSK font which guarantees the display of the characters in the right way regardless of the version.
 
-## Showing the base key in the popup menu (#xxxx)
+## Showing the base key in the popup menu ([#3718](https://github.com/keymanapp/keyman/pull/3718))
 
 This design decision violates Principle 1. Somewhat less obviously, this ended up breaking Principle 5 too.
 
