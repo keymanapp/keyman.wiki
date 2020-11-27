@@ -8,11 +8,11 @@ We'll track the discussion in [this google doc](https://docs.google.com/document
 
 # Principles of Keyman Code Changes
 
-1. What the keyboard designer creates, we present, unmodified.
+**1. What the keyboard designer creates, we present, unmodified.**
 
 For example, we don't make changes to the keyboard key caps, nor do we insert an extra key into a popup menu. We process the rules according to the documented specification and we don't deviate from that.
 
-2. Engine backward compatibility: A compiled keyboard or model, compiled in an earlier version MUST work unmodified in a later version
+**2. Engine backward compatibility: A compiled keyboard or model, compiled in an earlier version MUST work unmodified in a later version.**
 
 Remember that we don't control all keyboards and models. There are many, many keyboards not in our repository, and there will also be models that are not in our repository.
 
@@ -22,11 +22,11 @@ One reason for this is that keyboards and models are distributed to users, and u
 
 We cannot assume an evergreen software world for Keyman, where everything is always updated.
 
-3. Compiler backward compatibility: A new version of the compiler MUST be able to compile a keyboard, model or package that targets an earlier version of Keyman.
+**3. Compiler backward compatibility: A new version of the compiler MUST be able to compile a keyboard, model or package that targets an earlier version of Keyman.**
 
 The Keyman keyboard language `store(&version)` version targeting statement is designed to help backward compatibility. It allows developers to target a specific version of the Keyman Engine and avoid using new functionality that won't work on that version. It directs the compiler to produce a keyboard/package that will work in that earlier version.
 
-4. Source backward compatibility: Keyboard, model and package source file formats SHOULD be backward compatible.
+**4. Source backward compatibility: Keyboard, model and package source file formats SHOULD be backward compatible.**
 
 That is, changes to the compiler SHOULD not require keyboard or model developers to make changes to existing keyboards simply in order for them to compile with a new version.
 
@@ -36,11 +36,11 @@ It may be okay, well down the line, to have a compiler error, for example where 
 
 An example of this is language tagging. This is now done in packages, rather than in keyboards. However, the existing language tag statements (`store(&ethnologuecode)` for example) continue to work.
 
-5. We try not to make language assumptions.
+**5. We try not to make language assumptions.**
 
 Casing rules, normalization, and other similar one-size-fits-all patterns are helpful but where we implement them, we MUST provide a pathway for a keyboard/model developer to override them.
 
-6. Engine APIs SHOULD be forward compatible.
+**6. Engine APIs SHOULD be forward compatible.**
 
 An API consumer that was built for Keyman 13 should continue working with Keyman 14. This is particularly applicable for desktop APIs where the version of Keyman is determined by the end user rather than the API consumer. On mobile devices, the APIs are used only by a Keyman Engine library consumer, and so there is a pathway for deprecations and changes.
 
