@@ -72,7 +72,7 @@ So we'll remove this functionality in Keyman 14; this slight change in functiona
 
 So following Principle 1 helps us to uphold Principle 5.
 
-## Centralising word breaking functionality (#3706)
+## Centralising word breaking functionality ([#3706](https://github.com/keymanapp/keyman/pull/3706))
 
 Here, we realised we didn't need to implement the full word breaking algorithm in every model, but could centralise the code. However, in so doing, we would end up breaking custom models. 
 
