@@ -1,6 +1,8 @@
 # Keyman for Android Acceptance Test Procedures #
 
-These test procedures are to be run before any beta or stable build is published. Copy these checklists of tests before PRs are merged into the beta and stable branches.
+1. These test procedures are to be run before moving from alpha to beta, or beta to stable, or before PRs are merged into stable branches.
+2. Copy these checklists of tests into a new issue (for tier transitions) or a comment on the PR.
+3. When annotating results, use `>` at the start of a new line under the checkbox to note the result. (For an example, see #3973).
 
 ## Visual Inspection of master branch
 - [ ] Verify latest CI Android build of master is successful on https://status.keyman.com/
