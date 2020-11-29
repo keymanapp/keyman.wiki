@@ -1,11 +1,13 @@
-# Keyman Desktop and Keyman Developer Acceptance Test Procedures #
+# Keyman for Windows Acceptance Test Procedures #
 
-These test procedures are to be run before any beta or stable build is published. Copy these checklists of tests before PRs are merged into the beta and stable branches.
+1. These test procedures are to be run before moving from alpha to beta, or beta to stable, or before PRs are merged into stable branches.
+2. Copy these checklists of tests into a new issue (for tier transitions) or a comment on the PR.
+3. When annotating results, use `>` at the start of a new line under the checkbox to note the result. (For an example, see #3973).
 
 ## Visual Inspection of master/beta branch
 - [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_Build)/statusIcon) Verify latest CI build of [master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_Build) is successful 
 - [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanDesktop_Beta)/statusIcon) Verify latest CI build of [beta](https://build.palaso.org/viewType.html?buildTypeId=KeymanDesktop_Beta) is successful 
-- [ ] Verify `windows/src/desktop/history.md` and `windows/src/developer/history.md` contain all the current changes
+- [ ] Verify `/HISTORY.md` contains all the current changes
 
 ## Gather Assets for Testing ##
 - [ ] Windows 7 (x86) - VM or physical okay
@@ -16,12 +18,12 @@ These test procedures are to be run before any beta or stable build is published
 ## Setup Steps ##
 - [ ] Uninstall previous versions of Keyman Desktop and Keyman Developer on the system
 - [ ] Restart system, install updates
-
-# Keyman Desktop #
+- [ ] Make sure all additional Windows languages are removed
+- [ ] Make sure no debug flags are set in HKCU/Software/Keyman/Debug
 
 ## Basic installation ##
-- [ ] Install test build keymandesktop-a.b.c.d.exe
-- [ ] Make sure Keyman Desktop is started and visible in the Notification area
+- [ ] Install test build keyman-a.b.c.exe
+- [ ] Make sure Keyman is started and visible in the Notification area
 - [ ] Start Keyman Configuration
 - [ ] Click Download Keyboard, select a keyboard from the download dialog and install it
 - [ ] If the package includes a readme file, verify that it appears in the install window.
@@ -49,12 +51,4 @@ These test procedures are to be run before any beta or stable build is published
 - [ ] Verify that typing characters by clicking on OSK produces expected output
 
 ## What's New Tests
-- [ ] Refer to the new changes in `windows/src/desktop/history.md` and verify functionality
-
-
-# Keyman Developer
-- [ ] Verify that Keyman Developer starts
-- [ ] Open a .kpj project, load keyboards and verify that you can compile them
-
-## What's New Tests
-- [ ] Refer to the new changes in `windows/src/developer/history.md` and verify functionality
+- [ ] Refer to the new changes in `/HISTORY.md` and verify functionality
