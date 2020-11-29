@@ -7,32 +7,32 @@
 Remember that KeymanWeb is embedded into the iOS and Android apps, thus we need to ensure that those work properly with a KMW release as well.  See the [Android](https://github.com/keymanapp/keyman/wiki/User-Test---Android) and [iOS](https://github.com/keymanapp/keyman/wiki/User-Testing-for-iOS/) instructions.
 
 ## Visual Inspection of master branch
-- [x] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keymanweb_Build)/statusIcon) Verify latest CI build of [the KeymanWeb master](https://build.palaso.org/viewType.html?buildTypeId=Keymanweb_Build) is successful
-- [x] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanAndroid_Build)/statusIcon) Verify latest CI build of [the Android master](https://build.palaso.org/viewType.html?buildTypeId=KeymanAndroid_Build) is successful
-- [x] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_iOS_Master)/statusIcon) Verify latest CI build of [the iOS master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_iOS_Master) is successful
-- [x] Verify `web/history.md` contains information on all the current changes.
+- [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keymanweb_Build)/statusIcon) Verify latest CI build of [the KeymanWeb master](https://build.palaso.org/viewType.html?buildTypeId=Keymanweb_Build) is successful
+- [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanAndroid_Build)/statusIcon) Verify latest CI build of [the Android master](https://build.palaso.org/viewType.html?buildTypeId=KeymanAndroid_Build) is successful
+- [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_iOS_Master)/statusIcon) Verify latest CI build of [the iOS master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_iOS_Master) is successful
+- [ ] Verify `web/history.md` contains information on all the current changes.
 
 ## Testing Platforms
 
 Ensure that all tests in the selections below are run on a representative set of the following browsers and setups:
 
-- [x] Windows / Internet Explorer (v11+, as earlier versions do not support MutationObservers)
+- [ ] Windows / Internet Explorer (v11+, as earlier versions do not support MutationObservers)
   - [ ] Testing with v10 may be worth it for the second and third page below; the first page will not be supported.
 - [ ] Windows / Edge
-- [x] Windows / Firefox
-- [x] Windows / Chrome
-- [x] MacOS / Safari
-- [x] MacOS / Chrome
-- [x] MacOS / Firefox
+- [ ] Windows / Firefox
+- [ ] Windows / Chrome
+- [ ] MacOS / Safari
+- [ ] MacOS / Chrome
+- [ ] MacOS / Firefox
 - [ ] Linux / *
 - [ ] Android / native browser (without external keyboard)
 - [ ] Android / native browser (with external keyboard)
 - [ ] Android / Chrome (without external keyboard)
 - [ ] Android / Chrome (with external keyboard)
-- [x] iPhone / Safari (without external keyboard)
-- [x] iPhone / Safari (with external keyboard)
-- [x] iPad / Safari (without external keyboard)
-- [x] iPad / Safari (with external keyboard)
+- [ ] iPhone / Safari (without external keyboard)
+- [ ] iPhone / Safari (with external keyboard)
+- [ ] iPad / Safari (without external keyboard)
+- [ ] iPad / Safari (with external keyboard)
 
 ## Tests
 
