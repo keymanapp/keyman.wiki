@@ -35,6 +35,7 @@ sudo apt-get install keyman onboard
     - [ ] From Ubuntu, start "Settings" --> "Region & Language"
     - [ ] Verify the keyboard appears in the "Input Sources" list
     - [ ] Verify the language tag for the current keyboard appears on the top right of the screen (`"en"` for English")
+          (if the keyboard indicator doesn't show, reboot)
 - [ ] Click Windows-spacebar to switch to the newly installed keyboard
 - [ ] In a text editor (gedit), verify that the newly installed keyboard can type
 
