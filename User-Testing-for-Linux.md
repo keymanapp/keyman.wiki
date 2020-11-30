@@ -110,7 +110,7 @@ sudo apt-get install keyman onboard
 sudo apt --autoremove remove keyman
 ```
 - [ ] Verify no errors are displayed
-- [ ] Verify the files in `/usr/lib/python3/dist-packages/keyman_config` are gone
+- [ ] Verify the directory and files in `/usr/lib/python3/dist-packages/keyman_config` are gone
 
 ## What's New Tests
 - [ ] Refer to the new changes in `linux/history.md` and verify functionality
