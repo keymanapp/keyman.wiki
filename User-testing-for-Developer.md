@@ -7,12 +7,11 @@
 ## Visual Inspection of master/beta branch
 - [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_Build)/statusIcon) Verify latest CI build of [master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_Build) is successful 
 - [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanDesktop_Beta)/statusIcon) Verify latest CI build of [beta](https://build.palaso.org/viewType.html?buildTypeId=KeymanDesktop_Beta) is successful 
-- [ ] Verify `windows/src/desktop/history.md` and `windows/src/developer/history.md` contain all the current changes
+- [ ] Verify `/HISTORY.md` contains all the current changes
 
 ## Gather Assets for Testing ##
 - [ ] Windows 7 (x86) - VM or physical okay
 - [ ] Windows 7 (x64) - VM or physical okay
-- [ ] Windows 8.1 (x64) - VM or physical okay
 - [ ] Windows 10 (x64) - VM or physical okay
 
 ## Setup Steps ##
