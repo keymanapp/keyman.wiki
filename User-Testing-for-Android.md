@@ -18,19 +18,6 @@
 - [ ] Install test build APK
 - [ ] Accept all the Android permission requests for storage (applies to Android 6.0 Marshmallow onward)
 
-### Network connectivity test 
-Skip testing this section for now, as these steps will be integrated into later tests.
-- [ ] On device, disable internet connectivity
-- [ ] Start Keyman and accept all the permission requests
-- [ ] On the initial **Get Started** menu, select **Add a keyboard for your language**
-- [ ] Verify "Install keyboard or dictionary" menu is displayed
-- [ ] Click on "Install from keyman.com"
-- [ ] Verify error message "Cannot connect to Keyman server!" is displayed"
-- [ ] Click OK to dismiss.  Close Keyman app
-- [ ] On device, enable internet connectivity
-- [ ] Start Keyman
-- [ ] On initial **Get Started** menu, select "Enable Keyman as system-wide keyboard" and do any necessary system steps to enable Keyman
-
 ----
 UI for these tests assume default English locale
 
@@ -68,14 +55,18 @@ This menu is accessed via **Get Started** menu or the Settings button-->"Install
 - [ ] Verify device displays a message "Cannot connect to Keyman server!"
 - [ ] On the device, re-enable internet connectivity
 
-### Settings ###
-- [ ] Installed Languages ... Add Language
-- [ ] Select an installed language ... Add (another) Keyboard
+### Keyman Settings ###
+- [ ] From "Settings" --> "Installed Languages"
+- [ ] Select "English" --> English Settings
 - [ ] Select keyboard settings menu
 - [ ] Verify Info appears with keyboard version, help link, and QR code
 - [ ] If keyboard update is available, click on version and verify update
 - [ ] If help link is available, click on link
-- [ ] Select an installed language ... Dictionary
+- [ ] Verify keyboard help documentation appears
+- [ ] Return to English Settings menu
+- [ ] Select Dictionary --> English dictionary (MTNT)
+- [ ] Verify the Dictionary info appears
+- [ ] Return to English Settings menu
 - [ ] Turn on/off 'Enable Predictions' and validate each
 - [ ] Turn on/off 'Enable Corrections' and validate each
 - [ ] Validate that when both predictions and corrections are off, banner is not visible
@@ -97,8 +88,11 @@ This menu is accessed via **Get Started** menu or the Settings button-->"Install
 - [ ] Verify text can be cleared
 
 ### Info ###
-- [ ] Verify Keyman Android version briefly appears and record the version
-- [ ] Verify Help documentation appears with base URL https://help.keyman.com/
+- [ ] From the device, enable internet access
+- [ ] From the Keyman app, select "Info"
+- [ ] Verify Keyman Android version appears at the bottom of the screen
+- [ ] For alpha and beta build, verify Help documentation is from help.keyman-staging.com (has a cone icon in the header)
+- [ ] For stable build, verify Help documentation is from help.keymanc.com (no cone icon in the header)
 
 ### Install Updates ###
 This menu option only appears when a language resource (keyboard or lexical-model) update is available
