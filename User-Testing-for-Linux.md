@@ -10,7 +10,9 @@
 - [ ] Verify `linux/history.md` contains all the current changes
 
 ## Gather Assets for Testing ##
-- [ ] Ubuntu 18.04 Bionic or Ubuntu 20.04 Focal - VMN or physical okay
+- [ ] Ubuntu 18.04 Bionic or
+- [ ] Ubuntu 20.04 Focal or
+- [ ] Ubuntu 20.10 Groovy - VMN or physical okay
 
 ## Setup Steps ##
 - [ ] Uninstall previous versions of Keyman for Linux on the system
@@ -22,6 +24,9 @@
 ```
 sudo add-apt-repository ppa:keymanapp/keyman-daily
 sudo apt-get update
+```
+- [ ] Install keyman and onboard
+```
 sudo apt-get install keyman onboard
 ```
 - [ ] From the launcher, start "Keyman Keyboard"
@@ -98,6 +103,14 @@ sudo apt-get install keyman onboard
 ## On Screen Keyboard configuration
 - [ ] From the launcher, start "onboard settings"
 - [ ] Verify the "Onboard Preferences" panel appears
+
+## Uninstallation
+- [ ] Remove the keyman package
+```
+sudo apt remove keyman
+```
+- [ ] Verify no errors are displayed
+- [ ] Verify the files in `/usr/lib/python3/dist-packages/keyman_config` are gone
 
 ## What's New Tests
 - [ ] Refer to the new changes in `linux/history.md` and verify functionality
