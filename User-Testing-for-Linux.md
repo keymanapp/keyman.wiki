@@ -107,7 +107,7 @@ sudo apt-get install keyman onboard
 ## Uninstallation
 - [ ] Remove the keyman package
 ```
-sudo apt remove keyman
+sudo apt --autoremove remove keyman
 ```
 - [ ] Verify no errors are displayed
 - [ ] Verify the files in `/usr/lib/python3/dist-packages/keyman_config` are gone
