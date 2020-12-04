@@ -23,11 +23,11 @@
 - [ ] Add the ppa
 ```
 sudo add-apt-repository ppa:keymanapp/keyman-daily
-sudo apt-get update
+sudo apt update
 ```
 - [ ] Install keyman and onboard
 ```
-sudo apt-get install keyman onboard
+sudo apt install keyman onboard-keyman
 ```
 - [ ] From the launcher, start "Keyman Keyboard"
 - [ ] Verify "Keyman Configuration" panel appears
