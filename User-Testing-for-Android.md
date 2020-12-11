@@ -39,7 +39,7 @@ This tests the "Get Started" menu from a fresh installation
 - [ ] Verify on the "Get Started" menu that "Set Keyman as default keyboard" now has a ticked checkbox.
 - [ ] From the "Get Started" menu,  touch "More info"
 - [ ] Verify the Info page appears with a version string at the bottom of the page
-- [ ] Touch the back button to return to "Get Started"
+- [ ] Touch the Android back button (triangle) to return to "Get Started"
 - [ ] From the "Get Started" menu, untick the last option 'Show "Get Started" on startup'
 - [ ] Close the "Get Started" menu and exit the app.
 - [ ] From the Android device, start Keyman for Android
