@@ -22,14 +22,8 @@ When going into beta, make sure that the checklist in the Wiki is updated to ref
 At a certain point, we will declare the alpha/nightly build to be approaching stability. At that point, we will fork to a new branch, e.g. `beta`. At the same time, the minor version number on the *master build* will be incremented (or major number if we are doing a major increment), and the build number will be reset on master. Typically no new features will be accepted into the release branch, just bug fixes, but multiple betas may be released. The branch will fork again to `stable-10.0`. After the fork to stable, the beta branch can be deleted, as no further work can be done in beta for that release.
 
 #### Notes for Android ####
-**Note:** The TeamCity build counter on Android is used for the Google Playstore `versionCodes` to distinguish builds. Make sure you adjust the CI `Build number` and `Build counters` appropriately (in this order):
-1. [Beta](https://build.palaso.org/admin/editBuild.html?id=buildType:KeymanAndroid_Beta)
-    * build counter: manually set to next value of the current nightly build counter
-2. [Master](https://build.palaso.org/admin/editBuild.html?id=buildType:KeymanAndroid_Build)
-    * build counter: Reset to 1
-3. [Nightly](https://build.palaso.org/admin/editBuild.html?id=buildType:KeymanAndroid_NightlyAlpha)
-    * build counter: Increment to the nearest 2000. This reserves enough beta/stable builds.
-    * In the Google Play Store console, deactivate the list of closed-alpha testers, leaving only the `Placeholder` list. This way, Beta testers will not be served alpha versions during the beta phase.
+
+**Note:** In the Google Play Store console, deactivate the list of closed-alpha testers, leaving only the `Placeholder` list. This way, Beta testers will not be served alpha versions during the beta phase.
 
 The steps to move to beta, then, are:
 
@@ -37,18 +31,17 @@ The steps to move to beta, then, are:
 2. Ensure the changelog (`/HISTORY.md`) has all relevant change information for beta and stable.
 3. Freeze `master` branch so no one pushes to it (freeze can be either through technology or by communicating this to the team).
 4. Run the user test protocol against the `master` branch.
-5. In TeamCity, fixup the Android `build_counter` as above. The `build_counter` is not used for other platforms.
-6. Delete the existing `beta` branch on keymanapp/keyman repo (including unprotecting it as necessary).
-7. ````
+5. Delete the existing `beta` branch on keymanapp/keyman repo (including unprotecting it as necessary).
+6. ````
    git checkout -b beta master
    git push -u origin beta
    git checkout -b alpha master
    ````
-8. Update `/VERSION.md` to the new version number, add and commit it.
-9. `git push -u origin alpha`
-10. On GitHub, protect the `beta` branch; subsequent changes will be accepted via PR.
-11. Unfreeze `master` branch
-12. Update the following files with the new version:
+7. Update `/VERSION.md` to the new version number, add and commit it.
+8. `git push -u origin alpha`
+9. On GitHub, protect the `beta` branch; subsequent changes will be accepted via PR.
+10. Unfreeze `master` branch
+11. Update the following files with the new version:
     * `windows/src/Defines.mak`
     * `mac/Keyman4Mac/Keyman4Mac.xcodeproj/project.pbxproj`
     * `mac/Keyman4MacIM/Keyman4MacIM.xcodeproj/project.pbxproj`
@@ -56,7 +49,7 @@ The steps to move to beta, then, are:
  
     Note: search, e.g. `\b14\.0\b` and exclude: `history.md,*.svg,*.dproj,package*.json,windows/src/ext/*,version.rc,manifest.xml`. This gives a reasonable list of files where version number may have crept in.
 
-13. Create a PR for `alpha`, merge it. This starts a x.y.1 alpha build for master.
+12. Create a PR for `alpha`, merge it. This starts a x.y.1 alpha build for master.
 
 #### Notes for Linux ####
 Make sure the environment variable `TIER` is correctly set on the build agent. (Refer to PR [#1670](https://github.com/keymanapp/keyman/pull/1670) )
@@ -70,8 +63,7 @@ Make sure the environment variable `TIER` is correctly set on the build agent. (
 Note: this should never be done with PRs in beta that have not been merged.
 
 1. Freeze the beta branch
-2. In TeamCity, update `build_counter` on the *stable build* to be higher than the current *beta build*, for Android. We are moving up to the next round number, e.g. instead of 167 we go to 200. This is for mnemonic purposes only.
-3. Update the teamcity variable `keyman.major.version.stable`
+2. Update the teamcity variable `keyman.major.version.stable`
 3. ````
    git checkout -b stable-10.0 beta
    git push origin stable-10.0
