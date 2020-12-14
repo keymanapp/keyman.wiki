@@ -34,6 +34,11 @@ The steps to move to beta, then, are:
 5. Delete the existing `beta` branch on keymanapp/keyman repo (including unprotecting it as necessary).
 6. ````
    git checkout -b beta master
+   ````
+
+   Update TIER.md to `beta`, commit it.
+
+   ````
    git push -u origin beta
    git checkout -b alpha master
    ````
@@ -41,13 +46,8 @@ The steps to move to beta, then, are:
 8. `git push -u origin alpha`
 9. On GitHub, protect the `beta` branch; subsequent changes will be accepted via PR.
 10. Unfreeze `master` branch
-11. Update the following files with the new version:
-    * `windows/src/Defines.mak`
-    * `mac/Keyman4Mac/Keyman4Mac.xcodeproj/project.pbxproj`
-    * `mac/Keyman4MacIM/Keyman4MacIM.xcodeproj/project.pbxproj`
-    * `mac/KeymanEngine4Mac/KeymanEngine4Mac.xcodeproj/project.pbxproj`
  
-    Note: search, e.g. `\b14\.0\b` and exclude: `history.md,*.svg,*.dproj,package*.json,windows/src/ext/*,version.rc,manifest.xml`. This gives a reasonable list of files where version number may have crept in.
+Note: search, e.g. `\b14\.0\b` and exclude: `history.md,*.svg,*.dproj,package*.json,windows/src/ext/*,version.rc,manifest.xml`. This gives a reasonable list of files where version number may have crept in.
 
 12. Create a PR for `alpha`, merge it. This starts a x.y.1 alpha build for master.
 
