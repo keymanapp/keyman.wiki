@@ -1,7 +1,7 @@
 # https://downloads.keyman.com/api/version
 
 ````
-GET https://downloads.keyman.com/api/version[/platform][/version]
+GET https://downloads.keyman.com/api/version[/platform][/version][?targetVersion=tv]
 ````
 
 Finds the latest versions of downloads and returns a JSON blob with the data. The first *.download_info file in each folder will be checked.
@@ -11,8 +11,9 @@ Finds the latest versions of downloads and returns a JSON blob with the data. Th
 This internal-use-only API is intended for use by api.keyman.com and (*.)keyman.com and by maintenance tasks. It may change without notice. Do not use this API within Keyman or other apps or on 3rd party web sites.
 
 ## Parameters
-* `[platform]`    The target platform. If omitted, returns data for all platforms.
-* `[version]`     The content format version to return. If omitted, returns version 1.0 format.
+* `platform`    The target platform. If omitted, returns data for all platforms.
+* `version`     The content format version to return. If omitted, returns version 1.0 format.
+* `tv`          A specific release version of Keyman to return (e.g. 14.0.210). If omitted, returns latest version for each tier.
 
 ## Returns
 * JSON blob or HTTP/400 on invalid parameters
@@ -20,7 +21,7 @@ This internal-use-only API is intended for use by api.keyman.com and (*.)keyman.
 ## Notes
 
 * Supported platforms are `android`, `ios`, 'linux', `mac`, `web`, `windows`. Other platforms will return HTTP/400
-* Supported versions are `1.0`, `2.0`. Other platforms will return HTTP/400
+* Supported versions are `1.0`, `2.0`. Other versions will return HTTP/400
 
 ### JSON blob format
 
@@ -78,5 +79,6 @@ If no files are found for a given platform, it will either be missing or will ha
 ````
 ## History
 
+* API Version 2.1, 22 December 2020: Added `targetVersion` parameter.
 * API Version 2.0, 19 July 2017
 * API Version 0.1/1.0, 26 June 2017
