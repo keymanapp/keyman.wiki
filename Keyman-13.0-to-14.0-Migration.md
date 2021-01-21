@@ -106,6 +106,8 @@ Note that applications using the KeymanEngine framework should consider use of t
       implementation 'io.sentry:sentry-android:2.0.1'
     }
     ```
+* **BREAKING**: Additional dependencies needed for 14.0
+  * androidx.preference:preferences:1.1.1. (Needed for KMEA to update display language)
 * **BREAKING**: Deprecated KMManager APIs
   * [KMManager.showLanguageList()](https://help.keyman.com/developer/engine/android/current-version/KMManager/showLanguageList) - KMEA no longer uses cloud keyboard catalog, so showLanguageList() no longer displays. (Embedded browser used to search for keyboards) (Updated)
   * `KMManager.KMKey_CustomKeyboard` - "Custom" property for keyboards no longer tracked (no change to help.keyman.com)
