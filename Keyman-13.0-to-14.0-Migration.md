@@ -49,10 +49,16 @@ Include major new functionality that they may need to cater to, and anything tha
 
 * Keyman Engine for Windows now supports `IKeymanKeyboardsInstalled2`, `IKeymanKeyboardFile2`, `IKeymanPackagesInstalled2` and `IKeymanPackageFile2`, all of which add a single new method `Install2`. This new method enables installation of a Keyman keyboard without a corresponding install of the input method for the default language, allowing for a single user step install of keyboard + specific language.
 
+## Linux
+
+* Known bug: Might not always work with Wayland. Workaround: use X11.
+
 ## macOS
 
 ## iOS
 Requires linking with Sentry.framework.
+
+* The On Screen Keyboard for Keyman for iPhone and iPad now loads more quickly, better handles large fonts for key text, and has received numerous other bugfixes.
 
 - The old `LanguageResource` `protocol` has been reworked, with `AnyLanguageResource` taking its place.
     - `LanguageResource` still exists, but now uses an `associatedtype`, which restricts its use in return types and some variable declarations.
@@ -90,6 +96,12 @@ Requires linking with Sentry.framework.
 Note that applications using the KeymanEngine framework should consider use of the `Migrations.migrate(storage:)` method, as the file organization scheme and file lookup patterns used internally by KeymanEngine have changed slightly.
 
 ## Android
+
+* The On Screen Keyboard for Keyman for Android now loads more quickly, better handles large fonts for key text, and has received numerous other bugfixes.
+* Keyman now works more reliably with WeChat and Telegram on Android
+* Keyman for Android display language
+  * If your device’s locale matches one of the completed translations from https://translate.keyman.com, Keyman for Android will display UI in the same locale.
+  * You can also change the display language in the Keyman Settings → “Change DIsplay Language” menu
 
 * **BREAKING**: Moved from API 19 to minimum API level 21 (Lollipop / Android 5.0) with corresponding Chromium minimum release M37.
 * **BREAKING**: Replaced Fabric/Crashlytics with Sentry for crash reporting
@@ -136,6 +148,8 @@ Note that applications using the KeymanEngine framework should consider use of t
 
 ## Web
 
+* The On Screen Keyboard for KeymanWeb now loads more quickly, better handles large fonts for key text, and has received numerous other bugfixes.
+
 * **BREAKING**: Ceased support for Internet Explorer altogether.
 * **BREAKING**: No longer testing against legacy Edge.
 * **DEPRECATED**:  When language-specific wordbreaking is needed, custom lexical models (dictionaries) should specify a core `wordbreaker` algorithm that can break all words in a string at once, rather than only the last word in a context.
@@ -146,6 +160,8 @@ Note that applications using the KeymanEngine framework should consider use of t
   - Custom models (which are currently not possible to compile within Developer) should refer to the new `LexiconTraversal` type specified within the `@keymanapp/models-types` package.  Models must implement this type and the related `LexicalModel.traverseFromRoot()` to be compatible with these enhancements.
 
 ## Developer and Keyboards
+
+* Lexical models may now specify the `languageUsesCasing` flag (and, optionally, an applyCasing function).  These will allow predictive-text suggestions to detect and preserve capitalization when appropriate.
 
 * Added ISO9995 key ids (e.g. `+ [SHIFT E01] > 'ooh'`). These compile down to their US VKeys so there is no change in compiled keyboards, but parsers of .kmn files may need to be aware of this.
 * KeymanWeb, Keyman for Android, and Keyman for iOS will no longer inject a U+25CC onto key caps that contain plain diacritics (#3039).
