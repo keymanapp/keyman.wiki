@@ -164,12 +164,15 @@ Note that applications using the KeymanEngine framework should consider use of t
 * Lexical models may now specify the `languageUsesCasing` flag (and, optionally, an applyCasing function).  These will allow predictive-text suggestions to detect and preserve capitalization when appropriate.
 
 * Added ISO9995 key ids (e.g. `+ [SHIFT E01] > 'ooh'`). These compile down to their US VKeys so there is no change in compiled keyboards, but parsers of .kmn files may need to be aware of this.
-* KeymanWeb, Keyman for Android, and Keyman for iOS will no longer inject a U+25CC onto key caps that contain plain diacritics (#3039).
+* BREAKING KeymanWeb, Keyman for Android, and Keyman for iOS will no longer inject a U+25CC onto key caps that contain plain diacritics (#3039).
 * KeymanWeb, Keyman for Android, and Keyman for iOS will no longer inject the base key into the popup menu on phone devices (#3718).
 * notany() and context() are now supported for KeymanWeb, iOS, Android (#3816)
 * BCP 47 tags work better in Keyman Developer (#3818, #3819)
-* The compiler now validates the order of `nul`, `if()`, `baselayout()` and `platform()` statements (#4410)
-* The compiler now requires option store names to use a restricted set of characters from the following regex: `[a-zA-Z0-9_]` (#4408)
+* BREAKING New compiler warnings and errors:
+  * The keyman kmx/js compiler now validates the order of `nul`, `if()`, `baselayout()` and `platform()` statements (#4410)
+  * The keyman js compiler now requires option store names to use a restricted set of characters from the following regex: `[a-zA-Z0-9_]` (#4408)
+  * The package compiler now validates BCP 47 tag canonicality, as does the keyboard_info merger.
+  * The keyman js compiler now validates that keys with "*Special*" style caps are marked as "Special" type keys for target versions < 14.
 
 # Known Issues
 
