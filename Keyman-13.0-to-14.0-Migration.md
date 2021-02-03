@@ -168,6 +168,8 @@ Note that applications using the KeymanEngine framework should consider use of t
 * KeymanWeb, Keyman for Android, and Keyman for iOS will no longer inject the base key into the popup menu on phone devices (#3718).
 * notany() and context() are now supported for KeymanWeb, iOS, Android (#3816)
 * BCP 47 tags work better in Keyman Developer (#3818, #3819)
+* The compiler now validates the order of `nul`, `if()`, `baselayout()` and `platform()` statements (#4410)
+* The compiler now requires option store names to use a restricted set of characters from the following regex: `[a-zA-Z0-9_]` (#4408)
 
 # Known Issues
 
