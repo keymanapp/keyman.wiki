@@ -22,7 +22,7 @@
 ## Basic installation ##
 - [ ] Add the ppa
 ```
-sudo add-apt-repository ppa:keymanapp/keyman-daily
+sudo add-apt-repository ppa:keymanapp/keyman-beta
 sudo apt update
 ```
 - [ ] Install keyman and onboard
