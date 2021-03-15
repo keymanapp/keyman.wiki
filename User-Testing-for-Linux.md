@@ -48,12 +48,13 @@ sudo apt install keyman onboard-keyman
 
 - [ ] From the launcher, start "Keyman Keyboard"
 - [ ] Verify "Keyman Configuration" panel appears
-- [ ] Click "Download", search for "EuroLatin", and click the "EuroLatin (SIL)" keyboard
+- [ ] Click "Download", search for "icelandic", and click the "EuroLatin (SIL) (Icelandic language)" keyboard
 - [ ] Click "Install keyboard"
 - [ ] Verify that the readme appears in the install window
 - [ ] Click "Install" button
 - [ ] Verify that the welcome file appears after installation
 - [ ] Verify the new keyboard appears in "Keyman Configuration"
+- [ ] Verify the new keyboard appears on the top right of the screen (similar to "Icelandic (EuroLatin (SIL)) - is")
 - [ ] Add the keyboard for an additional language in GNOME
     - [ ] From Ubuntu, start "Settings" --> "Region & Language"
     - [ ] In "Input Sources", click "+" to add input source
