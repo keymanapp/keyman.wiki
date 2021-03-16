@@ -7,6 +7,8 @@
 ## Visual Inspection of master branch
 - [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_iOS_Master)/statusIcon) Verify latest CI build of [master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_iOS_Master) is successful
 - [ ] Verify `ios/history.md` contains all the current changes
+- [ ] Verify that all unit tests for iOS are currently passing.
+    - May be integrated with the first step above once our usual CI processes include the iOS unit tests.
 
 ## Gather Assets for Testing ##
 - [ ] Record device's iOS version 
