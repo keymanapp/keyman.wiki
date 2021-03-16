@@ -88,7 +88,9 @@ This menu is accessed via **Get Started** menu or **Settings** menu
 Note that the shown EuroLatin2 is a highly customized keyboard explicitly designed for mobile.
 
 ### English: **US Basic** in-app
-- [ ] Verify that the **US Basic** keyboard can be downloaded through Settings > Installed Languages > `+`
+- [ ] Verify that the **US Basic** keyboard can be downloaded through Settings > Installed Languages > English > `+`
+  - [ ] This should automatically bring up search results for **English** keyboards.
+  - [ ] When the package-installer launches, English should be the one pre-selected language.
 - [ ] Install the package for both English and Tagalog.
 - [ ] Set **English: US Basic** as the active in-app keyboard.
 - [ ] Verify that predictive text suggestions appear.
