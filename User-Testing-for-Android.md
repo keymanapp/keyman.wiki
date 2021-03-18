@@ -100,6 +100,18 @@ This menu option only appears when a language resource (keyboard or lexical-mode
 - [ ] Accept "Download" on the dialogue
 - [ ] Verify resource is updated after background download complete
 
+### Change Display Language
+This tests changing the display language for the App and assumes starting with English locale
+- [ ] From "Settings" --> "Change Display Language"
+- [ ] Select "Khmer"
+- [ ] From "Settings" --> Verify menu selections in Khmer
+- [ ] From the overflow menu --> clear text
+- [ ] Verify Keyman text field has Khmer prompt (for "Start typing here")
+- [ ] From "Settings" --> "Change Display Language"
+- [ ] If the string is translated, the first row should be "Default Locale" in Khmer
+- [ ] Select "English"
+- [ ] Verify the app reloads in English
+
 ----
 
 ## Keyboard Tests
