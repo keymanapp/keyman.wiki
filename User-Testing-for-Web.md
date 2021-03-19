@@ -16,7 +16,6 @@ Remember that KeymanWeb is embedded into the iOS and Android apps, thus we need 
 
 Ensure that all tests in the selections below are run on a representative set of the following browsers and setups:
 
-- [ ] (Optional:  no longer officially supported) Windows / Internet Explorer (v11+, as earlier versions do not support MutationObservers)
 - [ ] Windows / Edge
 - [ ] Windows / Firefox
 - [ ] Windows / Chrome
@@ -32,6 +31,9 @@ Ensure that all tests in the selections below are run on a representative set of
 - [ ] iPhone / Safari (with external keyboard)
 - [ ] iPad / Safari (without external keyboard)
 - [ ] iPad / Safari (with external keyboard)
+
+Testing on the following is optional, as it is no longer officially supported (as of 14.0):
+- [ ] Windows / Internet Explorer (v11+, as earlier versions do not support MutationObservers)
 
 ## Tests
 
