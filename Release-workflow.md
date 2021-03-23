@@ -66,7 +66,10 @@ Note: this should never be done with PRs in beta that have not been merged.
 2. Add embargo.txt to the root of downloads.keyman.com to prevent the new version being publicised before it is all ready.
 3. ````
    git checkout -b stable-10.0 beta
+   echo stable > TIER.md
+   git commit ...
    git push origin stable-10.0
+
    ````
 4. Protect the branch in GitHub
 5. Trigger the stable build for the stable-x.y branch in TeamCity
