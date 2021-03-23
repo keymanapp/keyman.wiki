@@ -63,12 +63,14 @@ Make sure the environment variable `TIER` is correctly set on the build agent. (
 Note: this should never be done with PRs in beta that have not been merged.
 
 1. Freeze the beta branch
-2. Update the teamcity variable `keyman.major.version.stable`
+2. Add embargo.txt to the root of downloads.keyman.com to prevent the new version being publicised before it is all ready.
 3. ````
    git checkout -b stable-10.0 beta
    git push origin stable-10.0
    ````
 4. Protect the branch in GitHub
+5. Trigger the stable build for the stable-x.y branch in TeamCity
+6. Once all builds have finished successfully, and you are ready to publicise, remove embargo.txt from downloads.keyman.com again
 
 # Windows Keyman API versions
 
