@@ -6,7 +6,7 @@
 
 ## Visual Inspection of master branch
 - [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_iOS_Master)/statusIcon) Verify latest CI build of [master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_iOS_Master) is successful
-- [ ] Verify `ios/history.md` contains all the current changes
+- [ ] Verify `history.md` contains all the current changes
 - [ ] Verify that all unit tests for iOS are currently passing.
     - May be integrated with the first step above once our usual CI processes include the iOS unit tests.
 
@@ -29,12 +29,13 @@ At this time, Keyman for iOS does not support external keyboard input.
 
 ## Menu Functionality Tests ##
 ### Get Started ###
-- [ ] Verify touching **Add a keyboard for your language** pulls up the **Add New Keyboard** menu
-- [ ] Verify touching **Enable Keyman as system-wide keyboard** pulls up accurate instructions.
-- [ ] Verify touching **More info** brings up an accurate version and "Getting Started" page.
+- [ ] Verify touching **Add a keyboard for your language** pulls up the **keyboard search**
+    - [ ] This should also be accessible as **Settings** > **Installed Languages** > **`+`**.
+- [ ] Verify touching **Enable Keyman as system-wide keyboard** pulls up Keyman's menu within iOS settings.  (11.0+ devices)
+    - [ ] If older versions of iOS are supported, ensure that the help page for doing it manually is properly linked.
+- [ ] Verify touching **More info** brings up an accurate version and the main table-of-contents help page.
+    - [ ] This should also be accessible as **Info** from the main menu dropdown (on phones) or as the circled-i button (on tablets).
 - [ ] Set **Don't show again** to checked, close and re-open Keyman, and verify **Get Started** menu does not appear
-
-Note that the stated version will be inaccurate if run within the Simulator instead of on a physical device.
 
 ### Add New Keyboard ###
 This menu is accessed via **Get Started** menu or **Settings** menu
@@ -50,22 +51,24 @@ This menu is accessed via **Get Started** menu or **Settings** menu
 ### Keyman Browser ###
 - [ ] On default page, click on text field and set system keyboard to Keyman
 - [ ] Verify can type with Keyman as system keyboard
+- [ ] Verify that predictive suggestions are properly applied when selected (using `sil_euro_latin` + English)
 - [ ] Close and reopen Keyman app
 
 ### Text Size ###
-- [ ] Verify text can be rescaled from Text Size 16 to 72
+- [ ] Verify text can be rescaled from Text Size 9 to 72
 
 ### Clear Text ###
 - [ ] Verify text can be cleared
 
 ### Info ###
-- [ ] Verify that the Keyman iOS version briefly appears and record the version
+- [ ] Verify that the Keyman iOS version is displayed; record the version
 - [ ] Verify that the Info menu options matches that of the **More Info...** option from the **Get Started** menu option.
 - [ ] Verify that the Keyman iOS version matches the version string seen at (Home Screen) > [iOS] Settings > Keyman.
 
 ### Settings ###
 - [ ] Installed Languages ... Add Language
 - [ ] Select an installed language ... Add (another) Keyboard
+    - [ ] Should automatically perform a filtered search based upon that language's BCP-47 code
 - [ ] Select an installed language ... Dictionary
 - [ ] Turn on/off 'Enable Predictions' and validate each
 - [ ] Turn on/off 'Enable Corrections' and validate each
@@ -80,7 +83,8 @@ This menu is accessed via **Get Started** menu or **Settings** menu
 ### **English (Eurolatin2)** in-app
 - [ ] In portrait orientation, verify that the OSK appears and fills the width the bottom of the screen
 - [ ] Verify long-press `q` key works
-- [ ] Verify long-press `p` key works
+- [ ] Verify long-press `k` key works
+    - [ ] Verify that any predictive suggestions generated feel 'reasonable' (based upon 'k', the selected subkey, or one of its neighbors)
 - [ ] Verify uppercase layer can be selected via `SHIFT`
 - [ ] Verify number layer can be selected via `123`
 - [ ] Verify long-press `1` key works
@@ -119,4 +123,4 @@ Note that the shown EuroLatin2 is a highly customized keyboard explicitly design
 - [ ] **TODO**
 
 ## What's New Tests
-- [ ] Refer to the new changes in `ios/history.md` and verify functionality
+- [ ] Refer to the new changes in `history.md` and verify functionality
