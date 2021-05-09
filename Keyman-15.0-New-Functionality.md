@@ -1,17 +1,40 @@
-# Introduction
+# How to use this document
 
-This Wiki lists breaking and significant changes that end users will need to be aware of when moving to 15.0.
+This document is a work-in-progress capturing changes in version 15.0 of Keyman. It will be transferred to help.keyman.com on the release of version 15.0.
 
-# Android
+Don't worry too much about getting the wording totally consistent. The aim here is to capture the knowledge of changes while they are fresh. We will review and tidy up the document before release.
 
-# iOS
+If a change may introduce issues for other developers, mark it with **BREAKING**.
 
-# Linux
+This does not necessarily need to correspond to Pull Request IDs as in many cases there may be many PRs for one issue. If you can do this, then good, but don't stress over it.
 
-# macOS
+You can make good use of HISTORY.md for populating this initially.
 
-# Web 
+# Significant and Breaking Changes for Developers
 
-# Windows
+Anything that other developers should be aware of should be documented here. This set of people includes:
 
-# Developer (keyboard development)
+* Keyboard developers
+* Developers of websites that use KeymanWeb
+* Developers of apps that embed or interface with Keyman Engine (KAB, FieldWorks, etc)
+* Tool developers, e.g. .kmn language changes may impact other tools
+
+Include major new functionality that they may need to cater to, and anything that changes the way someone may use Keyman from a development perspective.
+
+We'll also document major new features for all users here.
+
+## All Platforms
+
+## Android
+
+## iOS
+
+## Linux
+
+## macOS
+
+## Web 
+
+## Windows
+
+## Keyman Developer (keyboard development)
