@@ -89,10 +89,9 @@ This menu is accessed via **Get Started** menu or the Settings button-->"Install
 
 ### Info ###
 - [ ] From the device, enable internet access
-- [ ] From the Keyman app, select "Info"
-- [ ] Verify Keyman Android version appears at the bottom of the screen
-- [ ] For alpha and beta build, verify Help documentation is from help.keyman-staging.com (has a cone icon in the header)
-- [ ] For stable build, verify Help documentation is from help.keymanc.com (no cone icon in the header)
+- [ ] From the Keyman app menu, select "Info"
+- [ ] Verify Keyman for Android version appears at the bottom of the screen
+- [ ] Verify Keyman for Android help documentation is displayed.
 
 ### Install Updates ###
 This menu option only appears when a language resource (keyboard or lexical-model) update is available
