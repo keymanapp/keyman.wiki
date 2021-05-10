@@ -21,7 +21,7 @@ Anything that other developers should be aware of should be documented here. Thi
 
 Include major new functionality that they may need to cater to, and anything that changes the way someone may use Keyman from a development perspective.
 
-We'll also document major new features for all users here.
+**We'll also document major new features for all users here.**
 
 ## All Platforms
 
