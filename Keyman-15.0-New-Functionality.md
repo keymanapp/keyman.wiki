@@ -38,3 +38,5 @@ Include major new functionality that they may need to cater to, and anything tha
 ## Windows
 
 ## Keyman Developer (keyboard development)
+
+* Updated kmconvert to support platform targets and included it in the standalone kmcomp.zip deployment for Linux and macOS keyboard developers (#5082).
