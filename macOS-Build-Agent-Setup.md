@@ -2,12 +2,12 @@
 1. Install XCode, start once
 1. Change sleep preference to never sleep
 1. Install certificates and private keys
-  * FVKeyboards certificate
-  * Keyman for iOS
-  * Keyman for macOS
+    * FVKeyboards certificate
+    * Keyman for iOS
+    * Keyman for macOS
 1. Install provisioning profiles
-  * Keyman x 2
-  * FVKeyboards x 2
+    * Keyman x 2
+    * FVKeyboards x 2
 1. `xcode-select --install`
 1. Install Homebrew
 1. `brew install node.js`
