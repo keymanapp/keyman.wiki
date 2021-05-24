@@ -21,5 +21,6 @@
 1. `brew install wget`
 1. `brew install cocoapods`
 1. `brew install adoptopenjdk11`
+1. `brew install rsync`
 1. Install Build Agent software
 1. Add `KeymanBuildAgent` environment variable to .zshrc and .bashrc 
