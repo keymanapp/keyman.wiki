@@ -1,6 +1,11 @@
+# Basic Setup
+
 1. Install macOS Big Sur + updates
 1. Install XCode, start once
 1. Change sleep preference to never sleep
+
+# Keyman for macOS, Keyman for iOS, KeymanWeb, FirstVoices Keyboards for iOS requirements
+
 1. Install certificates and private keys
     * FVKeyboards certificate
     * Keyman for iOS
@@ -25,3 +30,9 @@
 1. Install Build Agent software
 1. Add `KeymanBuildAgent` environment variable to .zshrc and .bashrc 
 1. Add ssh keys for publishing artifacts
+
+# Keyman Core requirements
+
+1. `brew install meson`
+
+(For now we don't support rebuilding keyboards on macOS for core, until we have a better cross-platform kmcomp)
