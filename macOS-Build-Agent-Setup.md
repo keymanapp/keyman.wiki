@@ -34,5 +34,6 @@
 # Keyman Core requirements
 
 1. `brew install meson`
+1. `curl https://sh.rustup.rs -sSf | sh`
 
 (For now we don't support rebuilding keyboards on macOS for core, until we have a better cross-platform kmcomp)
