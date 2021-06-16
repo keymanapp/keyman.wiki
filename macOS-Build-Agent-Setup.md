@@ -29,6 +29,7 @@
 1. `brew install cocoapods`
 1. `brew install adoptopenjdk11`
 1. `brew install rsync`
+1. `brew install hub`
 1. Install Build Agent software
 1. Add `KeymanBuildAgent` environment variable to .zshrc and .bashrc 
 1. Add ssh keys for publishing artifacts
