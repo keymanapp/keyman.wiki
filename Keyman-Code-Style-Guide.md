@@ -1,0 +1,178 @@
+# Keyman Code Style Guide
+
+This guide introduces a consistent style for [documenting Keyman source code](https://github.com/keymanapp/keyman) using [Doxygen](http://www.doxygen.org). For now, existing code may not follow these guidelines, but new code should.
+
+We'll be using this style guide for:
+
+* C/C++
+* Swift
+* Java
+* Python
+* Delphi (Object Pascal)
+* Typescript
+* PHP
+* Bash scripts
+* And anywhere else that makes sense.
+
+At this time, we will not be extracting code comments using doxygen to generate documentation, just following this style guide.
+
+## File header
+
+Each source file should contain the following header lines:
+
+```c++
+/*
+ * Keyman is copyright (C) SIL International. MIT License.
+ * 
+ * (Optional description of this file)
+ */
+```
+
+Note that this comment is not a doxygen comment; use `/*`, not `/**`.
+
+## Source Code Documentation Syntax
+
+We follow the [Javadoc syntax](http://en.wikipedia.org/wiki/Javadoc) to mark comment blocks. These have the general form:
+
+```c++
+/**
+ * Brief summary.
+ *
+ * Detailed description. More detail.
+ * @see Some reference
+ *
+ * @param  <name>  Parameter description.
+ * @return         Return value description.
+ */
+```
+
+Example:
+
+```c++
+/**
+ * Returns a compressed version of a string.
+ *
+ * Compresses an input string using the foobar algorithm.
+ *
+ * @param   uncompressed  The input string.
+ * @return                A compressed version of the input string.
+ */
+std::string compress(const std::string& uncompressed);
+```
+
+### Doxygen Tags
+
+This is the allowed set of doxygen tags that can be used (note that we use `@`
+rather than `\` for improved readability).
+
+*   [`@param`](http://doxygen.org/manual/commands.html#cmdparam) Describes
+    function parameters.
+
+    Recommend using two spaces on either side of the parameter names and lining
+    up descriptions for greater readability.
+
+*   [`@return`](http://doxygen.org/manual/commands.html#cmdreturn) Describes
+    return values.
+*   [`@see`](http://doxygen.org/manual/commands.html#cmdsa) Describes a
+    cross-reference to classes, functions, methods, variables, files or URL.
+
+    Example:
+
+    ```c++
+    /**
+     * Available kinds of implementations.
+     *
+     * @see process::network::PollSocketImpl
+     */
+    ```
+
+*   [`@file`](http://doxygen.org/manual/commands.html#cmdfile) Describes a
+    refence to a file. It is required when documenting global functions,
+    variables, typedefs, or enums in separate files.
+*   [`@link`](http://doxygen.org/manual/commands.html#cmdlink) and
+    [`@endlink`](http://doxygen.org/manual/commands.html#cmdendlink) Describes a
+    link to a file, class, or member.
+*   [`@example`](http://doxygen.org/manual/commands.html#cmdexample) Describes
+    source code examples.
+*   [`@image`](http://doxygen.org/manual/commands.html#cmdimage) Describes an
+    image.
+
+### Wrapping
+
+We wrap long descriptions by aligning with previous line:
+
+```c++
+/**
+ * @param  uncompressed  The input string that requires a very long
+ *                       description and an even longer description on this
+ *                       line as well.
+ */
+```
+
+### Constants and Variables
+
+Example:
+
+```c++
+/**
+ * Prefix used to name Keyman keyboards in order to distinguish
+ * them from other Javascript objects.
+ */
+extern const std::string KEYMAN_KEYBOARD_NAME_PREFIX;
+```
+
+### Fields
+
+Example:
+
+```c++
+/**
+ * Buffer storing the current context, text before the input caret.
+ * The buffer is null terminated, and CurContext[0] is furthest from
+ * the caret.
+ */
+WCHAR CurContext[MAXCONTEXT]; 
+```
+
+Or, if you have a short description, you can use `///<` after the field:
+
+```c++
+WCHAR CurContext[MAXCONTEXT]; ///< Current context, null terminated
+```
+
+### Functions and Methods
+
+Example:
+
+```c++
+/**
+ * Returns a pointer to last n characters in the current context buffer.
+ *
+ * Returns a pointer to the character in the current context buffer which will
+ * have at most n valid characters remaining until the the null terminating
+ * character. e.g. it will be one code unit less than bufsize if that would
+ * have meant splitting a surrogate pair.
+ *
+ * @param[in]  n   The maximum number of valid characters - (code points) not
+ *                 WCHAR size (code units)
+ * @return         Pointer to the start postion for a buffer of maximum n
+ *                 characters
+ */
+WCHAR *Buf(int n);
+```
+
+### Classes and Structs
+
+Example:
+
+```c++
+/**
+ * Provides an interface between Keyman Core input processing and the 
+ * application text store. This is an abstract base class with common
+ * core functionality and context cache management.
+ */
+class AppContext
+{
+```
+
+Credit to: http://mesos.apache.org/documentation/latest/doxygen-style-guide/
