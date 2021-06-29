@@ -1,6 +1,6 @@
 # Keyman Code Style Guide
 
-This guide introduces a consistent style for [documenting Keyman source code](https://github.com/keymanapp/keyman) using [Doxygen](http://www.doxygen.org). For now, existing code may not follow these guidelines, but new code should.
+This guide introduces a consistent style for documenting [Keyman source code](https://github.com/keymanapp/keyman) using [Doxygen](http://www.doxygen.org), and code format preferences. For now, existing code may not follow these guidelines, but new code should.
 
 We'll be using this style guide for:
 
@@ -30,6 +30,41 @@ Each source file should contain the following header lines:
 
 Note that this comment is not a doxygen comment; use `/*`, not `/**`.
 
+## Code Format
+
+In brief:
+
+* Spaces, not tabs
+* 2-space indents
+* braces on same line:
+
+    ```c++
+      if(foo) {
+        bar();
+      } else {
+        baz();
+      }
+    ```
+* Wrap long lines (> 130 characters)
+* Always use braces and always on a new line:
+
+  NO:
+  ```c++
+   if(foo) bar();
+   if(itWorked) { baz(); return 0; }
+  ```
+
+  YES:
+  ```c++
+    if(foo) {
+      bar();
+    }
+    if(itWorked) {
+      baz();
+      return 0;
+    }
+  ```
+    
 ## Source Code Documentation Syntax
 
 We follow the [Javadoc syntax](http://en.wikipedia.org/wiki/Javadoc) to mark comment blocks. These have the general form:
