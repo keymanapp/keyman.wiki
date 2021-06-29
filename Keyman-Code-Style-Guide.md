@@ -1,6 +1,8 @@
-# Keyman Code Style Guide
-
 This guide introduces a consistent style for documenting [Keyman source code](https://github.com/keymanapp/keyman) using [Doxygen](http://www.doxygen.org), and code format preferences. For now, existing code may not follow these guidelines, but new code should.
+
+When making pull requests, it may be necessary to edit existing code that doesn't match the styling. If you are making a minor change,
+then don't rewrite the entire function to match the new style. However, any significant new blocks of code should follow this guide. It
+may be appropriate to open two PRs: one to regularise the format of the code, and a follow-up that actually makes the code change.
 
 We'll be using this style guide for:
 
