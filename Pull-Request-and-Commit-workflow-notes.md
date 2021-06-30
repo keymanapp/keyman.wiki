@@ -70,7 +70,7 @@ For cherry-picked branches we should add the `cherry-pick/` component. If the br
 * In a PR comment, include a `## User Testing` section with details on what needs to be tested by our test users.
 * If no user testing is necessary, note the reason, e.g. `Not required (dev only)`.
 * If possible, use a checklist that can be ticked off by the tester (Markdown: `- [ ] foo`).
-* Tag `@MakaraSok` (lead tester) in the same comment so that he is notified for testing.
+* Tag `@keymanapp/testers` (Keyman test team) in the same comment so that they are notified for testing.
 
 ## Testers: Recording test results
 
