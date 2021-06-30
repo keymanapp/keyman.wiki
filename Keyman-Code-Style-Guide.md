@@ -18,6 +18,14 @@ We'll be using this style guide for:
 
 At this time, we will not be extracting code comments using doxygen to generate documentation, just following this style guide.
 
+## The Guide to the Style Guide
+
+So, we don't want to get into a huge deep style guide fight. Format your code so it is easy to read is the priority.
+
+The few items listed are hopefully sufficient. We're not religious on line lengths, nor even on brace style (the shorter form is more common these days, so we've leaned towards that). Tabs do cause trouble across platforms and systems though.
+
+Style guides can end up becoming a stupid PR comment fight and we are not interested in that. If you come across something that is hard to format, aim for readability ahead of consistency -- or find an alternative way to write it if you are fighting the language for readability.
+
 ## File header
 
 Each source file should contain the following header lines:
