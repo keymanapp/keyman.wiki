@@ -1,0 +1,42 @@
+The following explains how to set up a web server with PHP installed in order to host the Keyman web pages locally.
+
+# On Windows 10:
+
+1. Open "Turn Windows Features on or off"
+2. Select Internet Information Services (IIS) to install it. (Defaults are okay.) Click OK. 
+    
+    Wait for it to install and then click Close.
+3. Start IIS Manager (run as Administrator).
+4. Click "Get New Web Platform Components" on the right hand side. 
+    
+    This opens a website from which the "Microsoft Web Platform Installer" can be downloaded. Run that installer (wpilauncher.exe).
+5. Run the Microsoft Web Platform Installer (as Administrator).
+6. Search for PHP 7.4.1. 
+
+    Click the Add button next to PHP 7.4.1 (x64), and then click Install below.
+
+    Click Finish and exit.
+7. In IIS's left panel, right-click Default Web Site, and click Add Virtual Directory. 
+    
+    Alias: `keymanweb`. 
+    
+    Physical path: `C:\...\keyman\apps\keymanweb`
+8. Add the following sites in IIS by right-clicking Sites and then clicking Add Website:
+    * `keyman.com.local`
+    * `s.keyman.com.local`
+    * `help.keyman.com.local`
+    * `keymanweb.com.local`
+
+    For each of the above, set the Alias and Host name as above and the Physical path to the folder where you have cloned the corresponding site code.
+9. Edit c:\windows\System32\drivers\etc\hosts (using a text editor running as Administrator). Add the following line:
+
+    `127.0.0.1 keyman.com.local s.keyman.com.local keymanweb.com.local help.keyman.com.local api.keyman.com.local`
+     
+
+Browse to http://localhost/keymanweb/
+
+Then open your web browser, navigate to http://localhost/_____/index.php?id=1
+
+Note: From other machines on the local network you could use the IP address of your machine instead of 'localhost'. You may also have to adjust firewall settings for other machines to be able to access the site.
+
+More detail on installing PHP/web servers can be found pretty much everywhere online. Be careful about opening up firewalls on computers that may visit public networks such as open wifi hotspots.
