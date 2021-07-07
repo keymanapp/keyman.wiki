@@ -74,7 +74,37 @@ In brief:
       return 0;
     }
   ```
-    
+
+  NO:
+  ```c++
+    km_kbp_state_debug_item const *km_kbp_state_debug_items(km_kbp_state const *state, size_t *num_items)
+    {
+  ```
+
+  NO:
+  ```c++
+    km_kbp_state_debug_item const *km_kbp_state_debug_items(km_kbp_state const *state, 
+                                                            size_t *num_items)
+    {
+  ```
+
+  YES:
+  ```c++
+    km_kbp_state_debug_item const *
+    km_kbp_state_debug_items(
+      km_kbp_state const *state,
+      size_t *num_items
+    ) {
+  ```
+
+  or YES:
+  ```c++
+    km_kbp_state_debug_item const *km_kbp_state_debug_items(
+      km_kbp_state const *state,
+      size_t *num_items
+    ) {
+  ```
+
 ## Source Code Documentation Syntax
 
 We follow the [Javadoc syntax](http://en.wikipedia.org/wiki/Javadoc) to mark comment blocks. These have the general form:
