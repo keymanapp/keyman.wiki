@@ -75,6 +75,17 @@ In brief:
     }
   ```
 
+* Function parameter lists:
+
+  Short function signatures:
+
+  YES:
+  ```c++
+    void short_func(int param) {
+  ```
+
+  Long signatures:
+
   NO:
   ```c++
     km_kbp_state_debug_item const *km_kbp_state_debug_items(km_kbp_state const *state, size_t *num_items)
