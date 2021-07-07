@@ -27,13 +27,21 @@ Include major new functionality that they may need to cater to, and anything tha
 
 ## Android
 
+* Added options to control text on spacebar (#5349)
+* Engine: Added APIs to control text on spacebar (#5349)
+
 ## iOS
+
+* Added options to control text on spacebar (#5365)
+* Engine: Added APIs to control text on spacebar (#5365)
 
 ## Linux
 
 ## macOS
 
 ## Web 
+
+* Engine: Added APIs to control text on spacebar (#5348)
 
 ## Windows
 
