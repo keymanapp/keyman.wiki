@@ -161,7 +161,9 @@ rather than `\` for improved readability).
     should be marked:
 
     ```c++
-    @param[in,out] modifiers   The modifier bitmap
+    /**
+     * @param[in,out]  modifiers  The modifier bitmap
+     */
     ```
 
 *   [`@return`](http://doxygen.org/manual/commands.html#cmdreturn) Describes
