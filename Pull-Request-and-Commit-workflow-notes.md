@@ -69,18 +69,18 @@ For cherry-picked branches we should add the `cherry-pick/` component. If the br
 
 * In a PR comment, include a `## User Testing` section with details on what needs to be tested by our test users.
 * If no user testing is necessary, note the reason, e.g. `Not required (dev only)`.
-* If possible, use a checklist that can be ticked off by the tester (Markdown: `- [ ] foo`).
+* If possible, use an itemized list with a name for each test so we can correlate with test results (Markdown: `- <test name>: steps...`).
 * Tag `@keymanapp/testers` (Keyman test team) in the same comment so that they are notified for testing.
 
 ## Testers: Recording test results
 
 * Add a PR comment detailing the testing undertaken and results.
-* Tick off passing tests in the original user testing comment.
+* For each test, add `- <testname>: **PASS**` if the test passes and add `- <testname>: **FAIL** (details)`
 
 ### Failing tests
 
 * If a test does not pass, add a **Request Changes** code review (in Files changed area) with details on what failed.
-* You might want to use `**FAIL:**` in your comment to make it more visible that tests didn't pass.
+* Refer to the name(s) of the tests that fail in the code review.
 * After the code is fixed, and the test passes, you will need to add an **Approve** code review so that the PR can be merged.
 
 # Metadata 
