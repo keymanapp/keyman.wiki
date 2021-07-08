@@ -157,6 +157,13 @@ rather than `\` for improved readability).
     Recommend using two spaces on either side of the parameter names and lining
     up descriptions for greater readability.
 
+    We don't normally mark input parameters, but `[in,out]` and `[out]` parameters
+    should be marked:
+
+    ```c++
+    @param[in,out] modifiers   The modifier bitmap
+    ```
+
 *   [`@return`](http://doxygen.org/manual/commands.html#cmdreturn) Describes
     return values.
 *   [`@see`](http://doxygen.org/manual/commands.html#cmdsa) Describes a
