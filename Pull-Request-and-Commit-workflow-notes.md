@@ -53,7 +53,7 @@ For cherry-picked branches we should add the `cherry-pick/` component. If the br
 * Push early to a draft PR: it's a backup, it helps with tracking progress, and keeps us thinking about getting our PRs to completion.
 * While in draft, feel free to rebase and force push in order to better organise commits.
 * Once a PR exits draft, do not use force pushes. Force pushes make it hard for reviewers to track changes in response to reviews.
-* If a (non-draft) PR needs significant work, then apply the `work-in-progress` label to help others.
+* If a (non-draft) PR needs significant work, then apply the `work-in-progress` label or put the PR back in draft to help others.
 
 ## Pull Request body
 
