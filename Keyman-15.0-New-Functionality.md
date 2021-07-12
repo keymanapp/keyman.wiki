@@ -28,12 +28,11 @@ Include major new functionality that they may need to cater to, and anything tha
 ## Android
 
 * Added options to control text on spacebar (#5349)
-* Engine: Added APIs to control text on spacebar (#5349)
+* Globe key now supports long press and short press for simpler switching (#5437)
 
 ## iOS
 
 * Added options to control text on spacebar (#5365)
-* Engine: Added APIs to control text on spacebar (#5365)
 
 ## Linux
 
@@ -41,10 +40,16 @@ Include major new functionality that they may need to cater to, and anything tha
 
 ## Web 
 
-* Engine: Added APIs to control text on spacebar (#5348)
-
 ## Windows
 
 ## Keyman Developer (keyboard development)
 
 * Updated kmconvert to support platform targets and included it in the standalone kmcomp.zip deployment for Linux and macOS keyboard developers (#5082).
+
+## Keyman Engine and Keyman Core
+
+* Engine(Web: Added APIs to control text on spacebar (#5348)
+* Engine(Android): Added APIs to control text on spacebar (#5349)
+* Engine(iOS): Added APIs to control text on spacebar (#5365)
+* Core: Added debugger interface (#5425)
+* Core: **BREAKING** Removed `capsLock` from `KMX_Environment`; use modifier flag instead. (#5432)
