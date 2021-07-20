@@ -26,6 +26,12 @@ The few items listed are hopefully sufficient. We're not religious on line lengt
 
 Style guides can end up becoming a stupid PR comment fight and we are not interested in that. If you come across something that is hard to format, aim for readability ahead of consistency -- or find an alternative way to write it if you are fighting the language for readability.
 
+### Content
+
+- [File header](#File-header)
+- [Code Format](#Code-Format)
+- [Source Code Documentation Syntax](#Source-Code-Documentation-Syntax)
+
 ## File header
 
 Each source file should contain the following header lines:
