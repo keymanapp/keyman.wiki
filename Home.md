@@ -1,1 +1,62 @@
-Welcome to the keyman wiki!
+Welcome to the keyman wiki! Some shortcuts to pages in this wiki:
+
+## API documentation
+
+- [_api.keyman.com_ keyboard model package version API](https://github.com/keymanapp/keyman/wiki/api.keyman.com-keyboard-model-package-version-API)
+- [_downloads.keyman.com_ bundles API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-bundles-API)
+- [_downloads.keyman.com_ history API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-history-API)
+- [_downloads.keyman.com_ keyboard API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-keyboard-API)
+- [_downloads.keyman.com_ model API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-model-API)
+- [_downloads.keyman.com_ version API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-version-API)
+- [Keyboard Processor API (KPAPI) temp reference](https://github.com/keymanapp/keyman/wiki/Keyboard-Processor-API-(KPAPI)---temp-reference)
+- [history.md format](https://github.com/keymanapp/keyman/wiki/history.md-format)
+- [KMP Metadata File (kmp.inf and kmp.json)](https://github.com/keymanapp/keyman/wiki/KMP-Metadata-File-(kmp.inf-and-kmp.json))
+- [Permalinks for keyboards](https://github.com/keymanapp/keyman/wiki/Permalinks-for-keyboards)
+
+## Testing
+
+- [How to test artifacts from pull requests for Keyman for Linux](https://github.com/keymanapp/keyman/wiki/How-to-test-artifacts-from-pull-requests-for-Keyman-for-Linux)
+
+### User testing
+
+- [User Testing for Android](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Android)
+- [User Testing for Developer](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Developer)
+- [User Testing for iOS](https://github.com/keymanapp/keyman/wiki/User-Testing-for-iOS)
+- [User Testing for Linux](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Linux)
+- [User Testing for Mac](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Mac)
+- [User Testing for Web](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Web)
+- [User Testing for Windows](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Windows)
+
+## Documentation for Developers
+
+- [Keyman Code Style Guide](https://github.com/keymanapp/keyman/wiki/Keyman-Code-Style-Guide)
+- [Keyman Project Scopes](https://github.com/keymanapp/keyman/wiki/Keyman-Project-Scopes)
+- [Principles of Keyman Code Changes](https://github.com/keymanapp/keyman/wiki/Principles-of-Keyman-Code-Changes)
+- [Pull Request and Commit workflow notes](https://github.com/keymanapp/keyman/wiki/Pull-Request-and-Commit-workflow-notes)
+
+### Setup
+
+- [How to set up a local web server for the Keyman web pages](https://github.com/keymanapp/keyman/wiki/How-to-set-up-a-local-web-server-for-the-Keyman-web-pages)
+- [How to setup conventional commits git commit msg hook](https://github.com/keymanapp/keyman/wiki/How-to-setup-conventional-commits-git-commit-msg-hook)
+- [Linux Build Agent Setup](https://github.com/keymanapp/keyman/wiki/Linux-Build-Agent-Setup)
+- [macOS Build Agent Setup](https://github.com/keymanapp/keyman/wiki/macOS-Build-Agent-Setup)
+- [Windows Build Agent Setup](https://github.com/keymanapp/keyman/wiki/Windows-Build-Agent-Setup)
+
+### Troubleshooting/Debugging
+
+- [Crowdin CLI](https://github.com/keymanapp/keyman/wiki/Crowdin-CLI)
+- [Making sense of the Windows Layout Registration](https://github.com/keymanapp/keyman/wiki/Making-sense-of-the-Windows-Layout-Registration)
+- [kmtip and keyman32 interactions](https://github.com/keymanapp/keyman/wiki/note(windows):-kmtip-and-keyman32-interactions)
+
+### Workflow
+
+- [Notes on preparing history files](https://github.com/keymanapp/keyman/wiki/Notes-on-preparing-history-files)
+- [Release workflow](https://github.com/keymanapp/keyman/wiki/Release-workflow)
+- [Sentry workflow](https://github.com/keymanapp/keyman/wiki/Sentry-workflow)
+- [Updating Desktop and Developer for Unicode Releases](https://github.com/keymanapp/keyman/wiki/Updating-Desktop-and-Developer-for-Unicode-Releases)
+
+## Miscellaneous
+
+- [Keyboard bundles build on demand](https://github.com/keymanapp/keyman/wiki/Keyboard-bundles-build-on-demand)
+- [Keyman 13.0 to 14.0 Migration](https://github.com/keymanapp/keyman/wiki/Keyman-13.0-to-14.0-Migration)
+- [Keyman 15.0 New Functionality](https://github.com/keymanapp/keyman/wiki/Keyman-15.0-New-Functionality)
