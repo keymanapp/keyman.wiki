@@ -19,8 +19,10 @@ You can install the packages in a terminal window with:
 
 ```bash
 cd Downloads # replace with the location of the .deb files
+sudo apt update
 sudo dpkg -i \
 {ibus-keyman,ibus-kmfl,keyman,kmflcomp,libkmfl,libkmnkbp0,python3-keyman-config}*$(lsb_release -s -c)*.deb
+sudo apt install -f
 ```
 
 ## Creating an account on Jenkins
