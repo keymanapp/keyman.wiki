@@ -40,6 +40,12 @@ Include major new functionality that they may need to cater to, and anything tha
 
 ## Web 
 
+* KeymanWeb's OSK field (`keyman.osk`) now only exists after a certain point during initialization.
+  * Note that `keyman.init` returns a `Promise` - the OSK will exist once that `Promise` is fulfilled.
+  * This may affect custom desktop UI modules.
+    * KeymanWeb will now look for a `registerEvents` function on UI modules; this function will be called once the OSK is built.
+* The CSS styling patterns for the OSK's layout properties and font-size specification have been made more consistent; desktop and touch now set the same style properties on the same elements within the keyboard.
+
 ## Windows
 
 ## Keyman Developer (keyboard development)
