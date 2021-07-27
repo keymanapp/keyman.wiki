@@ -48,11 +48,11 @@ Testing on the following is optional, as it is no longer officially supported (a
 - [ ] Utilize the `web/samples/minified.html` sample page to ensure the following:
   - [ ] KMW properly handles input to the controls.
   - [ ] Attempt to add the following keyboards:
-    - [ ] By keyboard name:  "sil_ipa".  (For our currently-deprecated IPA keyboard.)
+    - [ ] Using the "Add a keyboard by keyboard name" section, add `sil_ipa`.  (For our currently-deprecated IPA keyboard.)
       - [ ] For physical devices, ensure the key sequence `n>` produces `ŋ`.
       - [ ] For touch devices, `ŋ` should be a subkey of `n` - ensure it works.
-    - [ ] By language code:  "km".
-      - Note that if "km" doesn't return the `khmer_angkor` keyboard, you'll want to load that one by keyboard name for these tests.
+    - [ ] Using the "Add a keyboard by BCP-47 language code" section, add `km`.
+    - [ ] Using the "Add a keyboard by keyboard name" section, add `khmer_angkor`.
       - [ ] If using a physical keyboard, ensure the key sequence `CTRL ALT B` produces `ឞ`.
       - [ ] Type in the following sequence on touch:  ស, ុ, ្រ (subkey of រ), ក.  You should see ស្រុក.
         - [ ] On a physical device, typing the following (US) keys in sequence performs the same test:  s, u, j, r, k.
@@ -60,7 +60,7 @@ Testing on the following is optional, as it is no longer officially supported (a
         - ស្រុ
         - ស្រ
         - ស
-    - [ ] By language name:  "spanish".
+    - [ ] Using the "Add a keyboard by language name(s) section", add `spanish`.
   - [ ] Swap to the Swedish keyboard.
     - [ ] If using a physical keyboard, ensure the key sequence `'e` produces `é` and that `o\e` produces `œ`.
     - [ ] If using a touch-based keyboard, use long-press `.` to output `'` and then press `e`.  The two characters should not combine.
