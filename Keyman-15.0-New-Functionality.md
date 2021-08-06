@@ -29,14 +29,10 @@ Include major new functionality that they may need to cater to, and anything tha
 
 * Added options to control text on spacebar (#5349)
 * Globe key now supports long press and short press for simpler switching (#5437)
-* Lexical models compiled with Developer 12 or 13 no longer preserve a user's casing for the currently-typed word if it is available as a suggestion.
-  * This is due to interactions with https://github.com/keymanapp/keyman/issues/5429.
 
 ## iOS
 
 * Added options to control text on spacebar (#5365)
-* Lexical models compiled with Developer 12 or 13 no longer preserve a user's casing for the currently-typed word if it is available as a suggestion.
-  * This is due to interactions with https://github.com/keymanapp/keyman/issues/5429.
 
 ## Linux
 
@@ -55,7 +51,7 @@ Include major new functionality that they may need to cater to, and anything tha
 ## Keyman Developer (keyboard development)
 
 * Updated kmconvert to support platform targets and included it in the standalone kmcomp.zip deployment for Linux and macOS keyboard developers (#5082).
-* Lexical models compiled with Developer 12 or 13 no longer preserve a user's casing for the currently-typed word if it is available as a suggestion.
+* Lexical models compiled with Developer 12 or 13 should be rebuilt with Developer 14 or 15 in order to preserve a user's casing for the currently-typed word if it is also available as a suggestion. (#5429)
 
 ## Keyman Engine and Keyman Core
 
