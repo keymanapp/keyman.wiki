@@ -29,7 +29,7 @@ Include major new functionality that they may need to cater to, and anything tha
 
 * Added options to control text on spacebar. (#5349)
 * Globe key now supports long press and short press for simpler switching. (#5437)
-* Keyman for Android now enforces minimum Chrome version 37.0. (<span style='color:red'>#????</span>)
+* Keyman for Android now enforces minimum Chrome version 37.0. (**#????**)
 
 ## iOS
 
@@ -41,12 +41,9 @@ Include major new functionality that they may need to cater to, and anything tha
 
 ## Web 
 
-* KeymanWeb's OSK field (`keyman.osk`) now only exists after a certain point during initialization. (<span style='color:red'>#????</span>)
-  <!-- This information should be in the relevant issue; the data here needs to be short form. 
-  * Note that `keyman.init` returns a `Promise` - the OSK will exist once that `Promise` is fulfilled.
-  * This may affect custom desktop UI modules. -->
-* KeymanWeb will now look for a `registerEvents` function on UI modules; this function will be called once the OSK is built. (<span style='color:red'>#????</span>)
-* The CSS styling patterns for the OSK's layout properties and font-size specification have been made more consistent; desktop and touch now set the same style properties on the same elements within the keyboard. (<span style='color:red'>#????</span>)
+* **BREAKING** KeymanWeb's OSK field (`keyman.osk`) is now only available after the promise returned from `keyman.init` is fulfilled. (**#????**)
+* KeymanWeb will now look for a `registerEvents` function on UI modules; this function will be called once the OSK is built. (**#????**)
+* The CSS styling patterns for the OSK's layout properties and font-size specification have been made more consistent; desktop and touch now set the same style properties on the same elements within the keyboard. (**#????**)
 
 ## Windows
 
@@ -64,4 +61,4 @@ Include major new functionality that they may need to cater to, and anything tha
 * Core: Added debugger interface. (#5425)
 * Core: **BREAKING** Removed `capsLock` from `KMX_Environment`; use modifier flag instead. (#5432)
 * Core: **BREAKING** `km_kbp_process_event` now has an additional parameter, `is_key_down`. (#5432)
-* Core: `KM_KBP_IT_CAPSLOCK` action type:  Added new union member `capsLock` to `km_kbp_action_item`. When the core needs to enable or disable Caps Lock, it creates a `KM_KBP_IT_CAPSLOCK` action with `km_kbp_action_item.capsLock` set to `1` to enable Caps Lock or `0` to disable. (<span style='color:red'>#????</span>)
+* Core: `KM_KBP_IT_CAPSLOCK` action type:  Added new union member `capsLock` to `km_kbp_action_item`. When the core needs to enable or disable Caps Lock, it creates a `KM_KBP_IT_CAPSLOCK` action with `km_kbp_action_item.capsLock` set to `1` to enable Caps Lock or `0` to disable. (**#????**)
