@@ -6,7 +6,7 @@ Don't worry too much about getting the wording totally consistent. The aim here 
 
 If a change may introduce issues for other developers, mark it with **BREAKING**.
 
-This does not necessarily need to document all related Pull Request IDs as in many cases there may be many PRs for one issue. You can choose to reference either a PR or an issue here, but please try and find the PR/issue that is going to provide the best overview of the change. You may even decide to create a new issue that summarizes the change and links all related PRs and issues.
+This does not necessarily need to document all related Pull Request IDs as in many cases there may be many PRs for one change. You can choose to reference either a PR or an issue here, but please try and find the PR/issue that is going to provide the best overview of the change. You may even decide to create a new issue that summarizes the change and links all related PRs and issues (this would be **awesome** for big changes).
 
 You can make good use of HISTORY.md for populating this initially.
 
