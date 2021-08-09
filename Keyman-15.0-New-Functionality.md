@@ -22,7 +22,6 @@ This document is a work-in-progress capturing changes in version 15.0 of Keyman.
 * Globe key now supports long press and short press for simpler switching. (#5437)
   * **BREAKING**: Default short press globe key action changed from `GLOBE_KEY_ACTION_SHOW_MENU` to `GLOBE_KEY_ACTION_SWITCH_TO_NEXT_KEYBOARD`. Note: when only 1 keyboard installed, this then becomes `GLOBE_KEY_ACTION_SHOW_MENU` (#5545)
   * Added default long press globe key action `GLOBE_KEY_ACTION_SHOW_MENU`
-* Add pre-requisite of Chrome / System WebView version 37.0 (#5017)
 
 ## iOS
 
@@ -33,9 +32,6 @@ This document is a work-in-progress capturing changes in version 15.0 of Keyman.
 ## macOS
 
 ## Web 
-
-* Added option flag `userAlerts` which determines when KeymanWeb's alert feedback should be enabled. Default value true (#5302)
-* Async API methods return a Promise array (#5044)
 
 ## Windows
 
@@ -52,7 +48,7 @@ Include major new functionality that they may need to cater to, and anything tha
 
 ## Android
 
-* **BREAKING** Keyman for Android now enforces minimum Chrome version 37.0. (**#????**)
+* **BREAKING** Keyman for Android now enforces minimum Chrome version 37.0. (#5017)
 
 ## iOS
 
@@ -65,6 +61,9 @@ Include major new functionality that they may need to cater to, and anything tha
 * **BREAKING** KeymanWeb's OSK field (`keyman.osk`) is now only available after the promise returned from `keyman.init` is fulfilled. (**#5412**)
 * KeymanWeb will now look for a `registerEvents` function on UI modules; this function will be called once the OSK is built. (**#5412**)
 * The CSS styling patterns for the OSK's layout properties and font-size specification have been made more consistent; desktop and touch now set the same style properties on the same elements within the keyboard. (**#5459, #5462**)
+* Added option flag `userAlerts` which determines when KeymanWeb's alert feedback should be enabled. Default value true (#5302)
+* Async API methods return a Promise array (#5044)
+
 
 ## Windows
 
