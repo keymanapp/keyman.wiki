@@ -34,6 +34,9 @@ This document is a work-in-progress capturing changes in version 15.0 of Keyman.
 
 ## Web 
 
+* Added option flag `userAlerts` which determines when KeymanWeb's alert feedback should be enabled. Default value true (#5302)
+* Async API methods return a Promise array (#5044)
+
 ## Windows
 
 # Significant and Breaking Changes for Developers
