@@ -81,4 +81,4 @@ Include major new functionality that they may need to cater to, and anything tha
 * Core: Added debugger interface. (#5425)
 * Core: **BREAKING** Removed `capsLock` from `KMX_Environment`; use modifier flag instead. (#5432)
 * Core: **BREAKING** `km_kbp_process_event` now has an additional parameter, `is_key_down`. (#5432)
-* Core: `KM_KBP_IT_CAPSLOCK` action type:  Added new union member `capsLock` to `km_kbp_action_item`. <!-- TODO, move this to the issue: When the core needs to enable or disable Caps Lock, it creates a `KM_KBP_IT_CAPSLOCK` action with `km_kbp_action_item.capsLock` set to `1` to enable Caps Lock or `0` to disable. --> (**#????**)
+* Core: `KM_KBP_IT_CAPSLOCK` action type:  Added new union member `capsLock` to `km_kbp_action_item`. <!-- TODO, move this to the issue: When the core needs to enable or disable Caps Lock, it creates a `KM_KBP_IT_CAPSLOCK` action with `km_kbp_action_item.capsLock` set to `1` to enable Caps Lock or `0` to disable. --> (#5432)
