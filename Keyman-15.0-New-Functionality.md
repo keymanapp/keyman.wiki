@@ -20,6 +20,9 @@ This document is a work-in-progress capturing changes in version 15.0 of Keyman.
 
 * Added options to control text on spacebar. (#5349)
 * Globe key now supports long press and short press for simpler switching. (#5437)
+  * **BREAKING**: Default short press globe key action changed from `GLOBE_KEY_ACTION_SHOW_MENU` to `GLOBE_KEY_ACTION_SWITCH_TO_NEXT_KEYBOARD`. Note: when only 1 keyboard installed, this then becomes `GLOBE_KEY_ACTION_SHOW_MENU` (#5545)
+  * Added default long press globe key action `GLOBE_KEY_ACTION_SHOW_MENU`
+* Add pre-requisite of Chrome / System WebView version 37.0 (#5017)
 
 ## iOS
 
