@@ -56,9 +56,9 @@ Include major new functionality that they may need to cater to, and anything tha
 
 ## Web 
 
-* **BREAKING** KeymanWeb's OSK field (`keyman.osk`) is now only available after the promise returned from `keyman.init` is fulfilled. (**#????**)
-* KeymanWeb will now look for a `registerEvents` function on UI modules; this function will be called once the OSK is built. (**#????**)
-* The CSS styling patterns for the OSK's layout properties and font-size specification have been made more consistent; desktop and touch now set the same style properties on the same elements within the keyboard. (**#????**)
+* **BREAKING** KeymanWeb's OSK field (`keyman.osk`) is now only available after the promise returned from `keyman.init` is fulfilled. (**#5412**)
+* KeymanWeb will now look for a `registerEvents` function on UI modules; this function will be called once the OSK is built. (**#5412**)
+* The CSS styling patterns for the OSK's layout properties and font-size specification have been made more consistent; desktop and touch now set the same style properties on the same elements within the keyboard. (**#5459, #5462**)
 
 ## Windows
 
