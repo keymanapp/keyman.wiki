@@ -194,6 +194,10 @@ should be on a line on its own.
 
 # Instructions for testers
 
+* Pull requests that require testing can be found at: 
+  [pulls:user-test-required](https://github.com/keymanapp/keyman/pulls?q=is%3Aopen+is%3Apr+label%3Auser-test-required+-is%3Adraft)
+* Issues that require testing can be found at:
+  [issues:user-test-required](https://github.com/keymanapp/keyman/issues?q=is%3Aissue+is%3Aopen+label%3Auser-test-required)
 * Each test result must start on a new line.
 * You can record multiple test results in a single comment, and you can record
   test results across multiple comments.
