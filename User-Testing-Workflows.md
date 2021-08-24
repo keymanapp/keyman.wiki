@@ -123,13 +123,13 @@ Each test will have an initial state of `OPEN`.
 ## Retesting
 
 To request that any or all tests be re-run (e.g. you pushed a new commit that
-impacts the test), you can add a control comment which the bot will process:
+impacts the test), you can add a control command which the bot will process:
 
 ```markdown
-@keymanapp-test-bot retest \[all|TEST_ID...\]
+@keymanapp-test-bot retest [all|TEST_ID...]
 ```
 
-A comment can have other content as well as the control comment.
+A comment can have other content as well as the control command.
 
 If no parameter is passed to the `retest` command, or `all` is passed, then all
 tests will be re-opened and marked as `OPEN`.
@@ -139,14 +139,14 @@ the bot command, and the bot command may do other cool things in the future).
 
 ## Skipping user tests
 
-If a pull request does not require user testing, then make a control comment to
+If a pull request does not require user testing, then make a control command to
 the bot:
 
 ```markdown
 @keymanapp-test-bot skip
 ```
 
-The comment can have other content as well as the control comment.
+The comment can have other content as well as the control command.
 
 # Instructions for testers
 
