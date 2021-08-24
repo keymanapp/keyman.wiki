@@ -19,6 +19,9 @@ Welcome to the keyman wiki! Some shortcuts to pages in this wiki:
 
 ### User testing
 
+- [User Testing](https://github.com/keymanapp/keyman/wiki/User-Testing-Workflows)
+
+Platform acceptance tests:
 - [User Testing for Android](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Android)
 - [User Testing for Developer](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Developer)
 - [User Testing for iOS](https://github.com/keymanapp/keyman/wiki/User-Testing-for-iOS)
@@ -33,6 +36,7 @@ Welcome to the keyman wiki! Some shortcuts to pages in this wiki:
 - [Keyman Project Scopes](https://github.com/keymanapp/keyman/wiki/Keyman-Project-Scopes)
 - [Principles of Keyman Code Changes](https://github.com/keymanapp/keyman/wiki/Principles-of-Keyman-Code-Changes)
 - [Pull Request and Commit workflow notes](https://github.com/keymanapp/keyman/wiki/Pull-Request-and-Commit-workflow-notes)
+- [User Testing](https://github.com/keymanapp/keyman/wiki/User-Testing-Workflows)
 
 ### Setup
 
