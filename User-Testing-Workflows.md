@@ -43,6 +43,8 @@ It is also possible to issue bot commands to control the behavior of the bot.
 ## Playground
 
 To experiment with user testing workflows, use https://github.com/keymanapp/keymanapp-test-bot-playground
+(Hint: press <kbd>.</kbd> on that page to open the GitHub Visual Studio Code web editor for the repository,
+where you can make new branches and pull requests; see the status bar in the editor to create branches)
 
 ## Example
 
