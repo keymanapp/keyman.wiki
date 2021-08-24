@@ -3,10 +3,12 @@ requests and issues, and tracks user testing requirements for the pull request.
 
 **Note:** the workflow for issues is almost identical to that for pull requests,
 except for two things: (a) the bot will not label or add comments to issues that
-have no '# User Testing' comment, and (b) there is no concept of checks for an
+have no `# User Testing` comment, and (b) there is no concept of checks for an
 issue. The rest of this document will talk about pull requests, because that is
 where we expect the majority of user testing to take place.
 
+# Introduction
+ 
 Any time a pull request is opened, edited, or a comment added, the bot reviews
 the body of the pull request (the initial comment), and all subsequent comments
 in order to determine the current state of user testing for the pull request.
