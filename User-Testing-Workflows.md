@@ -100,6 +100,10 @@ modify tests, and the bot will cope (modifying tests will not change existing
 results of the test -- so if you really need to do this, consider renaming the
 test).
 
+* Hint: if you want to note that the tests are not ready for consumption, you 
+  could throw an emoji into the `# User Testing` title: `# 🚧 User Testing`, 
+  which will cause the parser to ignore the whole user testing section.
+
 A test should be formatted as follows:
 
 ```markdown
@@ -115,9 +119,6 @@ A test should be formatted as follows:
   If the instructions are long, consider collapsing them with a detail/summary
   section: `<details><summary>Steps</summary> detailed steps</details>`.
 * Each test must start on a new line.
-* Hint: if you want to note that the tests are not ready for consumption, you 
-  could throw an emoji into the `# User Testing` title: `# 🚧 User Testing`, 
-  which will cause the parser to ignore the user testing whole section.
 
 All tests must be defined in a single comment.
 
