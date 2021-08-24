@@ -12,7 +12,7 @@
 ## Gather Assets for Testing ##
 - [ ] Ubuntu 18.04 Bionic or
 - [ ] Ubuntu 20.04 Focal or
-- [ ] Ubuntu 20.10 Groovy - VMN or physical okay
+- [ ] Ubuntu 21.04 Hirsute - VM or physical okay
 
 ## Setup Steps ##
 - [ ] Uninstall previous versions of Keyman for Linux on the system
@@ -105,11 +105,20 @@ sudo apt install keyman onboard-keyman
 - [ ] From the launcher, start "onboard settings"
 - [ ] Verify the "Onboard Preferences" panel appears
 
+## Command line tools
+
+Run the following tests in a terminal window:
+
+TODO: write these tests
+- [ ] Verify existence and content of man pages (`man km-config` etc)
+
 ## Uninstallation
 - [ ] Remove the keyman package
-```
-sudo apt --autoremove remove keyman
-```
+
+  ```bash
+  sudo apt --autoremove remove keyman
+  ```
+
 - [ ] Verify no errors are displayed
 - [ ] Verify the directory and files in `/usr/lib/python3/dist-packages/keyman_config` are gone
 
