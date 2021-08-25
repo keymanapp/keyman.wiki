@@ -204,9 +204,9 @@ should be on a line on its own.
   test results across multiple comments.
 * Test results should be formatted as follows:
   ```markdown
-  `TEST_ID`: `STATE` `summary`
+  TEST_ID: STATE summary
 
-  `notes`
+  notes
   ```
 * The state can be `OPEN`, `PASSED`, `FAILED` or `BLOCKED`.
 * The optional `summary` should be a one line note about how the test went
@@ -253,15 +253,15 @@ the suite or group, and additional instructions about the suite or group on
 subsequent lines.
 
 ```markdown
-## `SUITE_ID`: `description`
+## SUITE_ID: description
 
-`instructions`
+instructions
 ```
 
 ```markdown
-* `GROUP_ID`: `description`
+* GROUP_ID: description
 
-  `instructions`
+  instructions
 ```
 
 ## Reporting test results for suites and groups
