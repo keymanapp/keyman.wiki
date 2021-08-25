@@ -160,6 +160,7 @@ instructions
 
     The widget can be found on the app home page
   ```
+* Don't use `- [ ]` checkbox styling - only bullets and bold markers will be recognised.
 * See also [Test Suites and Groups](#test-suites-and-groups) for specifying more
   complex sets of tests.
 
