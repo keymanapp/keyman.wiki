@@ -139,9 +139,9 @@ modify tests, and the bot will cope.
 A test should be formatted as follows:
 
 ```markdown
-`TEST_ID`: `description`
+TEST_ID: description
 
-`instructions`
+instructions
 ```
 
 * The `TEST_ID` should should be a unique identifier for this test, using
