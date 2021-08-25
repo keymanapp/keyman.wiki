@@ -13,6 +13,7 @@
   * [Specifying suites and groups](#specifying-suites-and-groups)
   * [Reporting test results for suites and groups](#reporting-test-results-for-suites-and-groups)
   * [Test Suite and Group Example](#test-suite-and-group-example)
+* [status.keyman.com](#status.keyman.com)
 
 # Introduction
 
@@ -327,3 +328,15 @@ Test run:
 ### GROUP_MOBILE
 * TEST_LOAD_TIME: fail It was 401msec. Sorry dude.
 ```
+
+# status.keyman.com
+
+status.keyman.com shows the current status of user testing for pull requests with a colored border:
+
+* red - failed or unspecified tests
+* yellow - pending tests (no failures)
+* green - all passed or no testing required
+
+If you hover over a PR, then details of the user testing status are shown within the popup that appears.
+
+![](https://user-images.githubusercontent.com/4498365/130725377-bc15b204-802c-48a3-8a0f-ce4a61a1cfb3.png)
