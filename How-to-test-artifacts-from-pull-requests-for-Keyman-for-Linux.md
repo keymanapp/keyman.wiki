@@ -11,11 +11,11 @@ Each pull request (PR) that touches files from Keyman for Linux or core processo
 
 The easiest way to download the build artifacts for Linux is to look in the status section of the PR on GitHub and click on the "Details" link behind "Test: Keyman packaging (Linux)":
 
-file:///home/eberhard/Pictures/GitHubStatusSection.png
+![GitHubStatusSection](https://user-images.githubusercontent.com/181336/131090904-38d9c1b4-07dc-4f12-8e09-b5677f1770b9.png)
 
 On the PR build page on Jenkins click on the "Build Artifacts" link at the top:
 
-file:///home/eberhard/Pictures/JenkinsBuildArtifacts.png
+![JenkinsBuildArtifacts](https://user-images.githubusercontent.com/181336/131090959-0f8a3476-6a32-45a7-b52b-dac9bfd4a720.png)
 
 You can either download all artifacts in a zip file, or click on the "results" link and then download only the packages for your Ubuntu version.
 
