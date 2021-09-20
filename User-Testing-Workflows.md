@@ -170,7 +170,7 @@ To request that any or all tests be re-run (e.g. you pushed a new commit that
 impacts the test), you can add a control command which the bot will process:
 
 ```markdown
-@keymanapp-test-bot retest [all|TEST_ID...]
+@keymanapp-test-bot retest [SUITE_ID] [GROUP_ID] [all|TEST_ID...]
 ```
 
 A comment can have other content as well as the control command, but the command
@@ -181,6 +181,13 @@ tests will be re-opened and marked as `OPEN`.
 
 (You could also re-open a test by using `TEST_ID: OPEN` but it is clearer to use
 the bot command, and the bot command may do other cool things in the future).
+
+If you use a `TEST_ID` which is repeated in other suites or groups, it will 
+currently only mark the first test that matches as `OPEN`. This may be improved
+in the future!
+
+If you include `SUITE_ID` or `GROUP_ID` but do not specify a `TEST_ID` it will 
+mark all tests within that suite or group for retesting.
 
 ## Skipping user tests
 
