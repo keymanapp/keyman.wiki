@@ -75,6 +75,7 @@ Include major new functionality that they may need to cater to, and anything tha
 * Lexical models compiled with Developer 12 or 13 should be rebuilt with Developer 14 or 15 in order to preserve a user's casing for the currently-typed word if it is also available as a suggestion. (#5429)
 * `use()` and `match` behavior for web now matches desktop platforms, fixing #5440. This requires a keyboard rebuild with the 15.0 compiler, but will affect any rebuilt keyboard, regardless of its target compiler version. (#5525)
 * Keyman Developer Debugger no longer depends on Keyman for Windows (#5588)
+* Keyman Developer Web Debugger no longer requires use of Chrome with mobile emulation to test mobile keyboards (#5723)
 
 ## Keyman Engine and Keyman Core
 
