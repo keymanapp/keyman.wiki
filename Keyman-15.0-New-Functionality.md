@@ -76,6 +76,7 @@ Include major new functionality that they may need to cater to, and anything tha
 * `use()` and `match` behavior for web now matches desktop platforms, fixing #5440. This requires a keyboard rebuild with the 15.0 compiler, but will affect any rebuilt keyboard, regardless of its target compiler version. (#5525)
 * Keyman Developer Debugger no longer depends on Keyman for Windows (#5588)
 * Keyman Developer Web Debugger no longer requires use of Chrome with mobile emulation to test mobile keyboards (#5723)
+* Keyman now supports variable stores together with predictive text in the same keyboard on mobile devices (#5749)
 
 ## Keyman Engine and Keyman Core
 
