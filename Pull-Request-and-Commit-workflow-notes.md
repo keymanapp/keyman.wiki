@@ -30,6 +30,12 @@ so it would stay in more firmly.
 
 * Include text "Fixes #1234" in the commit message to automatically link and close issue #1234 when the PR merges.
 
+* Use the present tense ("Add feature" not "Added feature")
+
+* Use the imperative mood ("Move cursor to..." not "Moves cursor to...")
+
+* Reference issues and pull requests liberally after the first line
+
 * Try and make your first line 50 chars or less, and wrap subsequent lines at 72 chars. The "Fixes #1234" text does not have to be on the first line. This may be difficult to achieve so don't stress too much!
 
 * Tip: If you use VS Code as your default editor for Git for Windows (an option at install time), then it will turns your text red when it overflows and shows a 72 character margin in the commit message editor.
