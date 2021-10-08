@@ -20,6 +20,10 @@
 The keyman repository has a bot, **@keymanapp-test-bot**, which watches all pull
 requests and issues, and tracks user testing requirements for the pull request.
 
+Watch the videos:
+* [Part 1 - Introduction to the Keymanapp Test Bot](https://www.youtube.com/watch?v=Z2FqTQOeaiM)
+* [Part 2 - Working with the bot](https://www.youtube.com/watch?v=2f2kNVZSRYY)
+
 Any time a pull request is opened, edited, or a comment added, the bot reviews
 the body of the pull request (the initial comment), and all subsequent comments
 in order to determine the current state of user testing for the pull request.
