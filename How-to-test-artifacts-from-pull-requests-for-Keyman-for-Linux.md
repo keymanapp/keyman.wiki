@@ -11,6 +11,8 @@ Each pull request (PR) that touches files from Keyman for Linux or core processo
 
 The easiest way to download the build artifacts for Linux is to look in the status section of the PR on GitHub and click on the "Details" link behind "Test: Keyman packaging (Linux)":
 
+Note: Do **not** use the "Test-14.0 (Keyman - Linux)" link.
+
 ![GitHubStatusSection](https://user-images.githubusercontent.com/181336/131090904-38d9c1b4-07dc-4f12-8e09-b5677f1770b9.png)
 
 On the PR build page on Jenkins click on the "Build Artifacts" link at the top:
