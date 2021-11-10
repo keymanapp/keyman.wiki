@@ -40,3 +40,7 @@ Then open your web browser, navigate to http://localhost/_____/index.php?id=1
 Note: From other machines on the local network you could use the IP address of your machine instead of 'localhost'. You may also have to adjust firewall settings for other machines to be able to access the site.
 
 More detail on installing PHP/web servers can be found pretty much everywhere online. Be careful about opening up firewalls on computers that may visit public networks such as open wifi hotspots.
+
+# Certificates for HTTPS
+
+See https://github.com/keymanapp/keyman/blob/master/resources/devbox/iis-https/README.md
