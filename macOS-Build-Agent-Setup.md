@@ -27,7 +27,7 @@
 1. `brew install bash`
 1. `brew install wget`
 1. `brew install cocoapods`
-1. `brew install adoptopenjdk11`
+1. `brew install openjdk@11`
 1. `brew install rsync`
 1. `brew install hub`
 1. Install Build Agent software
