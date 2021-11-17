@@ -4,6 +4,7 @@
 1. Install XCode, start once
 1. Change sleep preference to never sleep
 1. Enable ssh login (with appropriate password etc of course https://superuser.com/questions/104929/how-do-you-run-a-ssh-server-on-mac-os-x)
+1. Set default shell to /opt/homebrew/bin/bash (add that to /etc/shells first), then chsh -s 
 
 # Keyman for macOS, Keyman for iOS, KeymanWeb, FirstVoices Keyboards for iOS requirements
 
@@ -35,7 +36,7 @@
 1. Add ssh keys for publishing artifacts
 1. `brew install fastlane`
 1. Login to keyman-server@github
-1. Setup fastlane UTF-8 in .bashrc / .zshrc:
+1. Setup fastlane UTF-8 in .bash_profile / .zprofile:
    ```
    export LC_ALL=en_US.UTF-8
    export LANG=en_US.UTF-8
