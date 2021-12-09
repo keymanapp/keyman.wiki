@@ -2,9 +2,9 @@
 
 These are some general principles that we need to be following when we create features or bug fixes in Keyman. These principles help to uphold a good user experience for Keyman end users and keyboard/model developers.
 
-This is a first draft, with plenty of scope for discussion! We haven't always been consistent in following these principles and that's something I'd like to improve on.
+We haven't always been consistent in following these principles and that's something I'd like to improve on.
 
-We'll track the discussion in [this google doc](https://docs.google.com/document/d/1FJQubc9OqUD3wg7DJI7q1gffYwHl7UorzMejgKhxkmk/edit#heading=h.wgl47gjwresg) and update this wiki when things stabilise.
+[Legacy: We tracked the initial discussion in [this google doc](https://docs.google.com/document/d/1FJQubc9OqUD3wg7DJI7q1gffYwHl7UorzMejgKhxkmk/edit#heading=h.wgl47gjwresg).]
 
 # Principles of Keyman Code Changes
 
