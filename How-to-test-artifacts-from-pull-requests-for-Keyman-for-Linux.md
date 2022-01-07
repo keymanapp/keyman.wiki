@@ -45,7 +45,11 @@ Before running more detailed tests, please run a quick sanity check to verify th
 
 ![Screenshot from 2021-12-07 09-41-51](https://user-images.githubusercontent.com/181336/144995721-f04f16cc-7659-4613-b995-4f70ff24adef.png)
 
-If it doesn't appear in the dropdown list, reboot, then check the dropdown again.
+### If the keyboard doesn't appear in the dropdown list
+
+- open a terminal window and run `ps -ef | grep ibus-daemon`. Paste the output in a pull request comment.
+- then reboot
+- and check the dropdown again
 
 If it still doesn't appear, scream for help - something is likely wrong with the system :smile: 
 
