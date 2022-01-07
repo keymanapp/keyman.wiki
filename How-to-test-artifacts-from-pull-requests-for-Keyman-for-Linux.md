@@ -35,6 +35,20 @@ sudo dpkg -i \
 sudo apt install -f
 ```
 
+## Sanity check
+
+Before running more detailed tests, please run a quick sanity check to verify things are in the expected state:
+
+- open the Keyman Configuration window: from the launcher, enter Keyman Configuration. Alternatively from the command line run `km-config`.
+- install any Keyman keyboard, either from keyman.com (Download button), or from a local .kmp file (Install button)
+- verify that the keyboard appears in the dropdown with installed keyboards:
+
+![Screenshot from 2021-12-07 09-41-51](https://user-images.githubusercontent.com/181336/144995721-f04f16cc-7659-4613-b995-4f70ff24adef.png)
+
+If it doesn't appear in the dropdown list, reboot, then check the dropdown again.
+
+If it still doesn't appear, scream for help - something is likely wrong with the system :smile: 
+
 ## Creating an account on Jenkins
 
 In order to be able to download artifacts you need an account on the [Jenkins continuous integration server](https://jenkins.lsdev.sil.org). Please use **firstname_lastname** in all lowercase characters as account name. After account creation send an email to _gerrit at sil.org_ with your username so that you can be given the necessary permissions.
