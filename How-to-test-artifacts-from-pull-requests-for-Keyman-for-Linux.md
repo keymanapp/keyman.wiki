@@ -47,7 +47,7 @@ Before running more detailed tests, please run a quick sanity check to verify th
 
 ### If the keyboard doesn't appear in the dropdown list
 
-- open a terminal window and run `ps -ef | grep ibus-daemon`. Paste the output in a pull request comment.
+- open a terminal window and run `ps -C ibus-daemon -f`. Paste the output in a pull request comment.
 - then reboot
 - and check the dropdown again
 
