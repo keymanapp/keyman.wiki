@@ -88,3 +88,35 @@ Include major new functionality that they may need to cater to, and anything tha
 * Core: **BREAKING** Removed `capsLock` from `KMX_Environment`; use modifier flag instead. (#5432)
 * Core: **BREAKING** `km_kbp_process_event` now has an additional parameter, `is_key_down`. (#5432)
 * Core: `KM_KBP_IT_CAPSLOCK` action type:  Added new union member `capsLock` to `km_kbp_action_item`. (#5432)
+
+===============
+
+Notes taken from Marc's repo, for consolidation:
+
+# Keyman apps
+* Infrastructure for creating LDML keyboards (coming in 16.0)
+* Android: Automatic installation of Keyman + keyboards together, through Play Store
+* Android: Improved keyboard switching using globe key
+* Android: Adjustable keyboard height
+* iOS, Android: Configure text shown on space bar
+* iOS, Android: Significant performance improvements
+* Web/iOS/Android: predictive text now works with keyboard options
+* macOS: Keyman for macOS is now localized into a number of languages
+* macOS: Support for M1 processor
+* Linux: Improved support for Caps Lock
+* Windows: New Keyman Core removes legacy code and improves stability of Keyman
+* Windows: Improved compatibility with speech recognition
+
+# Developer
+* Developer: much improved KMX debugger
+  * Improved stability and performance
+  * Can now control and view keyboard options
+  * Can now control and view platform options
+  * No longer requires "Debug Host" or Keyman Desktop to be installed or running
+* Developer: much improved web debugger
+  * No longer requires Chrome Developer Tools for testing touch (mobile) keyboards
+  * Now can easily switch between different platforms in the web debugger
+* Developer: added support for longer Unicode key identifiers U_xxxx_yyyy_....
+* Developer: Keyman Developer no longer requires Keyman Desktop to be same version
+
+* Over 150 additional fixes and improvements!
