@@ -22,13 +22,13 @@ Welcome to the keyman wiki! Some shortcuts to pages in this wiki:
 - [User Testing](https://github.com/keymanapp/keyman/wiki/User-Testing-Workflows)
 
 ### Platform acceptance tests
-- [Platform Acceptance Test for Android](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Android)
-- [Platform Acceptance Test for Developer](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Developer)
-- [Platform Acceptance Test for iOS](https://github.com/keymanapp/keyman/wiki/User-Testing-for-iOS)
-- [Platform Acceptance Test for Linux](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Linux)
-- [Platform Acceptance Test for Mac](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Mac)
-- [Platform Acceptance Test for Web](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Web)
-- [Platform Acceptance Test for Windows](https://github.com/keymanapp/keyman/wiki/User-Testing-for-Windows)
+- [Platform Acceptance Test for Android](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Android)
+- [Platform Acceptance Test for Developer](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Developer)
+- [Platform Acceptance Test for iOS](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-iOS)
+- [Platform Acceptance Test for Linux](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Linux)
+- [Platform Acceptance Test for Mac](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Mac)
+- [Platform Acceptance Test for Web](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Web)
+- [Platform Acceptance Test for Windows](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Windows)
 
 ## Documentation for Developers
 
