@@ -3,7 +3,6 @@ Welcome to the keyman wiki! Some shortcuts to pages in this wiki:
 ## API documentation
 
 - [_api.keyman.com_ keyboard model package version API](https://github.com/keymanapp/keyman/wiki/api.keyman.com-keyboard-model-package-version-API)
-- [_downloads.keyman.com_ bundles API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-bundles-API)
 - [_downloads.keyman.com_ history API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-history-API)
 - [_downloads.keyman.com_ keyboard API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-keyboard-API)
 - [_downloads.keyman.com_ model API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-model-API)
