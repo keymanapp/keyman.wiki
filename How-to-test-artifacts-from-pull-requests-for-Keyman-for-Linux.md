@@ -31,8 +31,7 @@ You can install the packages in a terminal window with:
 cd $HOME/Downloads # replace with the location of the .deb files
 sudo apt update
 sudo dpkg -i \
-{ibus-keyman,ibus-kmfl,keyman,kmflcomp,libkmfl,libkmnkbp0,python3-keyman-config}*\
-$(lsb_release -s -c)*$(dpkg --print-architecture).deb
+{ibus-keyman,ibus-kmfl,kmflcomp,libkmfl,libkmnkbp0}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb {keyman,python3-keyman-config}*$(lsb_release -s -c)*all.deb
 sudo apt install -f
 ```
 
