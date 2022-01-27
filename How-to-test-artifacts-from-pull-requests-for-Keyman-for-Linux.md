@@ -46,6 +46,7 @@ sudo dpkg -i \
 {keyman,python3-keyman-config}*$(lsb_release -s -c)*all.deb
 sudo apt install -f
 ```
+Afterwards reboot the machine.
 
 ## Sanity check
 
