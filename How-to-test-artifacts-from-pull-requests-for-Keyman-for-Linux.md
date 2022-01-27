@@ -11,6 +11,8 @@ Each pull request (PR) that touches files from Keyman for Linux or core processo
 
 The easiest way to download the build artifacts for Linux is click on the link on the PR popup on the Keyman status page, and then unzip the files.
 
+![Keyman status page](https://user-images.githubusercontent.com/181336/151371661-e89d6e46-10be-4444-80a1-6413c02d11d9.png)
+
 #### Alternative way
 
 <details>
