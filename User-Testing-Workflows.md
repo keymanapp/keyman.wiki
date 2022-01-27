@@ -174,7 +174,7 @@ To request that any or all tests be re-run (e.g. you pushed a new commit that
 impacts the test), you can add a control command which the bot will process:
 
 ```markdown
-@keymanapp-test-bot retest [SUITE_ID] [GROUP_ID] [all|TEST_ID...]
+@keymanapp-test-bot retest [SUITE_ID] [GROUP_ID] [all|TEST_ID...] [, [SUITE_ID] [GROUP_ID] [all|TEST_ID...]]
 ```
 
 A comment can have other content as well as the control command, but the command
