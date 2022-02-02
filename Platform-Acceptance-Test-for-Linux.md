@@ -113,14 +113,6 @@ sudo apt install keyman onboard-keyman
 
 Run the following tests in a terminal window:
 
-### km-package-list-installed
-
-- [ ] Run `km-package-list-installed`. Verify that it lists the keyboards you previously installed.
-- [ ] Run `km-package-list-installed -u`. Verify you get the same list as in the previous test.
-- [ ] Run `km-package-list-installed --long`. Verify that it lists the keyboards you previously installed, displaying details for each keyboard.
-- [ ] Run `man km-package-list-installed`. Verify it shows the manual page explaining the parameters.
-- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-package-list-installed in the browser. Verify you get the same information as in the manual page.
-
 ### km-package-get
 
 - [ ] Run `km-package-get`. Verify that you get an error message.
@@ -132,12 +124,31 @@ Run the following tests in a terminal window:
 
 - [ ] Run `km-package-install`. Verify that you get an error message.
 - [ ] Run `km-package-install -p sil_korda_jamo`. Verify that this adds the "Korean KORDA Jamo (SIL)" keyboard to the keyboard dropdown.
-- [ ] Run `km-package-install -s -f ~/.cache/keyman/hieroglyphic.kmp`. Verify 
-- [ ] Run `km-package-install`. Verify 
+- [ ] Run `sudo km-package-install -s -f ~/.cache/keyman/hieroglyphic.kmp`. Verify that this adds the "Hieroglyphic" keyboard for ancient Egyptian to the keyboard dropdown.
+- [ ] Run `man km-package-install`. Verify it shows the manual page explaining the parameters. 
+- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-package-install in the browser. Verify you get the same information as in the manual page.
 
-### km-package-uninstall
+### km-package-list-installed
+
+- [ ] Run `km-package-list-installed`. Verify that it lists the keyboards you previously installed.
+- [ ] Run `km-package-list-installed -u`. Verify you get the same list as in the previous test.
+- [ ] Run `km-package-list-installed --long`. Verify that it lists the keyboards you previously installed, displaying details for each keyboard.
+- [ ] Run `km-package-list-installed -s`. This should show the Hieroglyphic keyboard as the only one under "Installed shared Keyman keyboard packages".
+- [ ] Run `km-package-list-installed -u`. The Hieroglyphic keyboard should not show up in the list.
+- [ ] Run `km-package-list-installed -o`. There should be no keyboards under "Installed OS Keyman keyboard packages".
+- [ ] Run `man km-package-list-installed`. Verify it shows the manual page explaining the parameters.
+- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-package-list-installed in the browser. Verify you get the same information as in the manual page.
 
 ### km-kvk2ldml
+
+- [ ] Run `km-kvk2ldml`. Verify that you get an error message.
+- [ ] Run `km-kvk2ldml -o /tmp/test.ldml ~/.local/share/keyman/khmer_angkor/khmer_angkor.kvk`. Verify that this creates the file `/tmp/test.ldml`.
+- [ ] Run `km-kvk2ldml -p ~/.local/share/keyman/khmer_angkor/khmer_angkor.kvk`. Verify that this prints information about the keyboard.
+- [ ] Run `km-kvk2ldml -k -p ~/.local/share/keyman/khmer_angkor/khmer_angkor.kvk`. Verify that in addition to the information about the keyboard it prints the keys contained in the keyboard.
+- [ ] Run `man km-kvk2ldml`. Verify it shows the manual page explaining the parameters.
+- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-kvk2ldml in the browser. Verify you get the same information as in the manual page.
+
+### km-package-uninstall
 
 ### km-config
 
