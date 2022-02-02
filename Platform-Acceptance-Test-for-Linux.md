@@ -10,11 +10,14 @@
 - [ ] Verify `/HISTORY.md` contains all the current changes
 
 ## Gather Assets for Testing
-- [ ] Ubuntu 18.04 Bionic - VM or physical okay
-- [ ] Ubuntu 20.04 Focal - VM or physical okay
-- [ ] Ubuntu 21.10 Impish with X11 - VM or physical okay
-- [ ] Ubuntu 21.10 Impish with Wayland - VM or physical okay
-- [ ] Wasta 20.04 - VM or physical okay
+
+Either VM or physical machine will work.
+
+- [ ] Ubuntu 18.04 Bionic
+- [ ] Ubuntu 20.04 Focal
+- [ ] Ubuntu 21.10 Impish with X11
+- [ ] Ubuntu 21.10 Impish with Wayland
+- [ ] Wasta 20.04
 
 ## Setup Steps
 - [ ] Uninstall previous versions of Keyman for Linux on the system
