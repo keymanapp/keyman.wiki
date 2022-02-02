@@ -12,7 +12,8 @@
 ## Gather Assets for Testing ##
 - [ ] Ubuntu 18.04 Bionic or
 - [ ] Ubuntu 20.04 Focal or
-- [ ] Ubuntu 21.04 Hirsute - VM or physical okay
+- [ ] Ubuntu 21.10 Impish with X11 - VM or physical okay, or
+- [ ] Wasta 20.04
 
 ## Setup Steps ##
 - [ ] Uninstall previous versions of Keyman for Linux on the system
@@ -39,10 +40,12 @@ sudo apt install keyman onboard-keyman
 - [ ] Verify the keyboard was added to GNOME
     - [ ] From Ubuntu, start "Settings" --> "Region & Language"
     - [ ] Verify the keyboard appears in the "Input Sources" list
-    - [ ] Verify the language tag for the current keyboard appears on the top right of the screen (`"en"` for English")
-          (if the keyboard indicator doesn't show, reboot)
+    - [ ] Verify the language tag for the current keyboard appears in the keyboard/language dropdown list in the task bar
+          (`"en"` for English") (if the keyboard indicator doesn't show, reboot)
+    - [ ] If the keyboard doesn't appear in the dropdown list, note that fact and reboot, then check again
 - [ ] Click Windows-spacebar to switch to the newly installed keyboard
 - [ ] In a text editor (gedit), verify that the newly installed keyboard can type
+- [ ] In LibreOffice Writer, verify that the newly installed keyboard can type
 
 ## Add a keyboard for an additional language
 
@@ -109,8 +112,41 @@ sudo apt install keyman onboard-keyman
 
 Run the following tests in a terminal window:
 
+### km-package-list-installed
+
+- [ ] Run `km-package-list-installed`. Verify that it lists the keyboards you previously installed.
+- [ ] Run `km-package-list-installed -u`. Verify you get the same list as in the previous test.
+- [ ] Run `km-package-list-installed --long`. Verify that it lists the keyboards you previously installed, displaying details for each keyboard.
+- [ ] Run `man km-package-list-installed`. Verify it shows the manual page explaining the parameters.
+- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-package-list-installed in the browser. Verify you get the same information as in the manual page.
+
+### km-package-get
+
+- [ ] Run `km-package-get`. Verify that you get an error message.
+- [ ] Run `km-package-get hieroglyphic`. Verify the file `~/.cache/keyman/hieroglyphic.kmp` got downloaded.
+- [ ] Run `man km-package-get`. Verify it shows the manual page explaining the parameters. 
+- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-package-get in the browser. Verify you get the same information as in the manual page.
+
+### km-package-install
+
+- [ ] Run `km-package-install`. Verify that you get an error message.
+- [ ] Run `km-package-install -p sil_korda_jamo`. Verify that this adds the "Korean KORDA Jamo (SIL)" keyboard to the keyboard dropdown.
+- [ ] Run `km-package-install`. Verify 
+- [ ] Run `km-package-install`. Verify 
+
+### km-package-uninstall
+
+### km-kvk2ldml
+
+### km-config
+
 TODO: write these tests
 - [ ] Verify existence and content of man pages (`man km-config` etc)
+
+## Verify specific keyboards
+
+- [ ] Open LibreOffice Writer. Switch to "Korean KORDA Jamo (SIL)". Type "han<space>geul<space>". Verify that the result is "한글".
+- [ ] Open gedit. Switch to "Korean KORDA Jamo (SIL)". Type "han<space>geul<space>". Verify that the result is "한글".
 
 ## Uninstallation
 - [ ] Remove the keyman package
