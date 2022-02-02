@@ -32,7 +32,7 @@ sudo apt install keyman onboard-keyman
 ```
 - [ ] From the launcher, start "Keyman Keyboard"
 - [ ] Verify "Keyman Configuration" panel appears
-- [ ] Click "Download", enter a keyboard to search for, and click the keyboard
+- [ ] Click "Download", enter search for "Khmer", and click the "Khmer Angkor" keyboard
 - [ ] Click "Install keyboard"
 - [ ] If the package includes a readme file, verify that it appears in the install window
 - [ ] If the package includes a welcome file, verify that it appears after installation
@@ -69,8 +69,9 @@ sudo apt install keyman onboard-keyman
 - [ ] In a text editor (gedit), verify that the newly installed keyboard can type (e.g. typing `:a` should result in `ä`)
 
 ## Install a package from disk
+- [ ] Open https://keyman.com/keyboards/sil_ipa in the browser. Download the `sil_ipa.kmp` keyboard linked after "Package Download".
 - [ ] From the "Keyman Configuration" panel, click "Install"
-- [ ] Browse to a local .kmp file on disk and click "Open" to install it
+- [ ] Browse to the local `sil_ipa.kmp` file on disk and click "Open" to install it
 - [ ] If the package includes a readme file, verify that it appears in the install window
 - [ ] If the package includes a welcome file, verify that it appears after installation
 - [ ] Verify the keyboard was added to GNOME
@@ -131,7 +132,7 @@ Run the following tests in a terminal window:
 
 - [ ] Run `km-package-install`. Verify that you get an error message.
 - [ ] Run `km-package-install -p sil_korda_jamo`. Verify that this adds the "Korean KORDA Jamo (SIL)" keyboard to the keyboard dropdown.
-- [ ] Run `km-package-install`. Verify 
+- [ ] Run `km-package-install -s -f ~/.cache/keyman/hieroglyphic.kmp`. Verify 
 - [ ] Run `km-package-install`. Verify 
 
 ### km-package-uninstall
@@ -145,8 +146,12 @@ TODO: write these tests
 
 ## Verify specific keyboards
 
-- [ ] Open LibreOffice Writer. Switch to "Korean KORDA Jamo (SIL)". Type "han<space>geul<space>". Verify that the result is "한글".
-- [ ] Open gedit. Switch to "Korean KORDA Jamo (SIL)". Type "han<space>geul<space>". Verify that the result is "한글".
+- [ ] Open LibreOffice Writer. Switch to "IPA (SIL)" keyboard. Type `n>`. Verify that the result is "ŋ".
+- [ ] Open gedit. Switch to "IPA (SIL)" keyboard. Type `n>`. Verify that the result is "ŋ".
+- [ ] Open LibreOffice Writer. Switch to "Korean KORDA Jamo (SIL)" keyboard. Type `han<space>geul<space>`. Verify that the result is "한글".
+- [ ] Open gedit. Switch to "Korean KORDA Jamo (SIL)" keyboard. Type `han<space>geul<space>`. Verify that the result is "한글".
+- [ ] Open LibreOffice Writer. Switch to "Khmer Angkor" keyboard. Type `kEjmr`. Verify that the output is "ខ្មែរ".
+- [ ] Open gedit. Switch to "Khmer Angkor" keyboard. Type `kEjmr`. Verify that the output is "ខ្មែរ".
 
 ## Uninstallation
 - [ ] Remove the keyman package
