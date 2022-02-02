@@ -166,9 +166,9 @@ Run the following tests in a terminal window:
 - [ ] Run `km-config --version`. Verify that it outputs the version number.
 - [ ] Run `km-config -i file://$HOME/.cache/keyman/hieroglyphic.kmp`. Verify that this opens the installation dialog for the hieroglyphic keyboard.
 - [ ] Run `km-package-get el_dinka && km-config --install ~/.cache/keyman/el_dinka.kmp`. Verify that this opens the installation dialog for the el_dinka/Thuɔŋjäŋ keyboard.
-- [ ] Run `km-config keyman://download/keyboard/sil_euro_latin?bcp47=fr`
-    - [ ] Verify that this brings up the installation dialog for the "Eurolatin (SIL)" keyboard
-    - [ ] Verify that the "Eurolatin (SIL)" shows up for French in the keyboards dropdown list
+- [ ] Run `km-config keyman://download/keyboard/sil_pan_africa_positional?bcp47=bjt-latn`
+    - [ ] Verify that this brings up the installation dialog for the "Pan Africa Positional (SIL)" keyboard
+    - [ ] Verify that the "Pan Africa Positional (SIL)" shows up for Balanta-Ganja in the keyboards dropdown list
 - [ ] Run `man km-config`. Verify it shows the manual page explaining the parameters. 
 - [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-config in the browser. Verify you get the same information as 
 in the manual page.
