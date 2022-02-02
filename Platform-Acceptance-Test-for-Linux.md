@@ -5,9 +5,8 @@
 3. When annotating results, use `>` at the start of a new line under the checkbox to note the result. (For an example, see #3973).
 
 ## Visual Inspection of master/beta branches
-- [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanLinux_Master)/statusIcon) Verify latest CI build of [master](https://build.palaso.org/viewType.html?buildTypeId=KeymanLinux_Master) is successful
-- [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanLinux_Beta)/statusIcon) Verify latest CI build of [beta](https://build.palaso.org/viewType.html?buildTypeId=KeymanLinux_Beta) is successful
-- [ ] Verify `/HISTORY.md` contains all the current changes
+- [ ] Verify the master/stable build for Linux reports green on https://status.keyman.com
+- [ ] Verify `/HISTORY.md` contains all the current changes ???
 
 ## Gather Assets for Testing
 
