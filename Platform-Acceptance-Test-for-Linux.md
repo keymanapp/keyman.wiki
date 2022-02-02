@@ -9,18 +9,19 @@
 - [ ] ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanLinux_Beta)/statusIcon) Verify latest CI build of [beta](https://build.palaso.org/viewType.html?buildTypeId=KeymanLinux_Beta) is successful
 - [ ] Verify `/HISTORY.md` contains all the current changes
 
-## Gather Assets for Testing ##
-- [ ] Ubuntu 18.04 Bionic or
-- [ ] Ubuntu 20.04 Focal or
-- [ ] Ubuntu 21.10 Impish with X11 - VM or physical okay, or
-- [ ] Wasta 20.04
+## Gather Assets for Testing
+- [ ] Ubuntu 18.04 Bionic - VM or physical okay
+- [ ] Ubuntu 20.04 Focal - VM or physical okay
+- [ ] Ubuntu 21.10 Impish with X11 - VM or physical okay
+- [ ] Ubuntu 21.10 Impish with Wayland - VM or physical okay
+- [ ] Wasta 20.04 - VM or physical okay
 
-## Setup Steps ##
+## Setup Steps
 - [ ] Uninstall previous versions of Keyman for Linux on the system
 
-# Keyman for Linux #
+# Keyman for Linux
 
-## Basic installation ##
+## Basic installation (all platforms)
 - [ ] Add the ppa
 ```
 sudo add-apt-repository ppa:keymanapp/keyman-beta
@@ -47,7 +48,7 @@ sudo apt install keyman onboard-keyman
 - [ ] In a text editor (gedit), verify that the newly installed keyboard can type
 - [ ] In LibreOffice Writer, verify that the newly installed keyboard can type
 
-## Add a keyboard for an additional language
+## Add a keyboard for an additional language (all platforms)
 
 - [ ] From the launcher, start "Keyman Keyboard"
 - [ ] Verify "Keyman Configuration" panel appears
@@ -68,7 +69,7 @@ sudo apt install keyman onboard-keyman
 - [ ] Click Windows-spacebar to switch to the newly installed keyboard
 - [ ] In a text editor (gedit), verify that the newly installed keyboard can type (e.g. typing `:a` should result in `ä`)
 
-## Install a package from disk
+## Install a package from disk (all platforms)
 - [ ] Open https://keyman.com/keyboards/sil_ipa in the browser. Download the `sil_ipa.kmp` keyboard linked after "Package Download".
 - [ ] From the "Keyman Configuration" panel, click "Install"
 - [ ] Browse to the local `sil_ipa.kmp` file on disk and click "Open" to install it
@@ -81,23 +82,23 @@ sudo apt install keyman onboard-keyman
 - [ ] Click Windows-spacebar to switch to the newly installed keyboard
 - [ ] In a text editor, verify that the newly installed keyboard can type
 
-## About keyboard
+## About keyboard (one platform sufficient)
 - [ ] From the "Keyman Configuration" panel, select a keyboard and click "About"
 - [ ] Verify package and keyboard information is displayed
 - [ ] For a keyboard downloaded from keyman.com, verify a QR Code link is displayed
 
-## Keyboard help
+## Keyboard help (one platform sufficient)
 - [ ] From the "Keyman Configuration" panel, select a keyboard and click "Help"
 - [ ] If the package does not include a welcome file verify that the "Help" button is disabled
 - [ ] If the package includes a welcome file, verify that it appears.
 
-## Options
+## Options (one platform sufficient)
 - [ ] From the "Keyman Configuration" panel, select the "EuroLatin (SIL)" keyboard and click "Options"
 - [ ] Verify the Options dialog appears.
 - [ ] Select a different keyboard that doesn't provide options
 - [ ] Verify the Options button is disabled.
 
-## On Screen Keyboard tests
+## On Screen Keyboard tests (all platforms)
 - [ ] From the launcher, start "onboard"
 - [ ] Verify the OSK for the current keyboard appears at the bottom of the screen
 - [ ] Verify that the default OSK (en-US) is shown if the current keyboard doesn't have one
@@ -105,11 +106,11 @@ sudo apt install keyman onboard-keyman
 - [ ] Verify the OSK switches to match the current keyboard
 - [ ] In a text editor, verify clicking on an OSK key produces expected output
 
-## On Screen Keyboard configuration
+## On Screen Keyboard configuration (all platforms)
 - [ ] From the launcher, start "onboard settings"
 - [ ] Verify the "Onboard Preferences" panel appears
 
-## Command line tools
+## Command line tools (one platform sufficient)
 
 Run the following tests in a terminal window:
 
@@ -150,12 +151,29 @@ Run the following tests in a terminal window:
 
 ### km-package-uninstall
 
+- [ ] Run `km-package-uninstall`. Verify that you get an error message.
+- [ ] Run `km-package-uninstall sil_korda_jamo`
+    - [ ] Verify that this removes the "Korean KORDA Jamo (SIL)" keyboard from the keyboard dropdown
+    - [ ] Verify that the folder `~/.local/share/keyman/sil_korda_jamo` no longer exists
+- [ ] Run `sudo km-package-uninstall -s hieroglyphic`
+    - [ ] Verify that this removes the "Hieroglyphic" keyboard from the keyboard dropdown
+    - [ ] Verify that the folder `/usr/local/share/keyman/hieroglyphic` no longer exists
+- [ ] Run `man km-package-uninstall`. Verify it shows the manual page explaining the parameters. 
+- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-package-uninstall in the browser. Verify you get the same information as in the manual page.
+
 ### km-config
+- [ ] Run `km-config`. Verify that it opens the "Keyman Configuration" dialog.
+- [ ] Run `km-config --version`. Verify that it outputs the version number.
+- [ ] Run `km-config -i file://$HOME/.cache/keyman/hieroglyphic.kmp`. Verify that this opens the installation dialog for the hieroglyphic keyboard.
+- [ ] Run `km-package-get el_dinka && km-config --install ~/.cache/keyman/el_dinka.kmp`. Verify that this opens the installation dialog for the el_dinka/Thuɔŋjäŋ keyboard.
+- [ ] Run `km-config keyman://download/keyboard/sil_euro_latin?bcp47=fr`
+    - [ ] Verify that this brings up the installation dialog for the "Eurolatin (SIL)" keyboard
+    - [ ] Verify that the "Eurolatin (SIL)" shows up for French in the keyboards dropdown list
+- [ ] Run `man km-config`. Verify it shows the manual page explaining the parameters. 
+- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-config in the browser. Verify you get the same information as 
+in the manual page.
 
-TODO: write these tests
-- [ ] Verify existence and content of man pages (`man km-config` etc)
-
-## Verify specific keyboards
+## Verify specific keyboards (all platforms)
 
 - [ ] Open LibreOffice Writer. Switch to "IPA (SIL)" keyboard. Type `n>`. Verify that the result is "ŋ".
 - [ ] Open gedit. Switch to "IPA (SIL)" keyboard. Type `n>`. Verify that the result is "ŋ".
@@ -164,7 +182,7 @@ TODO: write these tests
 - [ ] Open LibreOffice Writer. Switch to "Khmer Angkor" keyboard. Type `kEjmr`. Verify that the output is "ខ្មែរ".
 - [ ] Open gedit. Switch to "Khmer Angkor" keyboard. Type `kEjmr`. Verify that the output is "ខ្មែរ".
 
-## Uninstallation
+## Uninstallation (all platforms)
 - [ ] Remove the keyman package
 
   ```bash
@@ -173,7 +191,8 @@ TODO: write these tests
 
 - [ ] Verify no errors are displayed
 - [ ] Verify the directory and files in `/usr/lib/python3/dist-packages/keyman_config` are gone
+- [ ] Verify that the user installed keyboards didn't get removed, i.e. the subdirectories under `~/.local/share/keyman` still exist and still contain the `*.kmp` and other files.
 
-## What's New Tests
+## What's New Tests ???
 - [ ] Refer to the new changes in `linux/history.md` and verify functionality
 
