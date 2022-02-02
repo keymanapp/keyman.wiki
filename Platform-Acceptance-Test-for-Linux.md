@@ -24,7 +24,7 @@ Either VM or physical machine will work.
 # Keyman for Linux
 
 ## Basic installation (all platforms)
-- [ ] Add the ppa
+- [ ] Add the ppa (for pre-beta tests, replace `keyman-beta` with `keyman-alpha`)
 ```
 sudo add-apt-repository ppa:keymanapp/keyman-beta
 sudo apt update
