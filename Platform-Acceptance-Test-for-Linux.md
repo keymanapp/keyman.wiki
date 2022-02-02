@@ -5,7 +5,7 @@
 3. When annotating results, use `>` at the start of a new line under the checkbox to note the result. (For an example, see #3973).
 
 ## Visual Inspection of master/beta branches
-- [ ] Verify the master/stable build for Linux reports green on https://status.keyman.com
+- [ ] Verify the master/beta build for Linux reports green on https://status.keyman.com
 - [ ] Verify `/HISTORY.md` contains all the current changes ???
 
 ## Gather Assets for Testing
