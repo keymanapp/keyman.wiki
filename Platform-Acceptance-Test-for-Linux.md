@@ -4,10 +4,6 @@
 2. Copy these checklists of tests into a new issue (for tier transitions) or a comment on the PR.
 3. When annotating results, use `>` at the start of a new line under the checkbox to note the result. (For an example, see #3973).
 
-## Visual Inspection of master/beta branches
-- [ ] Verify the master/beta build for Linux reports green on https://status.keyman.com
-- [ ] Verify `/HISTORY.md` contains all the current changes ???
-
 ## Gather Assets for Testing
 
 Either VM or physical machine will work.
@@ -15,141 +11,220 @@ Either VM or physical machine will work.
 - [ ] Ubuntu 18.04 Bionic
 - [ ] Ubuntu 20.04 Focal
 - [ ] Ubuntu 21.10 Impish with X11
+  - when login in, click the cog and select "Ubuntu on Xorg"
+
+    ![Screenshot from 2022-01-19 18-28-11](https://user-images.githubusercontent.com/181336/150183345-f07c7191-b12b-4739-b4fc-c585148db56c.png)
+
+  - verify that you're using X11 by running the following command in a terminal:
+
+    ```
+    echo $XDG_SESSION_TYPE
+    ```
+
+    This should output `x11`.
+
 - [ ] Ubuntu 21.10 Impish with Wayland
+  - when login in, click the cog and select "Ubuntu" (not "Ubuntu on Xorg")
+  - verify that you're using Wayland by running the following command in a terminal:
+
+    ```
+    echo $XDG_SESSION_TYPE
+    ```
+
+    This should output `wayland`.
+
 - [ ] Wasta 20.04
 
 ## Setup Steps
-- [ ] Uninstall previous versions of Keyman for Linux on the system
+- [ ] Uninstall previous versions of Keyman for Linux on the system:
+```
+sudo apt remove keyman ibus-keyman python3-keyman-config libkmnkbp0-0
+```
 
-# Keyman for Linux
+- [ ] Remove left-over artifacts by running:
+```bash
+rm -rf ~/.local/share/keyman/
+sudo rm -rf /usr/local/share/keyman/
+```
 
-## Basic installation (all platforms)
-- [ ] Add the ppa (for pre-beta tests, replace `keyman-beta` with `keyman-alpha`)
+- [ ] Add the ppa (for pre-beta tests, replace `keyman-beta` with `keyman-alpha`):
 ```
 sudo add-apt-repository ppa:keymanapp/keyman-beta
 sudo apt update
 ```
-- [ ] Install keyman and onboard
-```
-sudo apt install keyman onboard-keyman
-```
-- [ ] From the launcher, start "Keyman Keyboard"
-- [ ] Verify "Keyman Configuration" panel appears
-- [ ] Click "Download", enter search for "Khmer", and click the "Khmer Angkor" keyboard
-- [ ] Click "Install keyboard"
-- [ ] If the package includes a readme file, verify that it appears in the install window
-- [ ] If the package includes a welcome file, verify that it appears after installation
-- [ ] Verify the new keyboard appears in "Keyman Configuration"
-- [ ] Verify the keyboard was added to GNOME
-    - [ ] From Ubuntu, start "Settings" --> "Region & Language"
-    - [ ] Verify the keyboard appears in the "Input Sources" list
-    - [ ] Verify the language tag for the current keyboard appears in the keyboard/language dropdown list in the task bar
-          (`"en"` for English") (if the keyboard indicator doesn't show, reboot)
-    - [ ] If the keyboard doesn't appear in the dropdown list, note that fact and reboot, then check again
-- [ ] Click Windows-spacebar to switch to the newly installed keyboard
-- [ ] In a text editor (gedit), verify that the newly installed keyboard can type
-- [ ] In LibreOffice Writer, verify that the newly installed keyboard can type
 
-## Add a keyboard for an additional language (all platforms)
+- [ ] Add a second non-Keyman keyboard so that the language/keyboard dropdown shows (these are the steps for Ubuntu; for Wasta they are similar):
+  - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
+  - Below "Input Sources" click the "+" and then the three dots:
 
-- [ ] From the launcher, start "Keyman Keyboard"
-- [ ] Verify "Keyman Configuration" panel appears
-- [ ] Click "Download", search for "icelandic", and click the "EuroLatin (SIL) (Icelandic language)" keyboard
-- [ ] Click "Install keyboard"
-- [ ] Verify that the readme appears in the install window
-- [ ] Click "Install" button
-- [ ] Verify that the welcome file appears after installation
-- [ ] Verify the new keyboard appears in "Keyman Configuration"
-- [ ] Verify the new keyboard appears on the top right of the screen (similar to "Icelandic (EuroLatin (SIL)) - is")
-- [ ] Add the keyboard for an additional language in GNOME
-    - [ ] From Ubuntu, start "Settings" --> "Region & Language"
-    - [ ] In "Input Sources", click "+" to add input source
-    - [ ] Search for the language (e.g. German) and select the "EuroLatin (SIL)" keyboard for that language (e.g. "German (EuroLatin (SIL))")
-    - [ ] Click "Add"
-    - [ ] Verify the language/keyboard combination appears in the "Input Sources" list
-    - [ ] Verify the language tag for the current keyboard appears on the top right of the screen (`"en"` for English")
-- [ ] Click Windows-spacebar to switch to the newly installed keyboard
-- [ ] In a text editor (gedit), verify that the newly installed keyboard can type (e.g. typing `:a` should result in `ä`)
+    ![Screenshot from 2022-02-03 11-46-53](https://user-images.githubusercontent.com/181336/152328230-8c70fe5a-32fb-4090-a50b-272300d82df7.png)
+  - in the search field, type "French" (or any other language), "Other" and then of the French keyboards and finally the "Add" button.
 
-## Install a package from disk (all platforms)
-- [ ] Open https://keyman.com/keyboards/sil_ipa in the browser. Download the `sil_ipa.kmp` keyboard linked after "Package Download".
-- [ ] From the "Keyman Configuration" panel, click "Install"
-- [ ] Browse to the local `sil_ipa.kmp` file on disk and click "Open" to install it
-- [ ] If the package includes a readme file, verify that it appears in the install window
-- [ ] If the package includes a welcome file, verify that it appears after installation
-- [ ] Verify the keyboard was added to GNOME
-    - [ ] From Ubuntu, start "Settings" --> "Region & Language"
-    - [ ] Verify the keyboard appears in the "Input Sources" list
-    - [ ] Verify the language tag for the current keyboard appears on the top right of the screen
-- [ ] Click Windows-spacebar to switch to the newly installed keyboard
-- [ ] In a text editor, verify that the newly installed keyboard can type
+    ![Screenshot from 2022-02-03 11-50-06](https://user-images.githubusercontent.com/181336/152328628-f578b3b3-250a-45f1-89de-f0bc8e1c43b6.png)
+  - now the language/keyboard dropdown will show. If not, reboot.
 
-## About keyboard (one platform sufficient)
-- [ ] From the "Keyman Configuration" panel, select a keyboard and click "About"
-- [ ] Verify package and keyboard information is displayed
-- [ ] For a keyboard downloaded from keyman.com, verify a QR Code link is displayed
+    ![Screenshot from 2022-02-03 11-51-24](https://user-images.githubusercontent.com/181336/152329086-ede2657f-ad4d-4b17-bd1d-b24a8d3e3839.png)
 
-## Keyboard help (one platform sufficient)
-- [ ] From the "Keyman Configuration" panel, select a keyboard and click "Help"
-- [ ] If the package does not include a welcome file verify that the "Help" button is disabled
-- [ ] If the package includes a welcome file, verify that it appears.
 
-## Options (one platform sufficient)
-- [ ] From the "Keyman Configuration" panel, select the "EuroLatin (SIL)" keyboard and click "Options"
-- [ ] Verify the Options dialog appears.
-- [ ] Select a different keyboard that doesn't provide options
-- [ ] Verify the Options button is disabled.
+# User Testing
 
-## On Screen Keyboard tests (all platforms)
-- [ ] From the launcher, start "onboard"
-- [ ] Verify the OSK for the current keyboard appears at the bottom of the screen
-- [ ] Verify that the default OSK (en-US) is shown if the current keyboard doesn't have one
-- [ ] Click Windows-spacebar to switch to another keyboard than has an OSK
-- [ ] Verify the OSK switches to match the current keyboard
-- [ ] In a text editor, verify clicking on an OSK key produces expected output
+## SUITE_INSPECT: Visual Inspection of master/beta branches
+- **TEST_CI_MASTER**: Verify the master build for Linux reports green on https://status.keyman.com
+- **TEST_CI_BETA**: Verify the beta build for Linux reports green on https://status.keyman.com
+- **TEST_VERIFY_HISTORY**: Verify `/HISTORY.md` contains all the current changes
 
-## On Screen Keyboard configuration (all platforms)
-- [ ] From the launcher, start "onboard settings"
-- [ ] Verify the "Onboard Preferences" panel appears
+## SUITE_INSTALLATION: Basic installation
+
+- GROUP_BIONIC: Ubuntu 18.04 Bionic
+- GROUP_FOCAL: Ubuntu 20.04 Focal
+- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with X11
+- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Wayland
+- GROUP_WASTA: Wasta 20.04
+
+### Tests
+- **TEST_INSTALL**: Install keyman and onboard
+  - in a terminal window, run:
+    ```
+    sudo apt update
+    sudo apt install keyman onboard-keyman
+    ```
+  - verify that this works without showing any error
+
+- **TEST_START**: From the launcher, start "Keyman Keyboard"
+  - Verify "Keyman Configuration" panel appears
+- **TEST_KB_INSTALL**: Download and install a keyboard
+  - Click "Download", enter search for "Khmer", and click the "Khmer Angkor" keyboard
+  - Click "Install keyboard"
+  - Verify that the Readme is shown in the "README" tab of the install window
+  - Verify that the Welcome page appears after installation
+  - Verify the new keyboard appears in "Keyman Configuration"
+- **TEST_KB_ADDED**: Verify the installed appears in the keyboard dropdown
+  - Verify the language tag for the current keyboard appears in the keyboard/language dropdown list in the task bar
+          (with language name (Khmer) and "Khmer Angkor" as the keyboard name)
+  - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
+  - Verify the keyboard appears in the "Input Sources" list with the language name (Khmer) and keyboard name (Khmer Angkor)
+- **TEST_KB_WORKS**: Verify that typing with Keyman keyboard works in gedit
+  - Type Windows-spacebar to switch to the Khmer Angkor keyboard
+  - verify that the language tag "km" appears in the taskbar
+
+    ![Screenshot from 2022-02-03 12-04-10](https://user-images.githubusercontent.com/181336/152330927-85322e71-5f48-4c35-8cf3-af0b69e2b447.png)
+  - Open the text editor (gedit), verify that the newly installed keyboard can type
+  - Open LibreOffice Writer, verify that the newly installed keyboard can type
+  - Type Windows-spacebar to switch back to English keyboard
+
+- **TEST_KB_ICELANDIC**: Add a keyboard for an additional language
+  - From the launcher, start "Keyman Keyboard"
+  - Verify "Keyman Configuration" panel appears
+  - Click "Download", search for "icelandic", and click the "EuroLatin (SIL) (Icelandic language)" keyboard
+  - Click "Install keyboard"
+  - Verify that the readme appears in the install window
+  - Click "Install" button
+  - Verify that the welcome file appears after installation
+  - Verify the new keyboard appears in "Keyman Configuration"
+  - Verify the new keyboard appears on the top right of the screen (similar to "Icelandic (EuroLatin (SIL)) - is")
+  - Add the keyboard for an additional language in GNOME
+    - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
+    - In "Input Sources", click "+" to add input source, click the three dots to get the search field
+    - Search for German and select the "German (EuroLatin (SIL))" keyboard
+    - Click "Add"
+    - Verify the language/keyboard combination appears in the "Input Sources" list
+    - Verify the language tag for the current keyboard appears on the top right of the screen (`"en"` for English")
+  - Click Windows-spacebar to switch to the Icelandic keyboard
+  - In a text editor (gedit), verify that the newly installed keyboard can type (e.g. typing `:a` should result in `ä`)
+
+- **TEST_KB_INST_PKG**: Install a package from disk
+
+  - Open https://keyman.com/keyboards/sil_ipa in the browser. Download the `sil_ipa.kmp` keyboard linked after "Package Download".
+  - From the "Keyman Configuration" panel, click "Install"
+  - Browse to the local `sil_ipa.kmp` file on disk and click "Open" to install it
+  - Verify that the readme file appears in the README tab of the install window
+  - Verify that the welcome file appears after installation
+  - Verify the keyboard was added to GNOME
+    - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
+      **Note:** you might have to close and re-open the Settings dialog if you still had it open to properly show the keyboards
+    - Verify the keyboard appears in the "Input Sources" list (similar to "Undetermined (IPA SIL))")
+    - Verify the language tag for the current keyboard appears on the top right of the screen
+  - Click Windows-spacebar to switch to the IPA keyboard
+  - In a text editor, verify that the newly installed keyboard can type: typing `n>` should result in `ŋ`
+
+## SUITE_UI: Keyman Configuration dialog
+
+It is sufficient to run these tests on one platform only.
+
+- **TEST_UI_ABOUT:** About keyboard
+  - From the "Keyman Configuration" panel, select a keyboard and click "About"
+  - Verify package and keyboard information is displayed
+  - For a keyboard downloaded from keyman.com, verify a QR Code link is displayed
+
+- **TEST_UI_HELP:** Keyboard help
+  - From the "Keyman Configuration" panel, select a keyboard and click "Help"
+  - If the package does not include a welcome file verify that the "Help" button is disabled
+  - If the package includes a welcome file, verify that it appears.
+
+- **TEST_UI_OPTIONS:** Options
+  - From the "Keyman Configuration" panel, select the "EuroLatin (SIL)" keyboard and click "Options"
+  - Verify the Options dialog appears.
+  - Select a different keyboard that doesn't provide options
+  - Verify the Options button is disabled.
+
+## SUITE_OSK: On Screen Keyboard tests
+- GROUP_BIONIC: Ubuntu 18.04 Bionic
+- GROUP_FOCAL: Ubuntu 20.04 Focal
+- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with X11
+- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Wayland
+- GROUP_WASTA: Wasta 20.04
+
+- **TEST_OSK:** On Screen Keyboard tests
+  - From the launcher, start "onboard"
+  - Verify the OSK for the current keyboard appears at the bottom of the screen
+  - Verify that the default OSK (en-US) is shown if the current keyboard doesn't have one
+  - Click Windows-spacebar to switch to the Khmer Angkor keyboard
+  - Verify the OSK switches to match the Khmer Angkor keyboard
+  - In a text editor (gedit), verify clicking on an OSK key produces expected output
+
+- **TEST_OSK_CONFIG:** On Screen Keyboard configuration
+  - From the launcher, start "onboard settings"
+  - Verify the "Onboard Preferences" panel appears
 
 ## Command line tools (one platform sufficient)
 
-Run the following tests in a terminal window:
+It is sufficient to run these tests on one platform only.
+
+Run the following tests in a terminal window.
 
 ### km-package-get
 
-- [ ] Run `km-package-get`. Verify that you get an error message.
-- [ ] Run `km-package-get hieroglyphic`. Verify the file `~/.cache/keyman/hieroglyphic.kmp` got downloaded.
-- [ ] Run `man km-package-get`. Verify it shows the manual page explaining the parameters. 
-- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-package-get in the browser. Verify you get the same information as in the manual page.
+- **TEST_CLI_GET:** Run `km-package-get`. Verify that you get an error message.
+- **TEST_CLI_GET_ID:** Run `km-package-get hieroglyphic`. Verify the file `~/.cache/keyman/hieroglyphic.kmp` got downloaded.
+- **TEST_CLI_GET_MAN:** Run `man km-package-get`. Verify it shows the manual page explaining the parameters. 
+- **TEST_CLI_GET_WEB:** Open https://help.keyman.com/products/linux/15.0/reference/km-package-get in the browser. Verify you get the same information as in the manual page.
 
 ### km-package-install
 
-- [ ] Run `km-package-install`. Verify that you get an error message.
-- [ ] Run `km-package-install -p sil_korda_jamo`. Verify that this adds the "Korean KORDA Jamo (SIL)" keyboard to the keyboard dropdown.
-- [ ] Run `sudo km-package-install -s -f ~/.cache/keyman/hieroglyphic.kmp`. Verify that this adds the "Hieroglyphic" keyboard for ancient Egyptian to the keyboard dropdown.
-- [ ] Run `man km-package-install`. Verify it shows the manual page explaining the parameters. 
-- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-package-install in the browser. Verify you get the same information as in the manual page.
+- **TEST_CLI_INST:** Run `km-package-install`. Verify that you get an error message.
+- **TEST_CLI_INST_PKG:** Run `km-package-install -p sil_korda_jamo`. Verify that this adds the "Korean KORDA Jamo (SIL)" keyboard to the keyboard dropdown.
+- **TEST_CLI_INST_SHARED:** Run `sudo km-package-install -s -f ~/.cache/keyman/hieroglyphic.kmp`. Verify that this adds the "Hieroglyphic" keyboard for ancient Egyptian to the keyboard dropdown.
+- **TEST_CLI_INST_MAN:** Run `man km-package-install`. Verify it shows the manual page explaining the parameters. 
+- **TEST_CLI_INST_WEB:** Open https://help.keyman.com/products/linux/15.0/reference/km-package-install in the browser. Verify you get the same information as in the manual page.
 
 ### km-package-list-installed
 
-- [ ] Run `km-package-list-installed`. Verify that it lists the keyboards you previously installed.
-- [ ] Run `km-package-list-installed -u`. Verify you get the same list as in the previous test.
-- [ ] Run `km-package-list-installed --long`. Verify that it lists the keyboards you previously installed, displaying details for each keyboard.
-- [ ] Run `km-package-list-installed -s`. This should show the Hieroglyphic keyboard as the only one under "Installed shared Keyman keyboard packages".
-- [ ] Run `km-package-list-installed -u`. The Hieroglyphic keyboard should not show up in the list.
-- [ ] Run `km-package-list-installed -o`. There should be no keyboards under "Installed OS Keyman keyboard packages".
-- [ ] Run `man km-package-list-installed`. Verify it shows the manual page explaining the parameters.
-- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-package-list-installed in the browser. Verify you get the same information as in the manual page.
+- **TEST_CLI_LIST:** Run `km-package-list-installed`. Verify that it lists the keyboards you previously installed.
+- **TEST_CLI_LIST_USER:** Run `km-package-list-installed -u`. Verify you get the same list as in the previous test.
+- **TEST_CLI_LIST_LONG:** Run `km-package-list-installed --long`. Verify that it lists the keyboards you previously installed, displaying details for each keyboard.
+- **TEST_CLI_LIST_SHARED:** Run `km-package-list-installed -s`. This should show the Hieroglyphic keyboard as the only one under "Installed shared Keyman keyboard packages".
+- **TEST_CLI_LIST_OS:** Run `km-package-list-installed -o`. There should be no keyboards under "Installed OS Keyman keyboard packages".
+- **TEST_CLI_LIST_MAN:** Run `man km-package-list-installed`. Verify it shows the manual page explaining the parameters.
+- **TEST_CLI_LIST_WEB:** Open https://help.keyman.com/products/linux/15.0/reference/km-package-list-installed in the browser. Verify you get the same information as in the manual page.
 
 ### km-kvk2ldml
 
-- [ ] Run `km-kvk2ldml`. Verify that you get an error message.
-- [ ] Run `km-kvk2ldml -o /tmp/test.ldml ~/.local/share/keyman/khmer_angkor/khmer_angkor.kvk`. Verify that this creates the file `/tmp/test.ldml`.
-- [ ] Run `km-kvk2ldml -p ~/.local/share/keyman/khmer_angkor/khmer_angkor.kvk`. Verify that this prints information about the keyboard.
-- [ ] Run `km-kvk2ldml -k -p ~/.local/share/keyman/khmer_angkor/khmer_angkor.kvk`. Verify that in addition to the information about the keyboard it prints the keys contained in the keyboard.
-- [ ] Run `man km-kvk2ldml`. Verify it shows the manual page explaining the parameters.
-- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-kvk2ldml in the browser. Verify you get the same information as in the manual page.
+- **TEST_CLI_LDML:** Run `km-kvk2ldml`. Verify that you get an error message.
+- **TEST_CLI_LDML_FILE:** Run `km-kvk2ldml -o /tmp/test.ldml ~/.local/share/keyman/khmer_angkor/khmer_angkor.kvk`. Verify that this creates the file `/tmp/test.ldml`.
+- **TEST_CLI_LDML_PRNT:** Run `km-kvk2ldml -p ~/.local/share/keyman/khmer_angkor/khmer_angkor.kvk`. Verify that this prints information about the keyboard.
+- **TEST_CLI_LDML_KEYS:** Run `km-kvk2ldml -k -p ~/.local/share/keyman/khmer_angkor/khmer_angkor.kvk`. Verify that in addition to the information about the keyboard it prints the keys contained in the keyboard.
+- **TEST_CLI_LDML_MAN:** Run `man km-kvk2ldml`. Verify it shows the manual page explaining the parameters.
+- **TEST_CLI_LDML_WEB:** Open https://help.keyman.com/products/linux/15.0/reference/km-kvk2ldml in the browser. Verify you get the same information as in the manual page.
 
 ### km-package-uninstall
 
