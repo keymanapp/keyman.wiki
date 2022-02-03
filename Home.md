@@ -15,6 +15,7 @@ Welcome to the keyman wiki! Some shortcuts to pages in this wiki:
 ## Testing
 
 - [How to test artifacts from pull requests for Keyman for Linux](https://github.com/keymanapp/keyman/wiki/How-to-test-artifacts-from-pull-requests-for-Keyman-for-Linux)
+- [How to downgrade to latest stable version of Keyman for Linux](https://github.com/keymanapp/keyman/wiki/How-to-downgrade-to-latest-stable-version-of-Keyman-for-Linux)
 
 ### User testing
 
