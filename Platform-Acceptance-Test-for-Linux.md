@@ -1,4 +1,4 @@
-# Keyman for Linux Acceptance Test Procedures #
+# Keyman for Linux Acceptance Test Procedures
 
 1. These test procedures are to be run before moving from alpha to beta, or beta to stable, or before PRs are merged into stable branches.
 2. Copy these checklists of tests into a new issue (for tier transitions) or a comment on the PR.
@@ -8,12 +8,17 @@
 
 Either VM or physical machine will work.
 
+
 - [ ] Ubuntu 18.04 Bionic
 - [ ] Ubuntu 20.04 Focal
+
 - [ ] Ubuntu 21.10 Impish with X11
+<details>
+<summary>Expand to see how to do and verify this</summary>
+
   - when login in, click the cog and select "Ubuntu on Xorg"
 
-    ![Screenshot from 2022-01-19 18-28-11](https://user-images.githubusercontent.com/181336/150183345-f07c7191-b12b-4739-b4fc-c585148db56c.png)
+![Screenshot from 2022-01-19 18-28-11](https://user-images.githubusercontent.com/181336/150183345-f07c7191-b12b-4739-b4fc-c585148db56c.png)
 
   - verify that you're using X11 by running the following command in a terminal:
 
@@ -22,16 +27,20 @@ Either VM or physical machine will work.
     ```
 
     This should output `x11`.
+</details>
 
 - [ ] Ubuntu 21.10 Impish with Wayland
+<details>
+<summary>Expand to see how to do and verify this</summary>
   - when login in, click the cog and select "Ubuntu" (not "Ubuntu on Xorg")
+
   - verify that you're using Wayland by running the following command in a terminal:
 
     ```
     echo $XDG_SESSION_TYPE
     ```
-
     This should output `wayland`.
+</details>
 
 - [ ] Wasta 20.04
 
@@ -54,6 +63,10 @@ sudo apt update
 ```
 
 - [ ] Add a second non-Keyman keyboard so that the language/keyboard dropdown shows (these are the steps for Ubuntu; for Wasta they are similar):
+
+<details>
+<summary>Expand to see the steps</summary>
+
   - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
   - Below "Input Sources" click the "+" and then the three dots:
 
@@ -65,6 +78,7 @@ sudo apt update
 
     ![Screenshot from 2022-02-03 11-51-24](https://user-images.githubusercontent.com/181336/152329086-ede2657f-ad4d-4b17-bd1d-b24a8d3e3839.png)
 
+</details>
 
 # User Testing
 
@@ -236,7 +250,7 @@ Run the following tests in a terminal window.
 - **TEST_CLI_UNINST_SHARED:** Run `sudo km-package-uninstall -s hieroglyphic`
     - Verify that this removes the "Hieroglyphic" keyboard from the keyboard dropdown
     - Verify that the folder `/usr/local/share/keyman/hieroglyphic` no longer exists
-- **TEST_CLI_UNINST_MAN:**Run `man km-package-uninstall`. Verify it shows the manual page explaining the parameters. 
+- **TEST_CLI_UNINST_MAN:** Run `man km-package-uninstall`. Verify it shows the manual page explaining the parameters. 
 - **TEST_CLI_UNINST_WEB:** Open https://help.keyman.com/products/linux/15.0/reference/km-package-uninstall in the browser. Verify you get the same information as in the manual page.
 
 ### km-config
