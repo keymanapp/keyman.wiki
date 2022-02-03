@@ -174,6 +174,7 @@ It is sufficient to run these tests on one platform only.
 - GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Wayland
 - GROUP_WASTA: Wasta 20.04
 
+### Tests
 - **TEST_OSK:** On Screen Keyboard tests
   - From the launcher, start "onboard"
   - Verify the OSK for the current keyboard appears at the bottom of the screen
@@ -186,7 +187,7 @@ It is sufficient to run these tests on one platform only.
   - From the launcher, start "onboard settings"
   - Verify the "Onboard Preferences" panel appears
 
-## Command line tools (one platform sufficient)
+## SUITE_CLI: Command line tools
 
 It is sufficient to run these tests on one platform only.
 
@@ -228,48 +229,61 @@ Run the following tests in a terminal window.
 
 ### km-package-uninstall
 
-- [ ] Run `km-package-uninstall`. Verify that you get an error message.
-- [ ] Run `km-package-uninstall sil_korda_jamo`
-    - [ ] Verify that this removes the "Korean KORDA Jamo (SIL)" keyboard from the keyboard dropdown
-    - [ ] Verify that the folder `~/.local/share/keyman/sil_korda_jamo` no longer exists
-- [ ] Run `sudo km-package-uninstall -s hieroglyphic`
-    - [ ] Verify that this removes the "Hieroglyphic" keyboard from the keyboard dropdown
-    - [ ] Verify that the folder `/usr/local/share/keyman/hieroglyphic` no longer exists
-- [ ] Run `man km-package-uninstall`. Verify it shows the manual page explaining the parameters. 
-- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-package-uninstall in the browser. Verify you get the same information as in the manual page.
+- **TEST_CLI_UNINST:** Run `km-package-uninstall`. Verify that you get an error message.
+- **TEST_CLI_UNINST_PKG:** Run `km-package-uninstall sil_korda_jamo`
+    - Verify that this removes the "Korean KORDA Jamo (SIL)" keyboard from the keyboard dropdown
+    - Verify that the folder `~/.local/share/keyman/sil_korda_jamo` no longer exists
+- **TEST_CLI_UNINST_SHARED:** Run `sudo km-package-uninstall -s hieroglyphic`
+    - Verify that this removes the "Hieroglyphic" keyboard from the keyboard dropdown
+    - Verify that the folder `/usr/local/share/keyman/hieroglyphic` no longer exists
+- **TEST_CLI_UNINST_MAN:**Run `man km-package-uninstall`. Verify it shows the manual page explaining the parameters. 
+- **TEST_CLI_UNINST_WEB:** Open https://help.keyman.com/products/linux/15.0/reference/km-package-uninstall in the browser. Verify you get the same information as in the manual page.
 
 ### km-config
-- [ ] Run `km-config`. Verify that it opens the "Keyman Configuration" dialog.
-- [ ] Run `km-config --version`. Verify that it outputs the version number.
-- [ ] Run `km-config -i file://$HOME/.cache/keyman/hieroglyphic.kmp`. Verify that this opens the installation dialog for the hieroglyphic keyboard.
-- [ ] Run `km-package-get el_dinka && km-config --install ~/.cache/keyman/el_dinka.kmp`. Verify that this opens the installation dialog for the el_dinka/Thuɔŋjäŋ keyboard.
-- [ ] Run `km-config keyman://download/keyboard/sil_pan_africa_positional?bcp47=bjt-latn`
-    - [ ] Verify that this brings up the installation dialog for the "Pan Africa Positional (SIL)" keyboard
-    - [ ] Verify that the "Pan Africa Positional (SIL)" shows up for Balanta-Ganja in the keyboards dropdown list
-- [ ] Run `man km-config`. Verify it shows the manual page explaining the parameters. 
-- [ ] Open https://help.keyman.com/products/linux/15.0/reference/km-config in the browser. Verify you get the same information as 
+- **TEST_CLI_CFG:** Run `km-config`. Verify that it opens the "Keyman Configuration" dialog.
+- **TEST_CLI_CFG_VER:** Run `km-config --version`. Verify that it outputs the version number.
+- **TEST_CLI_CFG_INST1:** Run `km-config -i file://$HOME/.cache/keyman/hieroglyphic.kmp`. Verify that this opens the installation dialog for the hieroglyphic keyboard.
+- **TEST_CLI_CFG_INST2:** Run `km-package-get el_dinka && km-config --install ~/.cache/keyman/el_dinka.kmp`. Verify that this opens the installation dialog for the el_dinka/Thuɔŋjäŋ keyboard.
+- **TEST_CLI_CFG_PKG:** Run `km-config keyman://download/keyboard/sil_pan_africa_positional?bcp47=bjt-latn`
+  - Verify that this brings up the installation dialog for the "Pan Africa Positional (SIL)" keyboard
+  - Verify that the "Pan Africa Positional (SIL)" shows up for Balanta-Ganja in the keyboards dropdown list
+- **TEST_CLI_CFG_MAN:** Run `man km-config`. Verify it shows the manual page explaining the parameters. 
+- **TEST_CLI_CFG_WEB:** Open https://help.keyman.com/products/linux/15.0/reference/km-config in the browser. Verify you get the same information as 
 in the manual page.
 
-## Verify specific keyboards (all platforms)
+## SUITE_KBDS: Verify specific keyboards
+- GROUP_BIONIC: Ubuntu 18.04 Bionic
+- GROUP_FOCAL: Ubuntu 20.04 Focal
+- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with X11
+- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Wayland
+- GROUP_WASTA: Wasta 20.04
 
-- [ ] Open LibreOffice Writer. Switch to "IPA (SIL)" keyboard. Type `n>`. Verify that the result is "ŋ".
-- [ ] Open gedit. Switch to "IPA (SIL)" keyboard. Type `n>`. Verify that the result is "ŋ".
-- [ ] Open LibreOffice Writer. Switch to "Korean KORDA Jamo (SIL)" keyboard. Type `han<space>geul<space>`. Verify that the result is "한글".
-- [ ] Open gedit. Switch to "Korean KORDA Jamo (SIL)" keyboard. Type `han<space>geul<space>`. Verify that the result is "한글".
-- [ ] Open LibreOffice Writer. Switch to "Khmer Angkor" keyboard. Type `kEjmr`. Verify that the output is "ខ្មែរ".
-- [ ] Open gedit. Switch to "Khmer Angkor" keyboard. Type `kEjmr`. Verify that the output is "ខ្មែរ".
+### Tests
+- **TEST_IPA_WRITER:** Open LibreOffice Writer. Switch to "IPA (SIL)" keyboard. Type `n>`. Verify that the result is "ŋ".
+- **TEST_IPA_GEDIT:** Open gedit. Switch to "IPA (SIL)" keyboard. Type `n>`. Verify that the result is "ŋ".
+- **TEST_KO_WRITER:** Open LibreOffice Writer. Switch to "Korean KORDA Jamo (SIL)" keyboard. Type `han<space>geul<space>`. Verify that the result is "한글".
+- **TEST_KO_GEDIT:** Open gedit. Switch to "Korean KORDA Jamo (SIL)" keyboard. Type `han<space>geul<space>`. Verify that the result is "한글".
+- **TEST_KM_WRITER:** Open LibreOffice Writer. Switch to "Khmer Angkor" keyboard. Type `kEjmr`. Verify that the output is "ខ្មែរ".
+- **TEST_KM_GEDIT:** Open gedit. Switch to "Khmer Angkor" keyboard. Type `kEjmr`. Verify that the output is "ខ្មែរ".
 
-## Uninstallation (all platforms)
-- [ ] Remove the keyman package
+## SUITE_UNINSTALL: Uninstallation
+- GROUP_BIONIC: Ubuntu 18.04 Bionic
+- GROUP_FOCAL: Ubuntu 20.04 Focal
+- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with X11
+- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Wayland
+- GROUP_WASTA: Wasta 20.04
+
+### Tests
+- **TEST_UNINSTALL:** Remove the keyman package
 
   ```bash
   sudo apt --autoremove remove keyman
   ```
 
-- [ ] Verify no errors are displayed
-- [ ] Verify the directory and files in `/usr/lib/python3/dist-packages/keyman_config` are gone
-- [ ] Verify that the user installed keyboards didn't get removed, i.e. the subdirectories under `~/.local/share/keyman` still exist and still contain the `*.kmp` and other files.
+  - Verify no errors are displayed
+  - Verify the directory and files in `/usr/lib/python3/dist-packages/keyman_config` are gone
+  - Verify that the user installed keyboards didn't get removed, i.e. the subdirectories under `~/.local/share/keyman` still exist and still contain the `*.kmp` and other files.
 
 ## What's New Tests ???
-- [ ] Refer to the new changes in `linux/history.md` and verify functionality
+- Refer to the new changes in `/history.md` and verify functionality
 
