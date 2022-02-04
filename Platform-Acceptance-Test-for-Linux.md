@@ -90,11 +90,11 @@ sudo apt update
 
 ## SUITE_INSTALLATION: Basic installation
 
-- GROUP_BIONIC: Ubuntu 18.04 Bionic
-- GROUP_FOCAL: Ubuntu 20.04 Focal
-- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with X11
-- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Wayland
-- GROUP_WASTA: Wasta 20.04
+- GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
+- GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
+- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with Gnome Shell and X11
+- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Gnome Shell and Wayland
+- GROUP_WASTA: Wasta 20.04 with Cinnamon
 
 ### Tests
 - **TEST_INSTALL**: Install keyman and onboard
@@ -183,11 +183,11 @@ It is sufficient to run these tests on one platform only.
   - Verify the Options button is disabled.
 
 ## SUITE_OSK: On Screen Keyboard tests
-- GROUP_BIONIC: Ubuntu 18.04 Bionic
-- GROUP_FOCAL: Ubuntu 20.04 Focal
-- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with X11
-- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Wayland
-- GROUP_WASTA: Wasta 20.04
+- GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
+- GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
+- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with Gnome Shell and X11
+- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Gnome Shell and Wayland
+- GROUP_WASTA: Wasta 20.04 with Gnome Shell and X11
 
 ### Tests
 - **TEST_OSK:** On Screen Keyboard tests
@@ -267,11 +267,11 @@ Run the following tests in a terminal window.
 in the manual page.
 
 ## SUITE_KBDS: Verify specific keyboards
-- GROUP_BIONIC: Ubuntu 18.04 Bionic
-- GROUP_FOCAL: Ubuntu 20.04 Focal
-- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with X11
-- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Wayland
-- GROUP_WASTA: Wasta 20.04
+- GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
+- GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
+- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with Gnome Shell and X11
+- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Gnome Shell and Wayland
+- GROUP_WASTA: Wasta 20.04 with Cinnamon
 
 ### Tests
 - **TEST_IPA_WRITER:** Open LibreOffice Writer. Switch to "IPA (SIL)" keyboard. Type `n>`. Verify that the result is "ŋ".
@@ -282,11 +282,11 @@ in the manual page.
 - **TEST_KM_GEDIT:** Open gedit. Switch to "Khmer Angkor" keyboard. Type `kEjmr`. Verify that the output is "ខ្មែរ".
 
 ## SUITE_UNINSTALL: Uninstallation
-- GROUP_BIONIC: Ubuntu 18.04 Bionic
-- GROUP_FOCAL: Ubuntu 20.04 Focal
-- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with X11
-- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Wayland
-- GROUP_WASTA: Wasta 20.04
+- GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
+- GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
+- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with Gnome Shell and X11
+- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Gnome Shell and Wayland
+- GROUP_WASTA: Wasta 20.04 with Cinnamon
 
 ### Tests
 - **TEST_UNINSTALL:** Remove the keyman package
