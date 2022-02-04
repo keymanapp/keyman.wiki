@@ -9,8 +9,8 @@
 Either VM or physical machine will work.
 
 
-- [ ] Ubuntu 18.04 Bionic
-- [ ] Ubuntu 20.04 Focal
+- [ ] Ubuntu 18.04 Bionic with Gnome Shell and X11
+- [ ] Ubuntu 20.04 Focal with Gnome Shell and X11
 
 - [ ] Ubuntu 21.10 Impish with Gnome Shell and X11
 <details>
@@ -43,7 +43,7 @@ Either VM or physical machine will work.
     This should output `wayland`.
 </details>
 
-- [ ] Wasta 20.04
+- [ ] Wasta 20.04 with Cinnamon
 
 ## Setup Steps
 - [ ] Uninstall previous versions of Keyman for Linux on the system:
