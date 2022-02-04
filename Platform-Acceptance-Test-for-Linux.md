@@ -12,7 +12,7 @@ Either VM or physical machine will work.
 - [ ] Ubuntu 18.04 Bionic
 - [ ] Ubuntu 20.04 Focal
 
-- [ ] Ubuntu 21.10 Impish with X11
+- [ ] Ubuntu 21.10 Impish with Gnome Shell and X11
 <details>
 <summary>Expand to see how to do and verify this</summary>
 
@@ -29,9 +29,10 @@ Either VM or physical machine will work.
     This should output `x11`.
 </details>
 
-- [ ] Ubuntu 21.10 Impish with Wayland
+- [ ] Ubuntu 21.10 Impish with Gnome Shell and Wayland
 <details>
 <summary>Expand to see how to do and verify this</summary>
+
   - when login in, click the cog and select "Ubuntu" (not "Ubuntu on Xorg")
 
   - verify that you're using Wayland by running the following command in a terminal:
