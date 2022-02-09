@@ -167,7 +167,7 @@ Either VM or physical machine will work.
 
 - **TEST_KB_ICELANDIC**: Add a keyboard for an additional language
   - From the launcher, start "Keyman Configuration"
-  - Verify "Keyman Configuration" panel appears
+  - Verify "Keyman Configuration" dialog appears
   - Click "Download", search for "icelandic", and click the "EuroLatin (SIL) (Icelandic language)" keyboard
   - Click "Install keyboard"
   - Verify that the readme appears in the install window
@@ -347,6 +347,45 @@ Run the following tests in a terminal window.
   - Verify no errors are displayed
   - Verify the directory and files in `/usr/lib/python3/dist-packages/keyman_config` are gone
   - Verify that the user installed keyboards didn't get removed, i.e. the subdirectories under `~/.local/share/keyman` still exist and still contain the `*.kmp` and other files.
+
+## SUITE_UPDATE: Update an existing installation
+
+- GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
+- GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
+- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with Gnome Shell and X11
+- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Gnome Shell and Wayland
+- GROUP_WASTA: Wasta 20.04 with Cinnamon
+
+### Preparation
+
+- remove keyman package
+
+  ```bash
+  sudo apt --autoremove remove keyman
+  ```
+
+- remove beta (alpha) ppa
+
+  ```bash
+  sudo rm /etc/apt/sources.list.d/keymanapp-ubuntu-keyman*
+  ```
+
+- add stable ppa
+
+  ```bash
+  sudo add-apt-repository ppa:keymanapp/keyman
+  ```
+
+- install latest stable version
+
+  ```bash
+  sudo apt update
+  sudo apt install keyman onboard-keyman
+  ```
+
+### Tests
+
+TODO
 
 ## What's New Tests ???
 
