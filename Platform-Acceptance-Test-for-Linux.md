@@ -63,6 +63,10 @@ rm -rf ~/.local/share/keyman/
 sudo rm -rf /usr/local/share/keyman/
 ```
 
+- [ ] Remove all keyboards from Input Sources that except "English (US)"
+
+  - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
+
 - [ ] Add the ppa (for pre-beta tests, replace `keyman-beta` with `keyman-alpha`):
 ```
 sudo add-apt-repository ppa:keymanapp/keyman-beta
@@ -113,7 +117,7 @@ sudo apt update
     ```
   - verify that this works without showing any error
 
-- **TEST_START**: From the launcher, start "Keyman Keyboard"
+- **TEST_START**: From the launcher, start "Keyman Configuration"
   - Verify "Keyman Configuration" panel appears
 - **TEST_KB_INSTALL**: Download and install a keyboard
   - Click "Download", enter search for "Khmer", and click the "Khmer Angkor" keyboard
