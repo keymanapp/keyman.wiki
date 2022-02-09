@@ -49,7 +49,7 @@ Either VM or physical machine will work.
 - [ ] Install latest updates on the system:
 ```
 sudo apt update
-sudo apt upgrade
+sudo apt --autoremove upgrade
 ```
 
 - [ ] Uninstall previous versions of Keyman for Linux on the system:
