@@ -6,6 +6,9 @@
 
 ## Gather Assets for Testing
 
+<details>
+<summary>click to expand</summary>
+
 Either VM or physical machine will work.
 
 
@@ -45,7 +48,13 @@ Either VM or physical machine will work.
 
 - [ ] Wasta 20.04 with Cinnamon
 
+</details>
+
 ## Setup Steps
+
+<details>
+<summary>click to expand</summary>
+
 - [ ] Install latest updates on the system:
 ```
 sudo apt update
@@ -93,7 +102,12 @@ sudo apt update
 
 - [ ] Reboot
 
+</details>
+
 # User Testing
+
+<details>
+<summary>click to expand</summary>
 
 ## SUITE_INSPECT: Visual Inspection of master/beta branches
 - **TEST_CI_MASTER**: Verify the master build for Linux reports green on https://status.keyman.com
@@ -314,3 +328,4 @@ in the manual page.
 ## What's New Tests ???
 - Refer to the new changes in `/history.md` and verify functionality
 
+</details>
