@@ -87,6 +87,8 @@ sudo apt update
 
 </details>
 
+- [ ] Reboot
+
 # User Testing
 
 ## SUITE_INSPECT: Visual Inspection of master/beta branches
