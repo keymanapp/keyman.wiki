@@ -46,6 +46,12 @@ Either VM or physical machine will work.
 - [ ] Wasta 20.04 with Cinnamon
 
 ## Setup Steps
+- [ ] Install latest updates on the system:
+```
+sudo apt update
+sudo apt upgrade
+```
+
 - [ ] Uninstall previous versions of Keyman for Linux on the system:
 ```
 sudo apt remove keyman ibus-keyman python3-keyman-config libkmnkbp0-0
