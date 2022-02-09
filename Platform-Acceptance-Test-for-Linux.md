@@ -140,7 +140,7 @@ sudo apt update
   - Type Windows-spacebar to switch back to English keyboard
 
 - **TEST_KB_ICELANDIC**: Add a keyboard for an additional language
-  - From the launcher, start "Keyman Keyboard"
+  - From the launcher, start "Keyman Configuration"
   - Verify "Keyman Configuration" panel appears
   - Click "Download", search for "icelandic", and click the "EuroLatin (SIL) (Icelandic language)" keyboard
   - Click "Install keyboard"
