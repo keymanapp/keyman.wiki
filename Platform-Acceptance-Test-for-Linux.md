@@ -309,8 +309,7 @@ Run the following tests in a terminal window.
   - Click "Install" button
   - Verify that the "Pan Africa Positional (SIL)" shows up for Balanta-Ganja in the keyboards dropdown list
 - **TEST_CLI_CFG_MAN:** Run `man km-config`. Verify it shows the manual page explaining the parameters.
-- **TEST_CLI_CFG_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-config> in the browser. Verify you get the same information as
-in the manual page.
+- **TEST_CLI_CFG_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-config> in the browser. Verify you get the same information as in the manual page.
 
 ## SUITE_KBDS: Verify specific keyboards
 
