@@ -14,7 +14,7 @@
 - [ ] External Bluetooth or USB AZERTY keyboard (European AZERTY layout with 102nd key)
 
 ## Setup Steps ##
-- [ ] Uninstall previous version of Keyman on the device (don't forget to reset user settings for the app; in Android Pie: Settings>Storage>Other apps>Keyman>Clear Storage)
+- [ ] Uninstall previous version of Keyman on the device (don't forget to reset user settings for the app; in Android Pie: Settings>Storage>Other apps>Keyman>Clear Data)
 - [ ] Install test build APK
 - [ ] Accept all the Android permission requests for storage (applies to Android 6.0 Marshmallow onward)
 
@@ -39,7 +39,7 @@ This tests the "Get Started" menu from a fresh installation
 - [ ] Verify on the "Get Started" menu that "Set Keyman as default keyboard" now has a ticked checkbox.
 - [ ] From the "Get Started" menu,  touch "More info"
 - [ ] Verify the Info page appears with a version string at the bottom of the page
-- [ ] Touch the Android back button (triangle) to return to "Get Started"
+- [ ] Touch the back button (arrow) to return to "Get Started"
 - [ ] From the "Get Started" menu, untick the last option 'Show "Get Started" on startup'
 - [ ] Close the "Get Started" menu and exit the app.
 - [ ] From the Android device, start Keyman for Android
@@ -68,13 +68,13 @@ This menu is accessed via **Get Started** menu or the Settings button-->"Install
 - [ ] Verify the Dictionary info appears
 - [ ] Return to English Settings menu
 - [ ] Turn on/off 'Enable Predictions' and validate each
-- [ ] Turn on/off 'Enable Corrections' and validate each
+- [ ] Turn on/off 'Enable Corrections' and validate each. For example, when Corrections are enabled and context "tooo" should still suggest "too"
 - [ ] Validate that when both predictions and corrections are off, banner is not visible
 - [ ] Add/Remove dictionaries - validate
 - [ ] If multiple dictionaries are available, test swapping between them
 
 ### Share ###
-- [ ] Type and verify text can be shared to external app
+- [ ] Type and verify text can be shared to external app 
 
 ### Keyman Browser ###
 - [ ] On default page, click on text field and set system keyboard to Keyman
@@ -88,10 +88,11 @@ This menu is accessed via **Get Started** menu or the Settings button-->"Install
 - [ ] Verify text can be cleared
 
 ### Info ###
-- [ ] From the device, enable internet access
+- [ ] From the device, disable internet access
 - [ ] From the Keyman app menu, select "Info"
 - [ ] Verify Keyman for Android version appears at the bottom of the screen
 - [ ] Verify Keyman for Android help documentation is displayed.
+- [ ] From the device, enable internet access
 
 ### Install Updates ###
 This menu option only appears when a language resource (keyboard or lexical-model) update is available
@@ -101,7 +102,7 @@ This menu option only appears when a language resource (keyboard or lexical-mode
 
 ### Change Display Language
 This tests changing the display language for the App and assumes starting with English locale
-- [ ] From "Settings" --> "Change Display Language"
+- [ ] From "Settings" --> "Display Language"
 - [ ] Select "Khmer"
 - [ ] From "Settings" --> Verify menu selections in Khmer
 - [ ] From the overflow menu --> clear text
@@ -110,6 +111,46 @@ This tests changing the display language for the App and assumes starting with E
 - [ ] If the string is translated, the first row should be "Default Locale" in Khmer
 - [ ] Select "English"
 - [ ] Verify the app reloads in English
+
+### Adjust Keyboard Height
+This menu option allows the user to adjust the OSK height for the current orientation (portrait or landscape). The customized height is saved as a preference
+- [ ] Have the device in portrait orientation
+- [ ] From "Settings" --> "Adjust keyboard height"
+- [ ] On the menu, drag the OSK height to change the keyboard height
+- [ ] Click back
+- [ ] Verify the OSK is refreshed to the selected height
+- [ ] From "Settings" --> "Adjust keyboard height"
+- [ ] Click the "reset to defaults" button and then click back
+- [ ] Verify the OSK reverts to the original height
+- [ ] Rotate the device to landscape orientation
+- [ ] From "Settings" --> "Adjust keyboard height"
+- [ ] On the menu, drag the OSK height to change the keyboard height
+- [ ] Click back
+- [ ] Verify the OSK is refreshed to the selected height
+- [ ] From "Settings" --> "Adjust keyboard height"
+- [ ] Click the "reset to defaults" button and then click back
+- [ ] Verify the OSK reverts to the original height
+- [ ] Rotate the device back to portrait orientation
+
+### Spacebar caption
+This menu option allows the user to adjust the label displayed on the keyboard spacebar
+- [ ] Select the default SIL EuroLatin keyboard
+- [ ] From "Settings" --> Spacebar caption
+- [ ] On the menu, select "Language"
+- [ ] Click back until the OSK is displayed
+- [ ] Verify the spacebar label is "English"
+- [ ] From "Settings" --> Spacebar caption
+- [ ] On the menu, select "Keyboard"
+- [ ] Click back until the OSK is displayed
+- [ ] Verify the spacebar label is "EuroLatin (SIL)"
+- [ ] From "Settings" --> Spacebar caption
+- [ ] On the menu, select "Blank"
+- [ ] Click back until the OSK is displayed
+- [ ] Verify the spacebar label is blank
+- [ ] From "Settings" --> Spacebar caption
+- [ ] On the menu, select "Language+Keyboard"
+- [ ] Click back until the OSK is displayed
+- [ ] Verify the spacebar label is "English - EuroLatin (SIL)"
 
 ----
 
@@ -128,7 +169,7 @@ These tests are run in the context of typing in the Keyman app
 - [ ] Verify long-press `0` key works
 - [ ] Verify backspace, space, and enter keys work
 - [ ] Verify *Khmer* -> *Khmer Angkor* keyboard can be added via Settings menu
-- [ ] Repeat in landscape orientation
+- [ ]  Repeat in landscape orientation
 
 #### Non-Latin script Keyboard
 - [ ] In the app, add/select a random non-Latin script keyboard
@@ -138,7 +179,7 @@ These tests are run in the context of typing in the Keyman app
 ### System Keyboards
 These tests are run with Keyman selected as a system keyboard, and in the context of typing in an external app (like Google Keep)
 
-#### English(EuroLatin SIL)
+#### English (EuroLatin SIL)
 - [ ] In portrait orientation, verify OSK is visible and fills the width the bottom of the screen
 - [ ] Verify long-press `q` key works
 - [ ] Verify long-press `p` key works
@@ -150,25 +191,28 @@ These tests are run with Keyman selected as a system keyboard, and in the contex
 - [ ] Verify can change to random non-Latin script keyboard via globe button
 - [ ] Repeat in landscape orientation
 
-#### "Close Keyman" and Switch to next system keyboard
-This tests the "CLOSE KEYMAN" button that's only available when Keyman is a system keyboard.
-- [ ] Click the globe button
-- [ ] Verify the bottom left of the Keyboards picker has a button "CLOSE KEYMAN"
-- [ ] Click the "CLOSE KEYMAN" button
-- [ ] Verify the Keyman system keyboard is closed
-- [ ] Display the OSK and verify the next system keyboard is enabled (e.g Google Gboard)
+#### Keyboard Picker menu to switch input method
+This tests the Keyboard Picker menu which lists other system input methods at the bottom of the menu. These appear only in Keyman system keyboard
+- [ ] With only 1 Keyman keyboard installed and selected as a system keyboard, long-press and release the the globe button
+- [ ] Verify the bottom of the Keyboards picker menu lists other available input methods
+- [ ] Click on one of the other input methods
+- [ ] Verify the Keyman system keyboard switches to the selected input method
+- [ ] On the device's Settings, select Keyman as the input method
+- [ ] On the Keyman keyboard, short-press and release the globe button
+- [ ] Verify the previous input method is selected
 
 #### External (Bluetooth) keyboard
 This test is run with an external keyboard (USB or bluetooth) connected to the device
 - [ ] Start with English(EuroLatin SIL) as the selected keyboard
-- [ ] Verify OSK is not visible
+- [ ] On the device's Settings, show the input method (OSK)
 - [ ] Verify can type with numbers, letters, and punctuation
 - [ ] Verify `caps lock` has no effect when typing
 - [ ] Verify long-press on a character repeats that character
 - [ ] Verify `tab` toggles to next field
 - [ ] Verify `enter` adds a newline
 - [ ] Verify `backspace` removes a character
-- [ ] Verify `ctrl` + `tab` brings up the menu to add new keyboard
+- [ ] Verify <kbd>ctrl</kbd>+<kbd>tab</kbd> brings up the keyboard picker menu
+- [ ] Use <kbd>tab</kbd> or arrow keys to navigate the keyboard picker menu
 - [ ] Select a non-Latin keyboard
 - [ ] Resume typing and verify new script appears
 
