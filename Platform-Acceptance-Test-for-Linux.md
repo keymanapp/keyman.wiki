@@ -65,10 +65,24 @@ Either VM or physical machine will work.
   sudo apt --autoremove upgrade
   ```
 
+  On Ubuntu 18.04 Bionic use the following commands instead:
+
+  ```bash
+  sudo apt update
+  sudo apt upgrade
+  sudo apt autoremove
+  ```
+
 - [ ] Uninstall previous versions of Keyman for Linux on the system:
 
   ```bash
+  sudo apt --autoremove remove keyman ibus-keyman python3-keyman-config libkmnkbp0-0
+  ```
+
+  On Ubuntu 18.04 Bionic use these commands instead:
+  ```bash
   sudo apt remove keyman ibus-keyman python3-keyman-config libkmnkbp0-0
+  sudo apt autoremove
   ```
 
 - [ ] Remove left-over artifacts by running:
@@ -342,6 +356,12 @@ Run the following tests in a terminal window.
 
   ```bash
   sudo apt --autoremove remove keyman
+  ```
+
+  (on Ubuntu 18.04 Bionic use these commands instead:
+  ```bash
+  sudo apt remove keyman
+  sudo apt autoremove
   ```
 
   - Verify no errors are displayed
