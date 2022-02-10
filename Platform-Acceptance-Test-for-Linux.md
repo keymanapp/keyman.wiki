@@ -385,7 +385,7 @@ Run the following tests in a terminal window.
   sudo apt --autoremove remove keyman
   ```
 
-- remove beta (alpha) ppa
+- remove beta and alpha ppas:
 
   ```bash
   sudo rm /etc/apt/sources.list.d/keymanapp-ubuntu-keyman*
@@ -404,10 +404,18 @@ Run the following tests in a terminal window.
   sudo apt install keyman onboard-keyman
   ```
 
-- re-add beta ppa (or alpha ppa for pre-beta tests):
+- verify that this installed the latest stable version: `km-config --version`
+
+- re-add beta ppa:
 
   ```bash
   sudo add-apt-repository ppa:keymanapp/keyman-beta
+  ```
+
+  For pre-beta tests install the alpha ppa:
+
+  ```bash
+  sudo add-apt-repository ppa:keymanapp/keyman-alpha
   ```
 
 ### Tests
