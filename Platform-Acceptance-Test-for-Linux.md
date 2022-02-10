@@ -95,7 +95,8 @@ Either VM or physical machine will work.
 - [ ] Remove all keyboards from Input Sources that except "English (US)"
 
   - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
-
+  - On Wasta Linux, open IBus Keyboards instead --> Input Method tab
+  
 - [ ] Add the ppa (for pre-beta tests, replace `keyman-beta` with `keyman-alpha`):
 
   ```bash
@@ -108,7 +109,7 @@ Either VM or physical machine will work.
   <details>
   <summary>Expand to see the steps</summary>
 
-  - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
+  - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard"; on Wasta Linux open IBus Preferences which can be opened by typing "ibus keyboards").
   - Below "Input Sources" click the "+" and then the three dots:
 
     ![Screenshot from 2022-02-03 11-46-53](https://user-images.githubusercontent.com/181336/152328230-8c70fe5a-32fb-4090-a50b-272300d82df7.png)
@@ -171,7 +172,7 @@ Either VM or physical machine will work.
   - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
   - Verify the keyboard appears in the "Input Sources" list with the language name (Khmer) and keyboard name (Khmer Angkor)
 - **TEST_KB_WORKS**: Verify that typing with Keyman keyboard works in gedit
-  - Type Windows-spacebar to switch to the Khmer Angkor keyboard
+  - Type Windows-spacebar (on Ubuntu 18.04 Bionic: Ctrl-spacebar) to switch to the Khmer Angkor keyboard
   - verify that the language tag "km" appears in the taskbar
 
     ![Screenshot from 2022-02-03 12-04-10](https://user-images.githubusercontent.com/181336/152330927-85322e71-5f48-4c35-8cf3-af0b69e2b447.png)
