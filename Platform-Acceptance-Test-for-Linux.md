@@ -423,10 +423,10 @@ Run the following tests in a terminal window.
 - **TEST_UPGRADE**: Upgrade Keyman
 
   - Run the following command:  
-  ```bash
-  sudo apt update
-  sudo apt upgrade
-  ```
+    ```bash
+    sudo apt update
+    sudo apt upgrade
+    ```
   - Verify that this installed the latest beta (alpha) version: `km-config --version`
   - verify that the Keyman keyboards still show up in the keyboards dropdown
   - switch to one of the Keyman keyboards and verify that typing with that keyboard still works
