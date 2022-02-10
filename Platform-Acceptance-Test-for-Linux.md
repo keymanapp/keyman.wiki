@@ -13,7 +13,6 @@ Either VM or physical machine will work.
 
 - [ ] Ubuntu 18.04 Bionic with Gnome Shell and X11
 - [ ] Ubuntu 20.04 Focal with Gnome Shell and X11
-
 - [ ] Ubuntu 21.10 Impish with Gnome Shell and X11
 
   <details>
@@ -417,6 +416,7 @@ Run the following tests in a terminal window.
   ```bash
   sudo add-apt-repository ppa:keymanapp/keyman-alpha
   ```
+- reboot
 
 ### Tests
 
