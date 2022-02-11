@@ -372,8 +372,7 @@ Run the following tests in a terminal window.
 
 - GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
 - GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
-- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with Gnome Shell and X11
-- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Gnome Shell and Wayland
+- GROUP_IMPISH: Ubuntu 21.10 Impish with Gnome Shell and X11 or Wayland
 - GROUP_WASTA: Wasta 20.04 with Cinnamon
 
 ### Preparation
