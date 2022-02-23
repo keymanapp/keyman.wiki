@@ -9,14 +9,18 @@ Each pull request (PR) that touches files from Keyman for Linux or core processo
 
 ### Downloading
 
-The easiest way to download the build artifacts for Linux is click on the link on the PR popup on the Keyman status page, and then unzip the files.
+To download the build artifacts for Linux it is easiest to follow the "Test Artifacts" link in the "User Test Results" comment of the PR.
+
+![Screenshot from 2022-02-23 15-20-03](https://user-images.githubusercontent.com/181336/155338009-3716229c-625a-4f99-8c09-6c6fabbfd7e3.png)
+
+#### Alternative ways
+
+1. Another way to download the build artifacts for Linux is click on the link on the PR popup on the Keyman status page, and then unzip the files.
 
 ![Keyman status page](https://user-images.githubusercontent.com/181336/151371661-e89d6e46-10be-4444-80a1-6413c02d11d9.png)
 
-#### Alternative way
-
 <details>
-<summary>go through status section of PR on GitHub</summary>
+<summary>2. go through status section of PR on GitHub</summary>
 
 Another option is to look in the status section of the PR on GitHub and click on the "Details" link behind "Test: Keyman packaging (Linux)":
 
@@ -42,7 +46,7 @@ You can install the packages in a terminal window with:
 cd $HOME/Downloads # replace with the location of the .deb files
 sudo apt update
 sudo dpkg -i \
-{ibus-keyman,ibus-kmfl,kmflcomp,libkmfl,libkmnkbp0}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
+{ibus-keyman,libkmnkbp0}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
 {keyman,python3-keyman-config}*$(lsb_release -s -c)*all.deb
 sudo apt install -f
 ```
