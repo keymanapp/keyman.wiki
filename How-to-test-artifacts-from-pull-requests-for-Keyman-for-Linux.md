@@ -15,12 +15,14 @@ To download the build artifacts for Linux it is easiest to follow the "Test Arti
 
 #### Alternative ways
 
+<details>
+<summary>Expand to see alternative ways to install build artifacts for Linux</summary>
+
 1. Another way to download the build artifacts for Linux is click on the link on the PR popup on the Keyman status page, and then unzip the files.
 
 ![Keyman status page](https://user-images.githubusercontent.com/181336/151371661-e89d6e46-10be-4444-80a1-6413c02d11d9.png)
 
-<details>
-<summary>2. go through status section of PR on GitHub</summary>
+2. go through status section of PR on GitHub
 
 Another option is to look in the status section of the PR on GitHub and click on the "Details" link behind "Test: Keyman packaging (Linux)":
 
