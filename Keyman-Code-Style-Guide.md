@@ -277,3 +277,33 @@ class AppContext
 ```
 
 Credit to: http://mesos.apache.org/documentation/latest/doxygen-style-guide/
+
+## 🚧 C++ Specfic Style Guide 🚧
+
+The "rules" in this section may not apply to other programming languages used in the keyman code base.
+
+### Platform Code
+Windows™ is the original platform on which Keyman was written. Therefore there is legacy code style, conventions, and language extensions that are not consistent with common coding style as we move towards integrating common code across multiple platforms. Windows, Linux, MacOS platform code will inevitably have code that uses extensions etc needed to integrate with native platforms, breaking the guidelines for the common C++ code.
+
+As of 25-Feb-2022 the toolchain supports C17++. - need to verify
+
+### Datatypes
+
+Use C or C99 types and calling convention for any API boundary, it has the broadest language FFI support. Within module implementation more complex data types are permitted. 
+
+### Exceptions:
+
+Don’t use exceptions.
+
+### Preprocessor Macros
+
+It is not a hard no, but prefer inline functions, enums, and const variables 
+Macros are used for including libraries for example KMN_API in keyboardprocessor_bits.h
+ 
+### Template Metaprograming
+
+Templates are permitted but should be used in private implementation detail and not for APIs or public interfaces. Ensure template code is well commented.
+
+
+
+
