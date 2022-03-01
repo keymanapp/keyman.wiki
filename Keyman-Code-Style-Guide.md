@@ -337,17 +337,18 @@ Use snake case.  All lowercase, with underscores between words.
 
 #### Class Data Members
 
-Data members of classes, same variable names (snake case) but with with `m_` prefix. 
+Data members of classes, same variable names (snake case) but with with `m_` prefix.?? 
  
-Note: the keyman core has used a leading underscore `_` however this not recommended in C++. Followed by a lowercase letter it should be ok. [Using leading underscore C++](url)https://stackoverflow.com/questions/228783/what-are-the-rules-about-using-an-underscore-in-a-c-identifier
+Note: the keyman core has used a leading underscore `_` however this not recommended in C++. Followed by a lowercase letter it should be ok. [Using leading underscore C++](https://stackoverflow.com/questions/228783/what-are-the-rules-about-using-an-underscore-in-a-c-identifier)
 
 #### Struct Data Members
 Data members of structs, both static and non-static, are named like ordinary nonmember variables. 
  
 #### Function Names
-Regular functions have mixed 
 
-#### Include Guards
+Use snake_case??  
+
+### Include Guards
 
 Header files shall contain include guards to avoid including the same header multiple times.
 For example
@@ -355,6 +356,6 @@ For example
 #ifndef CLASSNAME_H
 #define CLASSNAME_H
 
-#endi
+#endif
 ```
 
