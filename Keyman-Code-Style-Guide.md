@@ -314,7 +314,47 @@ Other keyboard processor implementatoins can follow the same pattern for examlpl
 
 Proprietary Language Extensions are not permited in the core cross-platform code. For platform integration componets of Keyman it maybe required to use extensions it which case that is acceptable
 
+### Naming
 
+There has not been a previously being a naming convention as long as it was consistent with in each logical moudule or project.
 
+#### File Names
+Follow the convention of the project you are adding a file to. Otherwise, filenames should be all lowercase and can include underscores (_).
+ 
+#### Type Names
+Use snake case.  
 
+```
+std::string my_string;  
+````
+#### Constants
+
+All upper case.
+
+#### Variable Names
+
+Use snake case.  All lowercase, with underscores between words. 
+
+#### Class Data Members
+
+Data members of classes, same variable names (snake case) but with with `m_` prefix. 
+ 
+Note: the keyman core has used a leading underscore `_` however this not recommended in C++. Followed by a lowercase letter it should be ok. [Using leading underscore C++](url)https://stackoverflow.com/questions/228783/what-are-the-rules-about-using-an-underscore-in-a-c-identifier
+
+#### Struct Data Members
+Data members of structs, both static and non-static, are named like ordinary nonmember variables. 
+ 
+#### Function Names
+Regular functions have mixed 
+
+#### Include Guards
+
+Header files shall contain include guards to avoid including the same header multiple times.
+For example
+``` 
+#ifndef CLASSNAME_H
+#define CLASSNAME_H
+
+#endi
+```
 
