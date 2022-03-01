@@ -304,6 +304,17 @@ Macros are used for including libraries for example KMN_API in keyboardprocessor
 
 Templates are permitted but should be used in private implementation detail and not for APIs or public interfaces. Ensure template code is well commented.
 
+### Namespace
+
+The Keyman Common Core uses the namespace `km_kbp`
+The KMX keyboard processor is nested with in that name space using `kmx` that is `km::kbp::kmx`
+Other keyboard processor implementatoins can follow the same pattern for examlple LDML can use `km::kbp::ldml`
+
+### Proprietary Language Extentions
+
+Proprietary Language Extensions are not permited in the core cross-platform code. For platform integration componets of Keyman it maybe required to use extensions it which case that is acceptable
+
+
 
 
 
