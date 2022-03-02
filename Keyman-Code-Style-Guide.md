@@ -278,7 +278,7 @@ class AppContext
 
 Credit to: http://mesos.apache.org/documentation/latest/doxygen-style-guide/
 
-## 🚧 C++ Specfic Style Guide 🚧
+## C++ Specfic Style Guide
 
 The "rules" in this section may not apply to other programming languages used in the keyman code base.
 
@@ -325,7 +325,7 @@ Other keyboard processor implementatoins can follow the same pattern for examlpl
 
 ### Naming
 
-There has not been a previously being a naming convention as long as it was consistent with in each logical moudule or project.
+There has not been a previously being a naming convention as long as it was consistent within each logical module or project.
 
 #### File Names
 Follow the convention of the project you are adding a file to. Otherwise, filenames should be all lowercase and can include underscores (_).
@@ -356,7 +356,7 @@ Data members of structs, both static and non-static, are named like ordinary non
  
 #### Function Names
 
-Use snake_case??  
+Use snake_case
 
 ### Include Guards
 
