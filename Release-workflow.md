@@ -2,20 +2,19 @@
 
 While we are doing active development on a product, every evening we have an alpha *master/nightly build*. The *nightly build* simply takes the last successful alpha *master build* and publishes it to downloads.keyman.com as "alpha".
 
-# User Test
+# Acceptance Test
 
-Before transitioning to beta or stable phase and announcing, a user test must be performed according to the documented protocol for the platform. The protocol will be documented on this wiki.
-
-Copy the checklist into an issue before starting the transition. When creating PRs that target beta, add the checklist as a comment to the PR. Each item should ideally be checked off by the tester before beta is started or the PR is merged.
+Before transitioning to beta or stable phase and announcing, an acceptance test must be performed according to the documented protocol for the platform. The protocol will be documented on this wiki.
 
 When going into beta, make sure that the checklist in the Wiki is updated to reflect recent feature changes.
 
-- Windows [checklist](User-testing-for-Windows) (includes Developer)
-- Mac [checklist](User-testing-for-Mac)
-- Linux [checklist](User-Testing-for-Linux)
-- Web [checklist](User-Testing-for-Web)
-- Android [checklist](User-Testing-for-Android)
-- iOS [checklist](User-Testing-for-iOS)
+- [Platform Acceptance Test for Android](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Android)
+- [Platform Acceptance Test for Developer](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Developer)
+- [Platform Acceptance Test for iOS](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-iOS)
+- [Platform Acceptance Test for Linux](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Linux)
+- [Platform Acceptance Test for Mac](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Mac)
+- [Platform Acceptance Test for Web](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Web)
+- [Platform Acceptance Test for Windows](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Windows)
 
 # Moving to beta
 
