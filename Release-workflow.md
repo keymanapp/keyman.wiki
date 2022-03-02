@@ -34,8 +34,11 @@ The steps to move to beta, then, are:
 6. ````
    git checkout -b beta master
    ````
-
-   Update TIER.md to `beta`, commit it.
+   
+   * Add an entry to HISTORY.md for the beta release
+   * Update TIER.md to `beta`
+   * Increment VERSION.md
+   * Commit these three files
 
    ````
    git push -u origin beta
