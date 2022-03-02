@@ -285,7 +285,7 @@ The "rules" in this section may not apply to other programming languages used in
 ### Platform Code
 Windows™ is the original platform on which Keyman was written. Therefore there is legacy code style, conventions, and language extensions that are not consistent with common coding style as we move towards integrating common code across multiple platforms. Windows, Linux, MacOS platform code will inevitably have code that uses extensions etc needed to integrate with native platforms, breaking the guidelines for the common C++ code.
 
-As of 25-Feb-2022 the toolchain supports C17++. - need to verify
+As of 25-Feb-2022 the toolchain supports C11 and C14++.
 
 ### Datatypes
 
