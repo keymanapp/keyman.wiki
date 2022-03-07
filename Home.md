@@ -30,6 +30,9 @@ Welcome to the keyman wiki! Some shortcuts to pages in this wiki:
 - [Platform Acceptance Test for Web](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Web)
 - [Platform Acceptance Test for Windows](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Windows)
 
+
+- [Baseline Configurations](https://github.com/keymanapp/keyman/wiki/User-Testing---Baseline-Configurations)
+
 ## Documentation for Developers
 
 - [Keyman Code Style Guide](https://github.com/keymanapp/keyman/wiki/Keyman-Code-Style-Guide)
