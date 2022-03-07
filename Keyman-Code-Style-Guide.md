@@ -298,7 +298,7 @@ Use C or C99 types and calling convention for any API boundary, it has the broad
 Use of the C++ Standard Template Library, where possible, is preferred over home-grown or additional
 library data types. 
 
-### Exceptions:
+### Exceptions
 
 Don’t use exceptions.
 
