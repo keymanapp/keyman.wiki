@@ -316,12 +316,12 @@ Templates are permitted but should be used in private implementation detail and 
 
 The Keyman Common Core uses the namespace `km::kbp`
 
-The KMX keyboard processor is nested with in that name space using `kmx` that is `km::kbp::kmx`
-Other keyboard processor implementatoins can follow the same pattern for examlple LDML can use `km::kbp::ldml`
+The KMX keyboard processor is nested with in that name space using `kmx`, that is `km::kbp::kmx`.
+Other keyboard processor implementations can follow the same pattern, for example LDML can use `km::kbp::ldml`.
 
-### Proprietary Language Extentions
+### Proprietary Language Extensions
 
-[Proprietary Language Extensions](https://docs.microsoft.com/en-us/cpp/build/reference/microsoft-extensions-to-c-and-cpp?view=msvc-170) are not permited in the core cross-platform code. For platform integration components of Keyman it maybe required to use extensions, in which case that is acceptable
+[Proprietary Language Extensions](https://docs.microsoft.com/en-us/cpp/build/reference/microsoft-extensions-to-c-and-cpp?view=msvc-170) are not permitted in the core cross-platform code. For platform integration components of Keyman it maybe required to use extensions, in which case that is acceptable.
 
 ### Naming
 
@@ -349,14 +349,14 @@ Use snake case.  All lowercase, with underscores between words.
 
 Data members of classes, same variable names (snake case) but with with `m_` prefix.?? 
  
-Note: the keyman core has used a leading underscore `_` however this not recommended in C++. Followed by a lowercase letter it should be ok. [Using leading underscore C++](https://stackoverflow.com/questions/228783/what-are-the-rules-about-using-an-underscore-in-a-c-identifier)
+Note: the Keyman core has used a leading underscore `_` however this not recommended in C++. Followed by a lowercase letter it should be ok. [Using leading underscore C++](https://stackoverflow.com/questions/228783/what-are-the-rules-about-using-an-underscore-in-a-c-identifier)
 
 #### Struct Data Members
 Data members of structs, both static and non-static, are named like ordinary nonmember variables. 
  
 #### Function Names
 
-Use snake_case
+Use snake_case.
 
 ### Include Guards
 
