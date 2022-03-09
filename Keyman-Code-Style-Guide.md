@@ -291,7 +291,7 @@ As of 25-Feb-2022 the toolchain supports C11 and C14++.
 
 ### Datatypes
 
-Use C or C99 types and calling convention for any API boundary, it has the broadest language FFI support. Within module implementation more complex data types are permitted. 
+Use C or C99 types and calling convention for any API boundary, it has the broadest language foreign function interface (FFI) support. Within module implementation more complex data types are permitted. 
 
 #### Standard Library
 
