@@ -9,7 +9,7 @@ Each pull request (PR) that touches files from Keyman for Linux or core processo
 
 ### Downloading
 
-To download the build artifacts for Linux it is easiest to follow the "Test Artifacts" link in the "User Test Results" comment of the PR.
+To download the build artifacts for Linux it is easiest to follow the "Test Artifacts" link in the "User Test Results" comment of the PR. After downloading, unzip the files.
 
 ![Screenshot from 2022-02-23 15-20-03](https://user-images.githubusercontent.com/181336/155338009-3716229c-625a-4f99-8c09-6c6fabbfd7e3.png)
 
@@ -45,7 +45,7 @@ If you downloaded all artifacts, unpack the zip file.
 You can install the packages in a terminal window with:
 
 ```bash
-cd $HOME/Downloads # replace with the location of the .deb files
+cd $HOME/Downloads/archive/results # replace with the location of the .deb files
 sudo apt update
 sudo dpkg -i \
 {ibus-keyman,libkmnkbp0}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
