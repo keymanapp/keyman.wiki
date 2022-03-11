@@ -3,7 +3,6 @@ Each pull request (PR) that touches files from Keyman for Linux or core processo
 ## Prerequisites
 
 - create an account on Jenkins (see [below](#Creating-an-account-on-Jenkins))
-- install the current Keyman [alpha packages](https://keyman.com/downloads/pre-release/). This is necessary so that you have all the dependencies installed.
 
 ## Downloading and installing PR packages
 
