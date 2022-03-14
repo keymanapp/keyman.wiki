@@ -53,7 +53,7 @@ sudo apt install -f
 ```
 Afterwards reboot the machine.
 
-**Note:** Don't be alarmed if you get an error message from the `dpkg` step that processing `python3-keyman-config` failed (and also `keyman`) failed - that is expected because `dpkg` doesn't automatically install the required dependencies. The next step (`sudo apt install -f`) will rectify this and install the dependencies.
+**Note:** _Don't be alarmed if you get an error message from the `dpkg` step that processing `python3-keyman-config` (and also `keyman`) failed - that is expected because `dpkg` doesn't automatically install the required dependencies. The next step (`sudo apt install -f`) will rectify this and install the dependencies._
 
 ## Sanity check
 
