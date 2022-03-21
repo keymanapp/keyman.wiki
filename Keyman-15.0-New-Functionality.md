@@ -78,6 +78,7 @@ Include major new functionality that they may need to cater to, and anything tha
 * Keyman Developer Web Debugger no longer requires use of Chrome with mobile emulation to test mobile keyboards (#5723)
 * Keyman now supports variable stores together with predictive text in the same keyboard on mobile devices (#5749)
 * Keyman Developer and KeymanWeb now support `U_xxxx_yyyy` touch key identifiers (#5894)
+* `&newLayer` and `&oldLayer` stores are now available for tracking layer changes when in a postkeystroke group (#6366).
 
 ## Keyman Engine and Keyman Core
 
@@ -118,5 +119,4 @@ Notes taken from Marc's repo, for consolidation:
   * Now can easily switch between different platforms in the web debugger
 * Developer: added support for longer Unicode key identifiers U_xxxx_yyyy_....
 * Developer: Keyman Developer no longer requires Keyman Desktop to be same version
-
 * Over 150 additional fixes and improvements!
