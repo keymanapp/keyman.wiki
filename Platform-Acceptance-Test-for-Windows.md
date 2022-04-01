@@ -88,6 +88,7 @@
 - GROUP_WIN7_x64
 - GROUP_WIN8_1
 - GROUP_WIN10
+- GROUP_WIN11
 
 ## Caps Lock
 
@@ -287,7 +288,7 @@ The _shift_frees_caps.kmp_ keyboard will enable caps lock by pressing the `CapsL
 - GROUP_WIN7_x64
 - GROUP_WIN8_1
 - GROUP_WIN10
-
+- GROUP_WIN11
 
 ### Test cases: double processing
 
@@ -323,7 +324,7 @@ The overall test we are aiming for is that in doing the tests below the keyboard
 - GROUP_WIN7_x64
 - GROUP_WIN8_1
 - GROUP_WIN10
-
+- GROUP_WIN11
 
 #### Test cases
 
