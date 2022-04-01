@@ -14,6 +14,7 @@
 - [ ] Windows 7 (x64) - VM or physical okay
 - [ ] Windows 8.1 (x64) - VM or physical okay
 - [ ] Windows 10 (x64) - VM or physical okay
+- [ ] Windows 11 (x64) - VM or physical okay
 
 ## Setup Steps ##
 - [ ] Uninstall previous versions of Keyman Desktop and Keyman Developer on the system
