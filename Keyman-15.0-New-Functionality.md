@@ -79,6 +79,7 @@ Include major new functionality that they may need to cater to, and anything tha
 * Keyman now supports variable stores together with predictive text in the same keyboard on mobile devices (#5749)
 * Keyman Developer and KeymanWeb now support `U_xxxx_yyyy` touch key identifiers (#5894)
 * `&newLayer` and `&oldLayer` stores are now available for tracking layer changes when in a postkeystroke group (#6366).
+* Improved Character Map integration with Touch Layout Editor (#6435)
 
 ## Keyman Engine and Keyman Core
 
