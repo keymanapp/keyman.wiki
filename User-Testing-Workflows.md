@@ -13,7 +13,7 @@
   * [Specifying suites and groups](#specifying-suites-and-groups)
   * [Reporting test results for suites and groups](#reporting-test-results-for-suites-and-groups)
   * [Test Suite and Group Example](#test-suite-and-group-example)
-* [status.keyman.com](#status.keyman.com)
+* [status.keyman.com](#statuskeymancom)
 
 # Introduction
 
