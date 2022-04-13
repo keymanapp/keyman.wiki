@@ -13,7 +13,7 @@ Either VM or physical machine will work.
 
 - [ ] Ubuntu 18.04 Bionic with Gnome Shell and X11
 - [ ] Ubuntu 20.04 Focal with Gnome Shell and X11
-- [ ] Ubuntu 21.10 Impish with Gnome Shell and X11
+- [ ] Ubuntu 22.04 Jammy with Gnome Shell and X11
 
   <details>
   <summary>Expand to see how to do and verify this</summary>
@@ -32,7 +32,7 @@ Either VM or physical machine will work.
 
   </details>
 
-- [ ] Ubuntu 21.10 Impish with Gnome Shell and Wayland
+- [ ] Ubuntu 22.04 Jammy with Gnome Shell and Wayland
 
   <details>
   <summary>Expand to see how to do and verify this</summary>
@@ -140,8 +140,8 @@ Either VM or physical machine will work.
 
 - GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
 - GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
-- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with Gnome Shell and X11
-- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Gnome Shell and Wayland
+- GROUP_JAMMY_X11: Ubuntu 22.04 Jammy with Gnome Shell and X11
+- GROUP_JAMMY_WAYLAND: Ubuntu 22.04 Jammy with Gnome Shell and Wayland
 - GROUP_WASTA: Wasta 20.04 with Cinnamon
 
 ### Tests
@@ -239,8 +239,8 @@ It is sufficient to run these tests on one platform only.
 
 - GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
 - GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
-- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with Gnome Shell and X11
-- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Gnome Shell and Wayland
+- GROUP_JAMMY_X11: Ubuntu 22.04 Jammy with Gnome Shell and X11
+- GROUP_JAMMY_WAYLAND: Ubuntu 22.04 Jammy with Gnome Shell and Wayland
 - GROUP_WASTA: Wasta 20.04 with Gnome Shell and X11
 
 ### Tests
@@ -329,8 +329,8 @@ Run the following tests in a terminal window.
 
 - GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
 - GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
-- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with Gnome Shell and X11
-- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Gnome Shell and Wayland
+- GROUP_JAMMY_X11: Ubuntu 22.04 Jammy with Gnome Shell and X11
+- GROUP_JAMMY_WAYLAND: Ubuntu 22.04 Jammy with Gnome Shell and Wayland
 - GROUP_WASTA: Wasta 20.04 with Cinnamon
 
 ### Tests
@@ -346,8 +346,8 @@ Run the following tests in a terminal window.
 
 - GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
 - GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
-- GROUP_IMPISH_X11: Ubuntu 21.10 Impish with Gnome Shell and X11
-- GROUP_IMPISH_WAYLAND: Ubuntu 21.10 Impish with Gnome Shell and Wayland
+- GROUP_JAMMY_X11: Ubuntu 22.04 Jammy with Gnome Shell and X11
+- GROUP_JAMMY_WAYLAND: Ubuntu 22.04 Jammy with Gnome Shell and Wayland
 - GROUP_WASTA: Wasta 20.04 with Cinnamon
 
 ### Tests
@@ -372,7 +372,7 @@ Run the following tests in a terminal window.
 
 - GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
 - GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
-- GROUP_IMPISH: Ubuntu 21.10 Impish with Gnome Shell and X11 or Wayland
+- GROUP_JAMMY: Ubuntu 22.04 Jammy with Gnome Shell and X11 or Wayland
 - GROUP_WASTA: Wasta 20.04 with Cinnamon
 
 ### Preparation
