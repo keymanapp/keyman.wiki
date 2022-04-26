@@ -49,11 +49,10 @@ sudo apt update
 sudo dpkg -i \
 {ibus-keyman,libkmnkbp0}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
 {keyman,python3-keyman-config}*$(lsb_release -s -c)*all.deb
-sudo apt install -f
 ```
 Afterwards reboot the machine.
 
-**Note:** _Don't be alarmed if you get an error message from the `dpkg` step that processing `python3-keyman-config` (and also `keyman`) failed - that is expected because `dpkg` doesn't automatically install the required dependencies. The next step (`sudo apt install -f`) will rectify this and install the dependencies._
+**Note:** _If you get an error message from the `dpkg` step that processing `python3-keyman-config` (and also `keyman`) failed - that is expected because `dpkg` doesn't automatically install the required dependencies. This can be rectified by running `sudo apt install -f` which will install the missing dependencies._
 
 ## Sanity check
 
