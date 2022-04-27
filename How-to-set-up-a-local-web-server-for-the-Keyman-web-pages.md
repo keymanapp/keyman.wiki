@@ -31,7 +31,8 @@ The following explains how to set up a web server with PHP installed in order to
 9. Edit c:\windows\System32\drivers\etc\hosts (using a text editor running as Administrator). Add the following line:
 
     `127.0.0.1 keyman.com.local s.keyman.com.local keymanweb.com.local help.keyman.com.local api.keyman.com.local`
-     
+10. Go to https://getcomposer.org/download/ to download and install Composer, the PHP dependency management system used by most of our sites.
+11. For each of the sites above aside from `s.keyman.com.local`, to go the repo root and run `composer install`.
 
 Browse to http://localhost/keymanweb/
 
