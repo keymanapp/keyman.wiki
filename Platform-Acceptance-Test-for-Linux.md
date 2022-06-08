@@ -123,6 +123,19 @@ Either VM or physical machine will work.
 
 - [ ] Reboot
 
+- [ ] Change "Complex text layout" setting in LibreOffice Writer:
+
+  <details>
+  <summary>Expand to see the steps</summary>
+
+  - In LO Tools/Options, go to the Language Settings/Languages tab. Under "Default Languages for Documents" check the box for Complex text layout and select Khmer as language.
+
+    ![Screenshot from 2022-02-18 12-01-23](https://user-images.githubusercontent.com/181336/154620732-ed19b43c-a792-4267-9fde-fe6e5a86db61.png)
+
+  - You'll also have to change the default style: go to Styles/Manage Styles, right-click on "Default Paragraph Style" and select Modify. Go to the Font tab. For CTL Font, select Family "Khmer Mondulkiri" (or another "Khmer" font) and Language "Khmer".
+
+    ![Screenshot from 2022-02-18 12-04-15](https://user-images.githubusercontent.com/181336/154621010-47305ccd-3c6d-4079-a12f-c4bc1c186ca9.png)
+  </details>
 </details>
 
 # User Testing
