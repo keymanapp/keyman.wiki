@@ -4,15 +4,13 @@
 2. Copy these checklists of tests into a new issue (for tier transitions) or a comment on the PR.
 3. When annotating results, use `>` at the start of a new line under the checkbox to note the result. (For an example, see #3973).
 
-## Gather Assets for Testing
-
-### General remark to the groups below
+## General remark to the groups below
 
 The login screen allows you to select different environments by clicking on the cog symbol. Different Ubuntu versions put it in different places and use slightly different icons. In the groups below the menu item to select is put in parenthesis and quotes, e.g. _Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")_.
 
 ![Screenshot from 2022-06-09 15-35-23](https://user-images.githubusercontent.com/181336/172860806-73aff7c9-d865-452d-848b-a8f3fff1cb29.png)
 
-### Setup
+## Gather Assets for Testing
 
 <details>
 <summary>click to expand</summary>
