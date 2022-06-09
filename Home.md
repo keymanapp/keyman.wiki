@@ -54,6 +54,7 @@ Welcome to the keyman wiki! Some shortcuts to pages in this wiki:
 - [Crowdin CLI](https://github.com/keymanapp/keyman/wiki/Crowdin-CLI)
 - [Making sense of the Windows Layout Registration](https://github.com/keymanapp/keyman/wiki/Making-sense-of-the-Windows-Layout-Registration)
 - [kmtip and keyman32 interactions](https://github.com/keymanapp/keyman/wiki/note(windows):-kmtip-and-keyman32-interactions)
+- [Delphi Debugging kmshell](https://github.com/keymanapp/keyman/wiki/Delphi-Debugging-Notes)
 
 ### Workflow
 
