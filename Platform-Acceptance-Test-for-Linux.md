@@ -151,11 +151,16 @@ Either VM or physical machine will work.
 
 ## SUITE_INSTALLATION: Basic installation
 
-- GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
-- GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
-- GROUP_JAMMY_X11: Ubuntu 22.04 Jammy with Gnome Shell and X11
-- GROUP_JAMMY_WAYLAND: Ubuntu 22.04 Jammy with Gnome Shell and Wayland
-- GROUP_WASTA: Wasta 20.04 with Cinnamon
+**NOTE:** The login screen allows you to select different environments by clicking on the cog symbol. Different Ubuntu versions put it in different places and use slightly different icons. In the groups below the menu item to select is put in parenthesis and quotes, e.g. _Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")_.
+
+![Screenshot from 2022-06-09 15-35-23](https://user-images.githubusercontent.com/181336/172860806-73aff7c9-d865-452d-848b-a8f3fff1cb29.png)
+
+
+- **GROUP_BIONIC**: Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
+- **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
+- **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
+- **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
+- **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
 ### Tests
 
