@@ -6,14 +6,20 @@
 
 ## Gather Assets for Testing
 
+## General remark to the groups below
+
+The login screen allows you to select different environments by clicking on the cog symbol. Different Ubuntu versions put it in different places and use slightly different icons. In the groups below the menu item to select is put in parenthesis and quotes, e.g. _Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")_.
+
+![Screenshot from 2022-06-09 15-35-23](https://user-images.githubusercontent.com/181336/172860806-73aff7c9-d865-452d-848b-a8f3fff1cb29.png)
+
 <details>
 <summary>click to expand</summary>
 
 Either VM or physical machine will work.
 
-- [ ] Ubuntu 18.04 Bionic with Gnome Shell and X11
-- [ ] Ubuntu 20.04 Focal with Gnome Shell and X11
-- [ ] Ubuntu 22.04 Jammy with Gnome Shell and X11
+- [ ] Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
+- [ ] Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
+- [ ] Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
 
   <details>
   <summary>Expand to see how to do and verify this</summary>
@@ -32,7 +38,7 @@ Either VM or physical machine will work.
 
   </details>
 
-- [ ] Ubuntu 22.04 Jammy with Gnome Shell and Wayland
+- [ ] Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
 
   <details>
   <summary>Expand to see how to do and verify this</summary>
@@ -48,7 +54,7 @@ Either VM or physical machine will work.
     This should output `wayland`.
   </details>
 
-- [ ] Wasta 20.04 with Cinnamon
+- [ ] Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
 </details>
 
@@ -151,11 +157,6 @@ Either VM or physical machine will work.
 
 ## SUITE_INSTALLATION: Basic installation
 
-**NOTE:** The login screen allows you to select different environments by clicking on the cog symbol. Different Ubuntu versions put it in different places and use slightly different icons. In the groups below the menu item to select is put in parenthesis and quotes, e.g. _Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")_.
-
-![Screenshot from 2022-06-09 15-35-23](https://user-images.githubusercontent.com/181336/172860806-73aff7c9-d865-452d-848b-a8f3fff1cb29.png)
-
-
 - **GROUP_BIONIC**: Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
@@ -255,11 +256,11 @@ It is sufficient to run these tests on one platform only.
 
 ## SUITE_OSK: On Screen Keyboard tests
 
-- GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
-- GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
-- GROUP_JAMMY_X11: Ubuntu 22.04 Jammy with Gnome Shell and X11
-- GROUP_JAMMY_WAYLAND: Ubuntu 22.04 Jammy with Gnome Shell and Wayland
-- GROUP_WASTA: Wasta 20.04 with Gnome Shell and X11
+- **GROUP_BIONIC**: Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
+- **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
+- **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
+- **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
+- **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
 ### Tests
 
@@ -345,11 +346,11 @@ Run the following tests in a terminal window.
 
 ## SUITE_KBDS: Verify specific keyboards
 
-- GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
-- GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
-- GROUP_JAMMY_X11: Ubuntu 22.04 Jammy with Gnome Shell and X11
-- GROUP_JAMMY_WAYLAND: Ubuntu 22.04 Jammy with Gnome Shell and Wayland
-- GROUP_WASTA: Wasta 20.04 with Cinnamon
+- **GROUP_BIONIC**: Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
+- **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
+- **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
+- **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
+- **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
 ### Tests
 
@@ -362,11 +363,11 @@ Run the following tests in a terminal window.
 
 ## SUITE_UNINSTALL: Uninstallation
 
-- GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
-- GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
-- GROUP_JAMMY_X11: Ubuntu 22.04 Jammy with Gnome Shell and X11
-- GROUP_JAMMY_WAYLAND: Ubuntu 22.04 Jammy with Gnome Shell and Wayland
-- GROUP_WASTA: Wasta 20.04 with Cinnamon
+- **GROUP_BIONIC**: Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
+- **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
+- **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
+- **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
+- **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
 ### Tests
 
@@ -388,10 +389,10 @@ Run the following tests in a terminal window.
 
 ## SUITE_UPDATE: Update an existing installation
 
-- GROUP_BIONIC: Ubuntu 18.04 Bionic with Gnome Shell and X11
-- GROUP_FOCAL: Ubuntu 20.04 Focal with Gnome Shell and X11
-- GROUP_JAMMY: Ubuntu 22.04 Jammy with Gnome Shell and X11 or Wayland
-- GROUP_WASTA: Wasta 20.04 with Cinnamon
+- **GROUP_BIONIC**: Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
+- **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
+- **GROUP_JAMMY**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg") or Wayland ("Ubuntu")
+- **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
 ### Preparation
 
