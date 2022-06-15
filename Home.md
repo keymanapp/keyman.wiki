@@ -1,4 +1,8 @@
-Welcome to the keyman wiki! Some shortcuts to pages in this wiki:
+Welcome to the keyman wiki! This wiki contains information for programmers and testers working on the Keyman project. For Keyman documentation, see https://help.keyman.com/
+
+---
+
+Some shortcuts to pages in this wiki:
 
 ## API documentation
 
