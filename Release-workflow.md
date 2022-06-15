@@ -66,6 +66,7 @@ Note: this should never be done with PRs in beta that have not been merged.
 
 1. Freeze the beta branch
 2. Add embargo.txt to the root of downloads.keyman.com to prevent the new version being publicised before it is all ready.
+2. Add stable-xx.0 trigger definitions to trigger-definitions.sh
 3. ````
    git checkout -b stable-10.0 beta
    echo stable > TIER.md
