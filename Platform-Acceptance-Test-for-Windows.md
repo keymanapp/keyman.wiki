@@ -7,9 +7,6 @@
 # User Testing
 
 ## Gather Assets for Testing ##
-- [ ] Windows 7 (x86) - VM or physical okay
-- [ ] Windows 7 (x64) - VM or physical okay
-- [ ] Windows 8.1 (x64) - VM or physical okay
 - [ ] Windows 10 (x64) - VM or physical okay
 - [ ] Windows 11 (x64) - VM or physical okay
 - [ ] Keyboards for Caps Lock test sets - The test keyboard layouts are found in the keyman repo at [`app/windows/src/test/manual-tests/caps-lock-stores`](https://github.com/keymanapp/keyman/tree/master/windows/src/test/manual-tests/caps-lock-stores).
@@ -31,9 +28,6 @@
 
 ## SUITE_BASELINE: Keyman for Windows Base Line Tests
 
-- GROUP_WIN7_x86
-- GROUP_WIN7_x64
-- GROUP_WIN8_1
 - GROUP_WIN10
 - GROUP_WIN11
 
@@ -84,9 +78,6 @@
 
 ## SUITE_CAPSLOCK: 
 
-- GROUP_WIN7_x86
-- GROUP_WIN7_x64
-- GROUP_WIN8_1
 - GROUP_WIN10
 - GROUP_WIN11
 
@@ -284,9 +275,6 @@ The _shift_frees_caps.kmp_ keyboard will enable caps lock by pressing the `CapsL
   
   To run these tests the EuroLatin (SIL) Keyboard from [here](https://keyman.com/keyboards/sil_euro_latin).
   
-- GROUP_WIN7_x86
-- GROUP_WIN7_x64
-- GROUP_WIN8_1
 - GROUP_WIN10
 - GROUP_WIN11
 
@@ -320,9 +308,6 @@ If an IMTest keyboard is already installed you will need to uninstall it first, 
 I have copied the tests from #5936 and made a few modifications.  
 The overall test we are aiming for is that in doing the tests below the keyboard does not cause a keyman or app crash.
 
-- GROUP_WIN7_x86
-- GROUP_WIN7_x64
-- GROUP_WIN8_1
 - GROUP_WIN10
 - GROUP_WIN11
 
