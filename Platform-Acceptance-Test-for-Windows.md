@@ -10,19 +10,14 @@
 - [ ] Windows 10 (x64) - VM or physical okay
 - [ ] Windows 11 (x64) - VM or physical okay
 - [ ] Keyboards for Caps Lock test sets - The test keyboard layouts are found in the keyman repo at [`app/windows/src/test/manual-tests/caps-lock-stores`](https://github.com/keymanapp/keyman/tree/master/windows/src/test/manual-tests/caps-lock-stores).
+- [ ] Build off of https://github.com/keymanapp/keyman/pull/6629
 
 ## Setup Steps ##
 1. Uninstall previous versions of Keyman Desktop and Keyman Developer on the system
 2. Restart system, install updates
 3. Make sure all additional Windows languages are removed
 4. Make sure no debug flags are set in HKCU/Software/Keyman/Debug
-
----
-
-## SUITE_INSPECT: Visual Inspection of master/beta branch
-- TEST_CI_MASTER:  Verify latest CI build of master is successful 
-- TEST_CI_BETA:  Verify latest CI build of beta is successful 
-- TEST_VERIFY_HISTORY: Verify `/HISTORY.md` contains all the current changes
+5. Install the PR6629 build version of Keyman for Windows
 
 ---
 
@@ -68,10 +63,6 @@
   - Verify that OSK displays correctly for selected Keyman keyboard
   - Verify that typing characters by clicking on OSK produces expected output
 
-- **TEST_WHATS_NEW**: Refer to the new changes in `/HISTORY.md` and verify functionality
-
-  Note: The following tests are extra created for this release (15) based on the the review of `/History.md`
-
 </details>
 
 ---
@@ -83,9 +74,9 @@
 
 ## Caps Lock
 
-The test keyboard layouts are found in the keyman repo at [`app/windows/src/test/manual-tests/caps-lock-stores`](https://github.com/keymanapp/keyman/tree/master/windows/src/test/manual-tests/caps-lock-stores). There is a project file for the 3 keyboards used in this test. The project file can be used to build the keyboard packages required for the following tests.
+The test keyboard layouts are found in the keyman repo at [`app/windows/src/test/manual-tests/caps-lock-stores`](https://github.com/keymanapp/keyman/tree/master/windows/src/test/manual-tests/caps-lock-stores). There is a project file for the 3 keyboards used in this test. The project file can be used to build the keyboard packages, but you can conveniently use the `.kmp` file zipped and included respectively below. 
  
-The test cases below expect the usage of the `capslock.kmp` keyboard. That keyboard outputs _pass_ or _fail_ if following the test cases.
+The test cases below expect the usage of the [`capslock.kmp.zip`](https://github.com/keymanapp/keyman/files/8937192/capslock.kmp.zip) keyboard. That keyboard outputs _pass_ or _fail_ if following the test cases.
 
 ### Prerequisites before each test
 
@@ -139,7 +130,7 @@ The test cases below expect the usage of the `capslock.kmp` keyboard. That keybo
 
 ## CapsAlwaysOff
 
-For these tests, use a keyboard with the `CapsAlwaysOff` store set. We call this keyboard _capsalwaysoff_ below.
+For these tests, use a keyboard with the [`caps_always_off.kmp.zip`](https://github.com/keymanapp/keyman/files/8937257/caps_always_off.kmp.zip) store set. We call this keyboard _capsalwaysoff_ below.
 
 Any keyboard with that store set will work; if you don't have one at hand you can use the `caps_always_off.kmp` keyboard. The *caps_always_off.kmp* keyboard will prevent switching caps lock on. As a sanity check to verify that Keyman is actually active, pressing the key `a` will output `ncaps_little_a`, and `Shift+a` will output `ncaps_shift_A`.
 
@@ -206,7 +197,7 @@ Any keyboard with that store set will work; if you don't have one at hand you ca
 
 For these tests, use a keyboard with the `CapsOnOnly` and `ShiftFreesCaps` stores set. We call this keyboard _shift_frees_caps_ below.
 
-Any keyboard with these stores set will work; if you don't have one at hand you can use the `shift_frees_caps.kmp` keyboard.
+Any keyboard with these stores set will work; if you don't have one at hand you can use the [`shift_frees_caps.kmp.zip`](https://github.com/keymanapp/keyman/files/8937320/shift_frees_caps.kmp.zip) keyboard.
 
 The _shift_frees_caps.kmp_ keyboard will enable caps lock by pressing the `CapsLock` key, and will turn capslock off by pressing the `Shift` key. The keyboard outputs _pass_ or _fail_ if following the test cases.
 
