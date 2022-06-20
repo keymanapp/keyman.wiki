@@ -85,3 +85,38 @@ This is a design improvement. But it violates principles 2, 3 AND 4:
 ## Support for und-fonipa (#xxxx)
 
 Keyman 14 will allow us to support keyboards with `und-fonipa` BCP 47 tag. However, Keyman 13 on Windows did not allow us to do this. How do we support this transition? This is an open question for me.
+
+# 16.0-alpha and improved PR QA process
+
+_Copied from https://github.com/keymanapp/keyman/pull/6786#issuecomment-1159923816_
+
+We are trying to raise the bar on alpha PRs -- we want to be confident that they are solid when merged. So if you are not 100% confident that this is not going to break things, then we need to be doing testing before merge to catch the issues. That's the job of the test team, and unit tests.
+
+I'll try and articulate, hopefully somewhat clearly.
+
+During release retrospective, we identified that we had a lot of issues in the beta cycle that we should really have picked up earlier in the release cycle. This led me to conclude:
+
+1. Time-separation between when we make the changes and when we thoroughly test (during beta) makes it much harder to trace which PR is the root cause.
+2. Fixes take longer, because we've all context-switched in the mean time.
+3. If original PR author is not available during beta, then it's _much_ harder to fix!
+4. We end up with more noise to triage - more crash reports, more bug reports.
+
+All of these hamper us in our chase for a shorter release cycle. So, as the team has grown (yes, we are in a pinch this week ... but not generally), and we have more capacity to raise the quality bar, I think we can afford to slow down a little on our PRs and make sure they are really good.
+
+This is all subjective to a degree of course. For example, I won't merge the 🎢 PR chain until all the end-user-impacting issues are tested and sorted. But I may merge it before 100% of the code layout impurities are addressed -- because this is a net improvement without additional regressions.
+
+In terms of prioritisation in PRs, for **end-user facing UX**:
+
+1. Build breaking should be prioritised over everything else (it blocks the entire team). 
+2. Regressions should always be fixed before merge to 'release branches' (`master`/`beta`/`stable-x.y`): we never want a PR that regresses existing behaviour.
+3. New features should be complete before merge to release branches: we develop them in a PR chain if they are big. AKA 'feature branches'. We can even protect the topmost branch in the feature branch in GitHub to help remind us that child PRs should be clean before merge.
+4. Fixes for regressions identified post-merge should be prioritised over new development or new bug fixes (somewhat subject to additional; triage).
+5. Long-lived branches should be rebased or have their base merged in prior to final testing, to ensure we haven't introduced any conflicts.
+
+Now that we have solid test and deploy environments for all platforms in all PR builds, I think this is achievable. We no longer need to merge to alpha in order to actually use Keyman.
+
+As always, these priorities are subject to triage and negotiation -- these are guidelines, but they are solid ones that we will follow as far as we can. Flexibility still needs to stay a part of our process!
+
+And yeah, I don't think any of this is rocket science, but more a reflection of the fact that as the Keyman codebase is maturing and the team is growing, we will continue to identify places where we can improve our processes, and it's exciting to be able to do so.
+
+Finally, if you see places where my code changes don't meet this bar, please do let me know (kindly!). I'm sure I'm not always doing a great job of keeping up with this (or even articulating it clearly), particularly in my current situation.
