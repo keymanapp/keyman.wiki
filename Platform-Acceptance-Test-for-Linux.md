@@ -296,7 +296,7 @@ Run the following tests in a terminal window.
 - **TEST_CLI_INST:** Run `km-package-install`. Verify that you get an error message.
 - **TEST_CLI_INST_PKG:** Run `km-package-install -p sil_korda_jamo`. Verify that this adds the "Korean KORDA Jamo (SIL)" keyboard to the keyboard dropdown.
 - **TEST_CLI_INST_SHARED:** Run `sudo km-package-install -s -f ~/.cache/keyman/hieroglyphic.kmp`. Verify that this adds the "Hieroglyphic" keyboard for ancient Egyptian to the keyboard dropdown.
-- **TEST_CLI_INST_COMPL:** Type `km-package-install -p gff_ahmha` and press `TAB` key. Verify that this completes the command to `km-package-install -p gff_ahmharic`.
+- **TEST_CLI_INST_COMPL:** Type `km-package-install -p gff_amha` and press `TAB` key. Verify that this completes the command to `km-package-install -p gff_amharic`.
 - **TEST_CLI_INST_MAN:** Run `man km-package-install`. Verify it shows the manual page explaining the parameters.
 - **TEST_CLI_INST_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-package-install> in the browser. Verify you get the same information as in the manual page.
 
