@@ -129,18 +129,24 @@ Either VM or physical machine will work.
 
 - [ ] Reboot
 
+- [ ] Install Nanum fonts for typing Korean:
+
+  ```bash
+  sudo apt install fonts-nanum
+  ```
+
 - [ ] Change "Complex text layout" setting in LibreOffice Writer:
 
   <details>
   <summary>Expand to see the steps</summary>
 
-  - In LO Tools/Options, go to the Language Settings/Languages tab. Under "Default Languages for Documents" check the box for Complex text layout and select Khmer as language.
+  - In LO Tools/Options, go to the Language Settings/Languages tab. Under "Default Languages for Documents" check the box for "Asian" and select "Korean (RoK)" as language, and check "Complex text layout" and select "Khmer" as language.
 
-    ![Screenshot from 2022-02-18 12-01-23](https://user-images.githubusercontent.com/181336/154620732-ed19b43c-a792-4267-9fde-fe6e5a86db61.png)
+    ![Screenshot from 2022-06-23 12-08-51](https://user-images.githubusercontent.com/181336/175275114-eb1d7665-9f8e-471d-9857-42892cb64971.png)
 
-  - You'll also have to change the default style: go to Styles/Manage Styles, right-click on "Default Paragraph Style" and select Modify. Go to the Font tab. For CTL Font, select Family "Khmer Mondulkiri" (or another "Khmer" font) and Language "Khmer".
+  - You'll also have to change the default style: go to Styles/Manage Styles, right-click on "Default Paragraph Style" and select Modify. Go to the Font tab. For Asian Text Font, select Family "NanumMyeongjo" and Language "Korean (RoK)". For CTL Font, select Family "Khmer Mondulkiri" (or another "Khmer" font) and Language "Khmer".
 
-    ![Screenshot from 2022-02-18 12-04-15](https://user-images.githubusercontent.com/181336/154621010-47305ccd-3c6d-4079-a12f-c4bc1c186ca9.png)
+    ![Screenshot from 2022-06-23 12-11-35](https://user-images.githubusercontent.com/181336/175275721-d3b282e0-4efc-42b8-89aa-493468981141.png)
   </details>
 </details>
 
