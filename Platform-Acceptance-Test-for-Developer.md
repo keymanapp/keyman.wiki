@@ -10,9 +10,8 @@ Steps will be updated as-needed to match 15.0 functionality
 # User Testing
 
 ## Gather Assets for Testing ##
-- Windows 7 (x86) - VM or physical okay
-- Windows 7 (x64) - VM or physical okay
 - Windows 10 (x64) - VM or physical okay
+- Windows 11 (x64) - VM or physical okay (if prefer for other suites)
 
 ## Setup Steps ##
 - Uninstall previous versions of Keyman for Windows and Keyman Developer on the system
@@ -27,12 +26,11 @@ Steps will be updated as-needed to match 15.0 functionality
   - `HKLM\Software\Wow6432Node\Keyman`
   - Manually remove any remaining Keyman input methods from Windows Languages
 
-## SUITE_INSPECT: Visual Inspection of master/beta branch
-- TEST_CI_MASTER: ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_Build)/statusIcon) Verify latest CI build of [master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_Build) is successful 
-- TEST_CI_BETA: ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:KeymanDesktop_Beta)/statusIcon) Verify latest CI build of [beta](https://build.palaso.org/viewType.html?buildTypeId=KeymanDesktop_Beta) is successful 
-- TEST_VERIFY_HISTORY: Verify `/HISTORY.md` contains all the current changes
-
 ## SUITE_DEVELOPER_BASELINE: Keyman Developer baseline tests
+
+- GROUP_WIN10 - to be tested on Windows 10 x64
+- GROUP_WIN11 - to be tested on Windows 11 x64
+
 - TEST_STARTS: Verify that Keyman Developer starts
 - TEST_COMPILES: Open a .kpj project, load keyboards and verify that you can compile them
 
