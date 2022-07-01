@@ -1,11 +1,9 @@
 Acceptance testing of the latest Keyman Developer alpha before going into Beta.
-Steps will be updated as-needed to match 15.0 functionality
 
 # Keyman Developer Acceptance Test Procedures #
 
 1. These test procedures are to be run before moving from alpha to beta, or beta to stable, or before PRs are merged into stable branches.
 2. Copy these checklists of tests into a new issue (for tier transitions) or a comment on the PR.
-3. When annotating results, use `>` at the start of a new line under the checkbox to note the result. (For an example, see #3973).
 
 # User Testing
 
@@ -28,8 +26,8 @@ Steps will be updated as-needed to match 15.0 functionality
 
 ## SUITE_DEVELOPER_BASELINE: Keyman Developer baseline tests
 
-- GROUP_WIN10 - to be tested on Windows 10 x64
-- GROUP_WIN11 - to be tested on Windows 11 x64
+### GROUP_WIN10 - to be tested on Windows 10 (x64)
+### GROUP_WIN11 - to be tested on Windows 11 (x64)
 
 - TEST_STARTS: Verify that Keyman Developer starts
 - TEST_COMPILES: Open a .kpj project, load keyboards and verify that you can compile them
@@ -37,7 +35,7 @@ Steps will be updated as-needed to match 15.0 functionality
 ## What's New: test new functionality
 
 ### SUITE_DEBUGGER: Test new core-based debugger
-Setup: open a reasonably complex keyboard project, load the .kmn, and press F7 to compile.
+Setup: open a reasonably complex keyboard project (eg. [Amharic](https://github.com/keymanapp/keyboards/tree/master/release/gff/gff_amharic) and [Cameroon](https://github.com/keymanapp/keyboards/tree/master/release/sil/sil_cameroon_qwerty) keyboards), load the .kmn, and press F7 to compile.
 
 - TEST_DEBUGGER_STARTS: Start debugging by pressing F5. Verify that the debugger starts and you can type with the keyboard in the debug window. Look out for any unexpected behaviour or visual oddities.
 - TEST_DEBUGGER_SINGLE_STEP: Press the Single Step button (`>>`) in the Debugger toolbar. Type a key in the debugger window. Use the debugger toolbar (`>`) button to step through the rules and verify that the matched rules are correct. Examine the Debugger State windows (Elements, Call stack, etc) to verify that the content presented at each point makes sense.
