@@ -15,6 +15,7 @@ Remember that KeymanWeb is embedded into the iOS and Android apps, thus we need 
 - **TEST_CI_IOS_MASTER:** ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_iOS_Master)/statusIcon) Verify latest CI build of [the iOS master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_iOS_Master) is successful
 - **TEST_VERIFY_HISTORY:** Verify `web/history.md` contains information on all the current changes.
 
+
 ## SUITE_DESKTOP: Desktop Platforms
 
 Ensure that all tests in the selections below are run on a representative set of the following browsers and setups:
@@ -28,7 +29,7 @@ Ensure that all tests in the selections below are run on a representative set of
 
 ### Baseline Tests 
 
-Use the `web/samples/minified.html` sample page for the following tests.
+Use the [`web/samples/minified.html`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/samples/minified.html) sample page for the following tests.
 
 * **TEST_BASELINE_ADD_SIL_IPA:** Using the "Add a keyboard by keyboard name" section, add `sil_ipa`.
   - Ensure the key sequence <kbd>n</kbd><kbd>></kbd> produces `ŋ`.
@@ -52,7 +53,7 @@ Use the `web/samples/minified.html` sample page for the following tests.
 
 ### Text Selection Tests
 
-These tests are all run with the **web_context_tests** keyboard, in the Unminified Test Page. They should be run on both INPUT and TEXTAREA elements. Press Ctrl+F5 to reload the page between tests.
+These tests are all run with the **web_context_tests** keyboard, in the [Unminified Test Page](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/testing/unminified.html). They should be run on both INPUT and TEXTAREA elements. **Press Ctrl+F5 to reload the page between tests**.
 
 * **TEST_SELECTION:** Type <kbd>a</kbd><kbd>b</kbd><kbd>c</kbd><kbd>x</kbd>. Select `bc` and type <kbd>q</kbd>. The output after the final key should be `aqx`. (This is testing selection replacement with no matching keyboard rule.)
 
@@ -70,12 +71,74 @@ These tests are all run with the **web_context_tests** keyboard, in the Unminifi
 
 ### Element Attachment Tests
 
-* **disabled_TEST_ATTACHMENT_API:** Utilize the `web/testing/attachment-api` samples page to ensure the following:
+* **TEST_ATTACHMENT_API:** Utilize the [`web/testing/attachment-api`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/testing/attachment-api/index.html?mode=auto) samples page to test the following:
   - `'auto'` attachment mode properly and automatically attaches to each dynamically-added control.
   - `'manual'` attachment mode results in a page with no KMW-activated controls.
   - Each 'attached' control functions as expected for the keyboard(s) selected.
   - KeymanWeb properly attaches to and detaches from each relevant type of control with the page's API-interface controls.
   - Confirm that the independent-keyboard management API functions correctly.
+
+### Site-based tests of attachment API
+
+All behavior exhibited here should feel "normal".  These tests are solely to ensure that nothing got accidentally broken.
+
+For each of these, make use of the [`Tests the new Attachment/Enablement API functionality`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/testing/attachment-api/?mode=auto) test page.
+
+- **TEST_NORMAL_USE**:  Ensure that the keyboard displays and works correctly when first loaded up.
+
+    1.  Click the "Create Inputs" button one time.
+    2. Click / touch the new page element.  The OSK should display.
+    3. Use the OSK to type one or two keys.  The keys should produce their expected output.
+    4. Click / touch a blank area of the page.  The OSK should automatically hide.
+
+- **TEST_ELEMENT_HOPPING**:
+
+    1.  Click the "Create Inputs" button one time and the "Create Textarea" button one time.
+    2. Click / touch the first of the new page elements.  The OSK should display.
+    3. Click / touch the other page element.  The OSK should remain visible.
+    4. Click / tough the first element again.  The OSK should remain visible.
+    5. Click / touch a blank area of the page.  The OSK should automatically hide.
+
+- **TEST_SPECIFIC_KEYBOARDS**:
+
+    1.  Click the "Create Inputs" button three times.
+    2. Click / touch `Dynamic area #0.`
+    3. Click the element's "Set to Dzongkha" button.
+    4. Change the keyboard to French.
+    5. Click `Dynamic area #1`'s "Set to Dzongkha button.
+    6. Click `Dynamic area #1`.  The Dzongkha keyboard should be displayed.
+    7. Click `Dynamic area #2`.
+    8. Change the keyboard to Lao.
+    9. Click `Dynamic area #0.`  The French keyboard should be displayed.
+    10. Click `Dynamic area #2.`  The Lao keyboard should be displayed.
+    11. Click `Dynamic area #1.`  The Dzongkha keyboard should be displayed.
+    12. Click `Dynamic area #0`'s "Clear Keyboard" button.
+    13. Click `Dynamic area #0.`  The Lao keyboard should be displayed.
+  
+### Tests CJK keyboard functionality
+
+Use the standard "Test unminified KeymanWeb" page.
+
+- **TEST_JAPANESE_TYPING**:  Verify that a CJK keyboard still works.
+
+  1. Under "Add a keyboard by keyboard name", type `japanese`, then click Add.
+  2. Select the Japanese keyboard.  The OSK should change shape notably:
+  
+    <img width="347" alt="image" src="https://user-images.githubusercontent.com/25213402/131969825-d6705f1a-abef-4059-842f-e387e57ae67b.png">
+    
+  3. Type `a`.  A "picker" displaying a few options should display:
+
+    <img width="460" alt="image" src="https://user-images.githubusercontent.com/25213402/131969902-1be50127-d09d-40be-9fce-b3b6b8840cf0.png">
+    
+  4. Type `2`.  The second option should replace the context.
+
+- **TEST_JAPANESE_FOCUS**:  Verify that a CJK keyboard is shown and hidden properly without interfering with a page's UX.
+
+  1. Select the page's textarea element.  The OSK's title bar should appear (as with step 2 for the `_TYPING` test).
+  2. Click a blank area on the page.  The OSK should automatically hide and the caret should disappear from the textarea.
+    -  Just in case, "caret":  the blinking vertical line segment that lets you know where new characters will appear in the context.
+  3. Select the page's input field (the second editable control).  The OSK should reappear under the newly-selected control.
+  4. Select the page's textarea element again.  The OSK should remain visible, and the caret should move from the input control to the textarea control.
 
 ## SUITE_TOUCH: Touch platform tests
 
@@ -90,7 +153,7 @@ Ensure that all tests in the selections below are run on a representative set of
 
 ### Baseline Tests 
 
-Use the `web/samples/minified.html` sample page for the following tests.
+Use the [`web/samples/minified.html`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/samples/minified.html) sample page for the following tests.
 
 * **TEST_BASELINE_ADD_SIL_IPA:** Using the "Add a keyboard by keyboard name" section, add `sil_ipa`.
   - For physical devices, ensure the key sequence <kbd>n</kbd><kbd>></kbd> produces `ŋ`.
@@ -122,9 +185,45 @@ Use the `web/samples/minified.html` sample page for the following tests.
 
 ### Element Attachment Tests
 
-* **disabled_TEST_ATTACHMENT_API:** Utilize the `web/testing/attachment-api` samples page to ensure the following:
+* **TEST_ATTACHMENT_API:** Utilize the [`web/testing/attachment-api`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/testing/attachment-api/index.html?mode=auto) samples page to test the following:
   - `'auto'` attachment mode properly and automatically attaches to each dynamically-added control.
   - `'manual'` attachment mode results in a page with no KMW-activated controls.
   - Each 'attached' control functions as expected for the keyboard(s) selected.
   - KeymanWeb properly attaches to and detaches from each relevant type of control with the page's API-interface controls.
   - Confirm that the independent-keyboard management API functions correctly.
+
+### Site-based tests of attachment API
+All behavior exhibited here should feel "normal".  These tests are solely to ensure that nothing got accidentally broken.
+
+For each of these, make use of the [`Tests the new Attachment/Enablement API functionality`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/testing/attachment-api/?mode=auto) test page.
+
+- **TEST_NORMAL_USE**:  Ensure that the keyboard displays and works correctly when first loaded up.
+
+  1.  Click the "Create Inputs" button one time.
+  2. Click / touch the new page element.  The OSK should display.
+  3. Use the OSK to type one or two keys.  The keys should produce their expected output.
+  4. Click / touch a blank area of the page.  The OSK should automatically hide.
+
+- **TEST_ELEMENT_HOPPING**:
+
+  1.  Click the "Create Inputs" button one time and the "Create Textarea" button one time.
+  2. Click / touch the first of the new page elements.  The OSK should display.
+  3. Click / touch the other page element.  The OSK should remain visible.
+  4. Click / tough the first element again.  The OSK should remain visible.
+  5. Click / touch a blank area of the page.  The OSK should automatically hide.
+
+- **TEST_SPECIFIC_KEYBOARDS**:
+
+  1.  Click the "Create Inputs" button three times.
+  2. Click / touch `Dynamic area #0.`
+  3. Click the element's "Set to Dzongkha" button.
+  4. Change the keyboard to French.
+  5. Click `Dynamic area #1`'s "Set to Dzongkha button.
+  6. Click `Dynamic area #1`.  The Dzongkha keyboard should be displayed.
+  7. Click `Dynamic area #2`.
+  8. Change the keyboard to Lao.
+  9. Click `Dynamic area #0.`  The French keyboard should be displayed.
+  10. Click `Dynamic area #2.`  The Lao keyboard should be displayed.
+  11. Click `Dynamic area #1.`  The Dzongkha keyboard should be displayed.
+  12. Click `Dynamic area #0`'s "Clear Keyboard" button.
+  13. Click `Dynamic area #0.`  The Lao keyboard should be displayed.
