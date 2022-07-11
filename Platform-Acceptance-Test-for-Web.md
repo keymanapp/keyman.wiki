@@ -29,7 +29,7 @@ Ensure that all tests in the selections below are run on a representative set of
 
 ### Baseline Tests 
 
-Use the [`web/samples/minified.html`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/samples/minified.html) sample page for the following tests.
+Use the [`web/samples/minified.html`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/samples/minified.html) sample page for the following tests.
 
 * **TEST_BASELINE_ADD_SIL_IPA:** Using the "Add a keyboard by keyboard name" section, add `sil_ipa`.
   - Ensure the key sequence <kbd>n</kbd><kbd>></kbd> produces `ŋ`.
@@ -53,7 +53,7 @@ Use the [`web/samples/minified.html`](https://build.palaso.org/repository/downlo
 
 ### Text Selection Tests
 
-These tests are all run with the **web_context_tests** keyboard, in the [Unminified Test Page](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/testing/unminified.html). They should be run on both INPUT and TEXTAREA elements. **Press Ctrl+F5 to reload the page between tests**.
+These tests are all run with the **web_context_tests** keyboard, in the [Unminified Test Page](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/testing/unminified.html). They should be run on both INPUT and TEXTAREA elements. **Press Ctrl+F5 to reload the page between tests**.
 
 * **TEST_SELECTION:** Type <kbd>a</kbd><kbd>b</kbd><kbd>c</kbd><kbd>x</kbd>. Select `bc` and type <kbd>q</kbd>. The output after the final key should be `aqx`. (This is testing selection replacement with no matching keyboard rule.)
 
@@ -71,7 +71,7 @@ These tests are all run with the **web_context_tests** keyboard, in the [Unminif
 
 ### Element Attachment Tests
 
-* **TEST_ATTACHMENT_API:** Utilize the [`web/testing/attachment-api`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/testing/attachment-api/index.html?mode=auto) samples page to test the following:
+* **TEST_ATTACHMENT_API:** Utilize the [`web/testing/attachment-api`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/testing/attachment-api/index.html?mode=auto) samples page to test the following:
   - `'auto'` attachment mode properly and automatically attaches to each dynamically-added control.
   - `'manual'` attachment mode results in a page with no KMW-activated controls.
   - Each 'attached' control functions as expected for the keyboard(s) selected.
@@ -82,7 +82,7 @@ These tests are all run with the **web_context_tests** keyboard, in the [Unminif
 
 All behavior exhibited here should feel "normal".  These tests are solely to ensure that nothing got accidentally broken.
 
-For each of these, make use of the [`Tests the new Attachment/Enablement API functionality`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/testing/attachment-api/?mode=auto) test page.
+For each of these, make use of the [`Tests the new Attachment/Enablement API functionality`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/testing/attachment-api/?mode=auto) test page.
 
 - **TEST_NORMAL_USE**:  Ensure that the keyboard displays and works correctly when first loaded up.
 
@@ -153,7 +153,7 @@ Ensure that all tests in the selections below are run on a representative set of
 
 ### Baseline Tests 
 
-Use the [`web/samples/minified.html`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/samples/minified.html) sample page for the following tests.
+Use the [`web/samples/minified.html`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/samples/minified.html) sample page for the following tests.
 
 * **TEST_BASELINE_ADD_SIL_IPA:** Using the "Add a keyboard by keyboard name" section, add `sil_ipa`.
   - For physical devices, ensure the key sequence <kbd>n</kbd><kbd>></kbd> produces `ŋ`.
@@ -185,7 +185,7 @@ Use the [`web/samples/minified.html`](https://build.palaso.org/repository/downlo
 
 ### Element Attachment Tests
 
-* **TEST_ATTACHMENT_API:** Utilize the [`web/testing/attachment-api`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/testing/attachment-api/index.html?mode=auto) samples page to test the following:
+* **TEST_ATTACHMENT_API:** Utilize the [`web/testing/attachment-api`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/testing/attachment-api/index.html?mode=auto) samples page to test the following:
   - `'auto'` attachment mode properly and automatically attaches to each dynamically-added control.
   - `'manual'` attachment mode results in a page with no KMW-activated controls.
   - Each 'attached' control functions as expected for the keyboard(s) selected.
@@ -195,7 +195,7 @@ Use the [`web/samples/minified.html`](https://build.palaso.org/repository/downlo
 ### Site-based tests of attachment API
 All behavior exhibited here should feel "normal".  These tests are solely to ensure that nothing got accidentally broken.
 
-For each of these, make use of the [`Tests the new Attachment/Enablement API functionality`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/321013:id/testing/attachment-api/?mode=auto) test page.
+For each of these, make use of the [`Tests the new Attachment/Enablement API functionality`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/testing/attachment-api/?mode=auto) test page.
 
 - **TEST_NORMAL_USE**:  Ensure that the keyboard displays and works correctly when first loaded up.
 
