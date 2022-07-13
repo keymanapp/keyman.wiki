@@ -6,19 +6,19 @@
 
 
 ## Gather Assets for Testing ##
-- [ ] Physical Android phone (record device's Android -- version 5.0 Lollipop or later)
+- [ ] Physical Android phone (record device's Android -- versions 5, 8 and 11)
 - [ ] External Bluetooth or USB QWERTY keyboard
 - [ ] External Bluetooth or USB AZERTY keyboard (European AZERTY layout with 102nd key)
 
 ## Setup Steps ##
   1. Uninstall previous version of Keyman on the device (don't forget to reset user settings for the app; in Android Pie: Settings>Storage>Other apps>Keyman>Clear Data)
-  2. Install test build APK
+  2. Install test build APK off of [TBD](TBD)
   3. Accept all the Android permission requests for storage (applies to Android 6.0 Marshmallow onward)
-  
+
 # User Testing
 ## SUITE_INSPECT: Visual Inspection of master branch
 - **TEST_CI_WEB_MASTER**: Verify latest CI Android build of master is successful on https://status.keyman.com/
-- **TEST_VERIFY_HISTORY**: Verify `/history.md` contains all the current changes
+- **TEST_VERIFY_HISTORY**: Verify [`HISTORY.md`](https://github.com/keymanapp/keyman/blob/chore/web/no-more-lerna/HISTORY.md) contains all the current changes
 
 ## SUITE_MENU_FUNCTIONALITY: Menu Functionality Tests ##
 <details>
@@ -57,9 +57,7 @@
   </details>
 
 - **TEST_INSTALL_KD:** This menu is accessed via **Get Started** menu or the Settings button-->"Install Keyboard or Dictionary"
-  <details>
-  <summary>Expand to see how to do and verify this</summary>
-  
+
   1. On the device, enable internet connectivity
   2. Touch "Install from keyman.com"
   3. Verify a new keyboard can be downloaded and selected
@@ -67,12 +65,13 @@
   5. From "Install Keyboard or Dictionary", touch "Install from keyman.com"
   6. Verify device displays a message "Cannot connect to Keyman server!"
   7. On the device, re-enable internet connectivity
-  </details>
+
+<br/>
 
 - **TEST_KEYMAN_SETTTINGS:**
   <details>
   <summary>Expand to see how to do and verify this</summary>
-  
+
   1. From "Settings" --> "Installed Languages"
   2. Select "English" --> English Settings
   3. Select keyboard settings menu
@@ -90,46 +89,59 @@
   15. Add/Remove dictionaries - validate
   16. If multiple dictionaries are available, test swapping between them
   </details>
-  
-- **TEST_SHARE:** Type and verify text can be shared to external app 
+
+<br/>
+
+- **TEST_SHARE:** Type and verify text can be shared to external app
 
 - **TEST_KEYMAN_BROWSER:** Keyman Browser ###
-  <details>
-  <summary>Expand to see how to do and verify this</summary>
 
   1. On default page, click on text field and set system keyboard to Keyman
   2. Verify can type with Keyman as system keyboard
   3. Close and reopen Keyman app
-  </details>
+
+<br/>
 
 - **TEST_TEXT_SIZE:** Verify text can be rescaled from Text Size 16 to 72
-  
+
 - **TEST_CLEAR_TEXT:** Verify text can be cleared
-  
+
 - **TEST_INFO:**
-  <details>
-  <summary>Expand to see how to do and verify this</summary>
-  
+
   1. From the device, disable internet access
   2. From the Keyman app menu, select "Info"
   3. Verify Keyman for Android version appears at the bottom of the screen
   4. Verify Keyman for Android help documentation is displayed.
   5. From the device, enable internet access
-  </details>
+
+<br/>
 
 - **TEST_INSTALL_UPDATES:** This menu option only appears when a language resource (keyboard or lexical-model) update is available
   <details>
   <summary>Expand to see how to do and verify this</summary>
-  
-  1. Click on "Install Updates"
-  2. Accept "Download" on the dialogue
-  3. Verify resource is updated after background download complete
+
+  1. Download an [old version of sil_cameroon_qwerty](https://downloads.keyman.com/keyboards/sil_cameroon_qwerty/6.0.4/sil_cameroon_qwerty.kmp)
+  2. On the device, set airplane mode on (turns off internet access)
+  3. On the device, go to settings, and manually set the date to 1 year in the past (e.g. May 2021)
+  4. Start Keyman for Android
+  5. From the Keyman Settings, install the local kmp file sil_cameroon_qwerty.kmp (will be an old version 6.0.4)
+  6. Close Keyman
+  7. On the device, go to settings and set the date to automatically update from internet
+  8. On the device, turn off airplane mode (turns on internet access)
+  9. On the device, go to settings and verify the date is updated
+  10. Launch Keyman for Android
+  11. Dismiss "Get Started" and wait for the catalog to update
+  12. After a while, there should be a notification of a keyboard update being available
+  13. At the bottom of the Keyman overflow menu, verify keyboard update is available
+  14. Click on "Install Updates"
+  15. Accept "Download" on the dialogue
+  16. Verify resource is updated after background download complete
   </details>
-  
+
+<br/>
+
 - **TEST_CHANGE_DISPLAY_LANG:** This tests changing the display language for the App and assumes starting with English locale
-  <details>
-  <summary>Expand to see how to do and verify this</summary>
-  
+
   1. From "Settings" --> "Display Language"
   2. Select "Khmer"
   3. From "Settings" --> Verify menu selections in Khmer
@@ -139,12 +151,13 @@
   7. If the string is translated, the first row should be "Default Locale" in Khmer
   8. Select "English"
   9. Verify the app reloads in English
-  </details>
+
+<br/>
 
 - **TEST_ADJUST_K_HEIGHT:** This menu option allows the user to adjust the OSK height for the current orientation (portrait or landscape). The customized height is saved as a preference
   <details>
   <summary>Expand to see how to do and verify this</summary>
-  
+
   1. Have the device in portrait orientation
   2. From "Settings" --> "Adjust keyboard height"
   3. On the menu, drag the OSK height to change the keyboard height
@@ -164,10 +177,12 @@
   17. Rotate the device back to portrait orientation
   </details>
 
+<br/>
+
 - **TEST_SPACEBAR_CAPTION:** This menu option allows the user to adjust the label displayed on the keyboard spacebar
   <details>
   <summary>Expand to see how to do and verify this</summary>
-  
+
   1. Select the default SIL EuroLatin keyboard
   2. From "Settings" --> Spacebar caption
   3. On the menu, select "Language"
@@ -204,11 +219,12 @@
 ### In-app Keyboards
 These tests are run in the context of typing in the Keyman app
 
-- **TEST_INAPP_LATIN_KEYBOARD:** English(EuroLatin SIL)
+<details>
+<summary>click to expand</summary>
+
+- **TEST_INAPP_LATIN_KEYBOARD_PORTRAIT:** English(EuroLatin SIL)
   In portrait orientation, verify OSK is visible and fills the width the bottom of the screen
-  <details>
-  <summary>Expand to see how to do and verify this</summary>
-  
+
   1. Verify long-press `q` key works
   2. Verify long-press `p` key works
   3. Verify uppercase layer can be selected via `SHIFT`
@@ -217,26 +233,71 @@ These tests are run in the context of typing in the Keyman app
   6. Verify long-press `0` key works
   7. Verify backspace, space, and enter keys work
   8. Verify *Khmer* -> *Khmer Angkor* keyboard can be added via Settings menu
-  9.  Repeat in landscape orientation
-  </details>
+
+<br/>
+
+- **TEST_INAPP_LATIN_KEYBOARD_LANDSCAPE:** English(EuroLatin SIL)
+  In portrait orientation, verify OSK is visible and fills the width the bottom of the screen
+
+  1. Verify long-press `q` key works
+  2. Verify long-press `p` key works
+  3. Verify uppercase layer can be selected via `SHIFT`
+  4. Verify number layer can be selected via `123`
+  5. Verify long-press `1` key works
+  6. Verify long-press `0` key works
+  7. Verify backspace, space, and enter keys work
+  8. Verify *Khmer* -> *Khmer Angkor* keyboard can be added via Settings menu
+
+<br/>
+
+- **TEST_INAPP_LONG_PRESS:** English(EuroLatin SIL)
+
+  Type on the OSK using the following scenarios and verify expected output:
+  1. Clicking a suggestion on the suggestion banner - should insert the suggestion
+  2. short-press a key and release - should insert the base key
+  3. long-press a key, select a long-press key, and release - should insert the long-press key
+  4. long-press a key, while keeping the finger down, move off the long-press options, and release - should **not** output
+  5. long-press a key, while keeping the finger down, move off the long-press options, then move back on a long-press option so it's highlighted, and release - should output the long-press key
+  6. quickly type a long paragraph (e.g. repeat the word "reply") - verify long-press keys don't get stuck (displayed when not touching a key)
+
+<br/>
 
 - **TEST_INAPP_NON_LATIN_KEYBOARD:** Non-Latin script Keyboard
-  <details>
-  <summary>Expand to see how to do and verify this</summary>
 
   1. In the app, add/select a random non-Latin script keyboard
   2. Verify OSK is visible
   3. Test several keys and modifiers and verify Latin characters are not appearing.
-  </details>
+
+<br/>
+
+- **TEST_INAPP_ROTATE_P-TO-L**:
+
+  1. With Keyman not active, load it in a portrait orientation.
+  2. Once loaded, rotate the device to a landscape orientation.
+      - On Android devices, you may need to press something like this for the rotation to occur:
+      - The test "passes" if the OSK rotates properly.
+
+<br/>
+
+- **TEST_INAPP_ROTATE_L-TO-P**:
+
+  1. With Keyman not active, load it in a landscape orientation.
+  2. Once loaded, rotate the device to a portrait orientation.
+      - On Android devices, you may need to press something like this for the rotation to occur:
+      - The test "passes" if the OSK rotates properly.
+
+</details>
+<br/>
 
 ### System Keyboards
 These tests are run with Keyman selected as a system keyboard, and in the context of typing in an external app (like Google Keep)
 
-- **TEST_SYSTEM_LATIN_KEYBOARD:** English (EuroLatin SIL)
+<details>
+<summary>click to expand</summary>
+
+- **TEST_SYSTEM_LATIN_KEYBOARD_PORTRAIT:** English (EuroLatin SIL)
  In portrait orientation, verify OSK is visible and fills the width the bottom of the screen
-  <details>
-  <summary>Expand to see how to do and verify this</summary>
- 
+
   1. Verify long-press `q` key works
   2. Verify long-press `p` key works
   3. Verify uppercase layer can be selected via `SHIFT`
@@ -245,14 +306,38 @@ These tests are run with Keyman selected as a system keyboard, and in the contex
   6. Verify long-press `0` key works
   7. Verify backspace, space, and enter keys work
   8. Verify can change to random non-Latin script keyboard via globe button
-  9. Repeat in landscape orientation
-  </details>
-  
+
+<br/>
+
+- **TEST_SYSTEM_LATIN_KEYBOARD_LANDSCAPE:** English(EuroLatin SIL)
+  In portrait orientation, verify OSK is visible and fills the width the bottom of the screen
+
+  1. Verify long-press `q` key works
+  2. Verify long-press `p` key works
+  3. Verify uppercase layer can be selected via `SHIFT`
+  4. Verify number layer can be selected via `123`
+  5. Verify long-press `1` key works
+  6. Verify long-press `0` key works
+  7. Verify backspace, space, and enter keys work
+  8. Verify *Khmer* -> *Khmer Angkor* keyboard can be added via Settings menu
+
+<br/>
+
+- **TEST_SYSTEM_LONG_PRESS:** English(EuroLatin SIL)
+
+  Type on the OSK using the following scenarios and verify expected output:
+  1. Clicking a suggestion on the suggestion banner - should insert the suggestion
+  2. short-press a key and release - should insert the base key
+  3. long-press a key, select a long-press key, and release - should insert the long-press key
+  4. long-press a key, while keeping the finger down, move off the long-press options, and release - should **not** output
+  5. long-press a key, while keeping the finger down, move off the long-press options, then move back on a long-press option so it's highlighted, and release - should output the long-press key
+  6. quickly type a long paragraph (e.g. repeat the word "reply") - verify long-press keys don't get stuck (displayed when not touching a key)
+
+<br/>
+
 - **TEST_KEYBOARD_PICKER:** Keyboard Picker menu to switch input method
 This tests the Keyboard Picker menu which lists other system input methods at the bottom of the menu. These appear only in Keyman system keyboard
-  <details>
-  <summary>Expand to see how to do and verify this</summary>
-  
+
   1. With only 1 Keyman keyboard installed and selected as a system keyboard, long-press and release the the globe button
   2. Verify the bottom of the Keyboards picker menu lists other available input methods
   3. Click on one of the other input methods
@@ -260,13 +345,32 @@ This tests the Keyboard Picker menu which lists other system input methods at th
   5. On the device's Settings, select Keyman as the input method
   6. On the Keyman keyboard, short-press and release the globe button
   7. Verify the previous input method is selected
-  </details>
+
+<br/>
+
+- **TEST_SYSTEM_ROTATE_P-TO-L**:
+
+  1. With Keyman not active, load it in a portrait orientation.
+  2. Once loaded, rotate the device to a landscape orientation.
+      - On Android devices, you may need to press something like this for the rotation to occur:
+      - The test "passes" if the OSK rotates properly.
+
+<br/>
+
+- **TEST_SYSTEM_ROTATE_L-TO-P**:
+
+  1. With Keyman not active, load it in a landscape orientation.
+  2. Once loaded, rotate the device to a portrait orientation.
+      - On Android devices, you may need to press something like this for the rotation to occur:
+      - The test "passes" if the OSK rotates properly.
+
+<br/>
 
 - **TEST_EXT_BLUETOOTH_KEYBOARD:** External (Bluetooth) keyboard
 This test is run with an external keyboard (USB or bluetooth) connected to the device
   <details>
   <summary>Expand to see how to do and verify this</summary>
-  
+
   1. Start with English(EuroLatin SIL) as the selected keyboard
   2. On the device's Settings, show the input method (OSK)
   3. Verify can type with numbers, letters, and punctuation
@@ -283,9 +387,7 @@ This test is run with an external keyboard (USB or bluetooth) connected to the d
 
 - **TEST_EXT_AZERTY_KEYBOARD:** External European AZERTY keyboard
 This test is run with an external European AZERTY keyboard paired to the device. It should contain the 102nd key `<>` on the bottom row next to the left-shift.
-  <details>
-  <summary>Expand to see how to do and verify this</summary>
-  
+
   1. Start Keyman and install the French Basic keyboard
   2. From the physical keyboard, type on the top letter row (azerty)
   3. Verify `azerty` appears
@@ -294,14 +396,15 @@ This test is run with an external European AZERTY keyboard paired to the device.
   6. Type shift-102nd key
   7. Verify `>` appears
   </details>
-  
 </details>
+
+<br/>
 
 ----
 
 ## SUITE_KB_DISTRIBUTION: Ad-hoc Keyboard Distribution Tests
 <details>
-<summary>Expand to see how to do and verify this</summary>
+<summary>click to expand</summary>
 
 ## Various versions of Androids
   UI for these tests assume default English locale
@@ -310,13 +413,10 @@ This test is run with an external European AZERTY keyboard paired to the device.
   * GROUP_ANDROID_11
 
 - **TEST_KMP_DISTRIBUTION** KMP distribution
-  <details>
-  <summary>Expand to see how to do and verify this</summary>
-  
+
   1. Reset app settings (in Android Pie: Settings>Storage>Other apps>Keyman>Clear Storage)
   2. Verify kmp [distribution](https://help.keyman.com/developer/current-version/guides/distribute/) successfully installs<br/>
    Example: [Khmer Angkor](https://downloads.keyman.com/keyboards/khmer_angkor/1.0.2/khmer_angkor.kmp)
   3. Verify kmp successfully installs from Settings --> Install Keyboard or Dictionary --> Install from local file
-  </details>
+
 </details>
-  
