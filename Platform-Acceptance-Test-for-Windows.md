@@ -281,7 +281,7 @@ The _shift_frees_caps.kmp_ keyboard will enable caps lock by pressing the `CapsL
    
   ![Search_bar](https://user-images.githubusercontent.com/58423624/152917408-785a34be-ad1e-4e06-bcc6-bea2bd86d70d.png)
 
-- **TEST_ DOUBLE_PROCESSING_NOTEPAD**:
+- **TEST_DOUBLE_PROCESSING_NOTEPAD**:
   1. Open Notepad
   2. Start Keyman
   2. Select the EuroLatin Keyboard
