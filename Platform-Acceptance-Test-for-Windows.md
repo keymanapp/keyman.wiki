@@ -375,19 +375,19 @@ This keyboard will display the IMX window as soon as a string the matches the pi
 
 For all these tests install the Simplified Chinese Keyboard cs-pinyin.cmp found [here](https://keyman.com/keyboards/cs-pinyin)
 
-* **TEST_ SIMPLIFIED_CHINESE_SINGLE**:
+* **TEST_SIMPLIFIED_CHINESE_SINGLE**:
     Using Notepad or equivalent.
     - Type `o`  - The IMX window should appear
     - Choose the 4th option
     - Expected result: 喔
 
-* **TEST_ SIMPLIFIED_CHINESE_MULTIPLE**:
+* **TEST_SIMPLIFIED_CHINESE_MULTIPLE**:
     Using Notepad or equivalent.
     - Type `h` `a` `n` `z` `i`  - The IMX window will appear and in the top left the letters `hanzi` will be present
     - Choose the 5th option
     - Expected result: 汉字变换
 
-* **TEST_ SIMPLIFIED_CHINESE_BACKSPACE_1**:
+* **TEST_SIMPLIFIED_CHINESE_BACKSPACE_1**:
     Using Notepad or equivalent.
     This is to test the backspace occurring mid pinyin sequence before a character is output to the app
     - Type `h` `a` `n` `z` `i` - The IMX window will appear and in the top left the letters `hanzi` will be present
@@ -395,7 +395,7 @@ For all these tests install the Simplified Chinese Keyboard cs-pinyin.cmp found 
     - Choose the 5th option
     - Expected result: 汗
 
-* **TEST_ SIMPLIFIED_CHINESE_BACKSPACE_2**:
+* **TEST_SIMPLIFIED_CHINESE_BACKSPACE_2**:
     Using Notepad or equivalent.
     This is to test the backspace of already output characters.
     - Type `h` `a` `n` `z` `i` - The IMX window will appear and in the top left the letters `hanzi` will be present.
