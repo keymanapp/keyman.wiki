@@ -391,7 +391,7 @@ Run the following tests in a terminal window.
 
   - Verify no errors are displayed
   - Verify the directory and files in `/usr/lib/python3/dist-packages/keyman_config` are gone
-  - Verify that the user installed keyboards didn't get removed, i.e. the subdirectories under `~/.local/share/keyman` still exist and still contain the `*.kmp` and other files.
+  - Verify that the user installed keyboards didn't get removed, i.e. the subdirectories under `~/.local/share/keyman` still exist and still contain the `*.kmx` and other files.
 
 ## SUITE_UPDATE: Update an existing installation
 
