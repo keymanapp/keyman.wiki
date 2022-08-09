@@ -101,7 +101,7 @@ Either VM or physical machine will work.
 
   - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
   - On Wasta Linux, open IBus Keyboards instead --> Input Method tab
-  
+
 - [ ] Add the ppa (for pre-beta tests, replace `keyman-beta` with `keyman-alpha`):
 
   ```bash
@@ -375,6 +375,12 @@ Run the following tests in a terminal window.
 - **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
 - **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
+### Sanity check
+
+Run `apt list python3-keyman-config`. The output should contain `[installed,automatic]`.
+If it's just `[installed]`, then go back to the [Setup Steps](#setup-steps) and uninstall
+Keyman. Afterwards run `sudo apt install keyman` before running the following tests.
+
 ### Tests
 
 - **TEST_UNINSTALL:** Remove the keyman package
@@ -446,7 +452,7 @@ Run the following tests in a terminal window.
 
 - **TEST_UPGRADE**: Upgrade Keyman
 
-  - Run the following command:  
+  - Run the following command:
     ```bash
     sudo apt update
     sudo apt upgrade
