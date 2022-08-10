@@ -205,6 +205,8 @@ the bot:
 A comment can have other content as well as the control command, but the command
 should be on a line on its own.
 
+An individual test can be skipped by setting the state `SKIPPED`.
+
 # Instructions for testers
 
 * Links to pull requests and issues that require testing:
@@ -220,7 +222,7 @@ should be on a line on its own.
 
   notes
   ```
-* The state can be `OPEN`, `PASSED`, `FAILED` or `BLOCKED`.
+* The state can be `OPEN`, `PASSED`, `FAILED`, `SKIPPED` or `BLOCKED`.
 * The optional `summary` should be a one line note about how the test went
 * The optional `notes` content can contain additional detail about the
   test, including images, etc. You can choose to collapse the content if you
