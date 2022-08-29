@@ -435,6 +435,7 @@ Expected Result: "no foo.foo.no foo"
 2. Open Notepad
 3. Select  043 - output and keystroke.kmx as the current keyboard.
 4. Type <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd>
+
 Expected Result: "abd3"
 
 **TEST_OUTPUT_KEYSTROKE_INVALID_CONTEXT**
@@ -443,8 +444,9 @@ Expected Result: "abd3"
 2. Open Notepad
 3. Select  043 - output and keystroke.kmx as the current keyboard.
 4. Type <kbd>1</kbd><kbd>2</kbd><kbd>Enter</kbd><kbd>3</kbd>
-Expected Result: 
-"abc
+
+Expected Result: \
+"abc\
 3"
 
 **TEST_DEADKEY_AND_CONTEXT**
@@ -452,6 +454,7 @@ Expected Result:
 2. Open Notepad
 3. Select  045 - deadkey and context.kmx as the current keyboard.
 4. Type <kbd>y</kbd><kbd>z</kbd><kbd>Shift</kbd>+<kbd>/</kbd>
+
 Expected Result: "correct"
 
 </details>  
