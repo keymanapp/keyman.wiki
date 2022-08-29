@@ -405,3 +405,53 @@ For all these tests install the Simplified Chinese Keyboard cs-pinyin.cmp found 
     - Expected result: 汉字
 
 </details>  
+
+## SUITE_STORE_AND_CONTEXT
+
+Test the options keyboard stores and context updating as a result of keystroke input.  Introduced after #7077 and #7809 there are more tests on those PRs.
+
+- GROUP_WIN10
+- GROUP_WIN11
+
+#### Test cases
+
+<details>
+<summary>click to expand</summary>
+
+The key referred to as "enter" is alternatively labelled "return" on some keyboards.
+
+Keyboards for the following test are found in the zip file [store_context_kbd.zip](https://github.com/keymanapp/keyman/files/9441852/store_context_kbd.zip)
+
+**TEST_21_OPTION_STORE:**
+1. Install **021 - options.kmx**
+2. Open Notepad
+3. Select  021-options.kmx as the current keyboard.
+4. Type <kbd>a</kbd><kbd>1</kbd><kbd>a</kbd><kbd>0</kbd><kbd>a</kbd>
+
+Expected Result: "no foo.foo.no foo"
+
+**TEST_OUTPUT_KEYSTROKE**
+1. Install **043 - output and keystroke.kmx**
+2. Open Notepad
+3. Select  043 - output and keystroke.kmx as the current keyboard.
+4. Type <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd>
+Expected Result: "abd3"
+
+**TEST_OUTPUT_KEYSTROKE_INVALID_CONTEXT**
+
+1. If not installed from the previous test - Install **043 - output and keystroke.kmx**
+2. Open Notepad
+3. Select  043 - output and keystroke.kmx as the current keyboard.
+4. Type <kbd>1</kbd><kbd>2</kbd><kbd>Enter</kbd><kbd>3</kbd>
+Expected Result: 
+"abc
+3"
+
+**TEST_DEADKEY_AND_CONTEXT**
+1. Install **045 - deadkey and context.kmx**
+2. Open Notepad
+3. Select  045 - deadkey and context.kmx as the current keyboard.
+4. Type <kbd>y</kbd><kbd>z</kbd><kbd>Shift</kbd>+<kbd>/</kbd>
+Expected Result: "correct"
+
+</details>  
