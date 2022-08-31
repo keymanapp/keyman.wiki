@@ -420,3 +420,48 @@ This test is run with an external European AZERTY keyboard paired to the device.
   3. Verify kmp successfully installs from Settings --> Install Keyboard or Dictionary --> Install from local file
 
 </details>
+
+## SUITE_KNOWN_BUGS: drawn from a list of [bugs](https://github.com/keymanapp/keyman/issues/7161)
+<details>
+<summary>click to expand</summary>
+
+## Various versions of Androids
+  UI for these tests assume default English locale
+  * GROUP_ANDROID_5
+  * GROUP_ANDROID_8
+  * GROUP_ANDROID_11
+
+- **TEST_GLOBE_KEY** Holding backspace should not trigger a longpress on another random key ([7155](https://github.com/keymanapp/keyman/issues/7155))
+
+  1. In the Keyman app with the default sil_euro_latin keyboard and lexical model enabled, start typing a word
+  2. Accept a suggestion
+  3. Type another letter
+  4. Hold the backspace key
+  5. The previous letter is deleted
+  6. Observe the longpress menu of the previous letter appearing
+  7. `FAIL` this test if the longpress menu of the previous letter appears
+
+- **TEST_FLICKER_BANNER** unnecessary flicker on banner while typing ([7162](https://github.com/keymanapp/keyman/issues/7162))
+
+  1. In the Keyman app with the default sil_euro_latin keyboard and lexical model enabled, start typing "Fascinating"
+  2. observe whether or not the suggestion banner is flickering on each keystroke.
+  3. If flickering happens, `FAIL` this test.
+
+- **TEST_SUGGESTION_NO_CAPITAL** Initial suggestions when starting a new field are not always Initial cased ([7165](https://github.com/keymanapp/keyman/issues/7165))
+
+  1. In the Keyman app with the default sil_euro_latin keyboard and lexical model enabled, start typing some text (any text really)
+  2. Clear the text using the option from the top right menu and observe the suggestion banner
+  3. If the banner doesn't suggest words with capitalization, `FAIL` this test.
+
+- **TEST_BROKEN_SUGGESTION** selecting the "undo" suggestion breaks subsequent input ([7167](https://github.com/keymanapp/keyman/issues/7167))
+
+
+When we select the "undo" suggestion that becomes available with <kbd>Backspace</kbd> after accepting a suggestion, on the next keystroke Keyman inserts a broken suggestion.
+
+1. In Keyman for Android, type <kbd>P</kbd><kbd>r</kbd><kbd>o</kbd><kbd>b</kbd>.
+2. Select `Problem` from banner.
+3. Press <kbd>Backspace</kbd>, then select `"Prob"` (undoing the last suggestion).
+4. Then press <kbd>Spacebar</kbd>.
+5. If `Prob ` is shown, PASS this test; otherwise if `Prothe ` or `Problem `!
+
+</details>
