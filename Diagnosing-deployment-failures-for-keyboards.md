@@ -10,6 +10,6 @@ Every now and then it is possible for a deployment to fail. This notes a few ste
 8. Check api.keyman.com azure control -- web job for database build to review build logs
 9. Download https://downloads.keyman.com/data/keyboard_info.zip to look at .keyboard_info and verify its contents
 10. Check cloudflare caching (there may be pages to purge?)
-11. On api.keyman.com azure control, check D:\home\site\wwwroot\.data\keyboard_info\_name_.keyboard_info and verify its contents
+11. On api.keyman.com azure control, check `D:\home\site\wwwroot\.data\keyboard_info\_name_.keyboard_info` and verify its contents
 
 ![image](https://user-images.githubusercontent.com/4498365/187780909-84c7faa9-c186-45e2-b8a5-3e3d88d40db1.png)
