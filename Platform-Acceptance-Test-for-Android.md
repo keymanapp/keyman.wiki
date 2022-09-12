@@ -455,13 +455,51 @@ This test is run with an external European AZERTY keyboard paired to the device.
 
 - **TEST_BROKEN_SUGGESTION** selecting the "undo" suggestion breaks subsequent input ([7167](https://github.com/keymanapp/keyman/issues/7167))
 
+  When we select the "undo" suggestion that becomes available with <kbd>Backspace</kbd> after accepting a suggestion, on the next keystroke Keyman inserts a broken suggestion.
 
-When we select the "undo" suggestion that becomes available with <kbd>Backspace</kbd> after accepting a suggestion, on the next keystroke Keyman inserts a broken suggestion.
+  1. In Keyman for Android, type <kbd>P</kbd><kbd>r</kbd><kbd>o</kbd><kbd>b</kbd>.
+  2. Select `Problem` from banner.
+  3. Press <kbd>Backspace</kbd>, then select `"Prob"` (undoing the last suggestion).
+  4. Then press <kbd>Spacebar</kbd>.
+  5. If `Prob ` is shown, PASS this test; otherwise if `Prothe ` or `Problem `!
 
-1. In Keyman for Android, type <kbd>P</kbd><kbd>r</kbd><kbd>o</kbd><kbd>b</kbd>.
-2. Select `Problem` from banner.
-3. Press <kbd>Backspace</kbd>, then select `"Prob"` (undoing the last suggestion).
-4. Then press <kbd>Spacebar</kbd>.
-5. If `Prob ` is shown, PASS this test; otherwise if `Prothe ` or `Problem `!
+- **TEST_SHIFT_KEY_STUCK** At start of input, pressing globe key, going back, leads to stuck shift key ([7169](https://github.com/keymanapp/keyman/issues/7169))
+
+  1. In Keyman for Android with the default keyboard on, press and hold the globe key to open the keyboard menu
+  2. Press the `<` button on the top left of the screen or Android' back button at the bottom of the screen
+  3. If the `Shift` key is stuck and unusable, FAIL this test.
+
+- **TEST_REDUCED_TOAST_NOISE** - Verifies the number of Toast notifications are reduced ([7170](https://github.com/keymanapp/keyman/issues/7170))
+
+  1. Install the PR build of Keyman for Android
+  2. Launch the app and observe the "Get Started" menu is displayed
+  3. Verify there's no Toast notification about checking the cloud catalog for updates
+  4. Dismiss the "Get Started" menu and  go to Keyman settings --> Installed Languages
+  5. Click on "+" and search for "afade" language keyboard to install (install a keyboard that has no associated dictionary)
+  6. Install sil_cameroon_azerty and install the keyboard for the "Afade" language"
+  7. After the keyboard package is installed, verify no Toast notifications appear about checking for associated dictionary
+  8. Go to Keyman Settings --> Installed Languages --> Afade
+  9. On the Afade language settings menu, click the bottom "Dictionary - Check for available dictionary"
+  10. Verify a Toast notification appears about checking for associated dictionary to download
+  11. Wait a few minutes and verify no additional toast notifications appear
+  12. Go to Keyman settings --> Installed Languages
+  13. Click on "+" and search for khmer_angkor (install a keyboard that has an associated dictionary)
+  14. Install khmer_angkor
+  15. After the keyboard package is installed, verify:
+    * no Toast notifications appear about "checking for associated dictionary"
+    * two Toast notifications do appear about a "dictionary being installed in the background" and eventually "Resources successfully updated" (this may take a while depending on network lag)
+
+- **TEST_PRESS_AND_HOLD_BACKSPACE** Holding backspace appears to desync context between web and app. ([7172](https://github.com/keymanapp/keyman/issues/7172))
+
+  1. In Keyman app, type a few words without or without using the suggestion banner
+  2. Press and hold the backspace
+  3. If nothing gets deleted and subkeys on a random key appears, FAIL this test.
+
+- **TEST_RAPID_TYPING** Rapid typing on first caps letter sometimes gives TWo cap letters ([7173](https://github.com/keymanapp/keyman/issues/7173))
+
+  1. In Keyman app, while on `Shift` layer either in the middle or beginning of the sentence, type these three keys `T`​`w`​`o` rapidly and consecutively multiple times separated by a space
+  2. If any of the output is TWo, FAIL this test.
+
+  You can also try any other words that allow quick typing of two thumb, i.e. the first key is on the left thumb and the second on the right.
 
 </details>
