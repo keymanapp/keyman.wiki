@@ -59,7 +59,7 @@ Some shortcuts to pages in this wiki:
 - [Making sense of the Windows Layout Registration](https://github.com/keymanapp/keyman/wiki/Making-sense-of-the-Windows-Layout-Registration)
 - [kmtip and keyman32 interactions](https://github.com/keymanapp/keyman/wiki/note(windows):-kmtip-and-keyman32-interactions)
 - [Delphi Debugging kmshell](https://github.com/keymanapp/keyman/wiki/Delphi-Debugging-Notes)
-- [Test Installed desktop Keyboards with Keyman Developer Test Page -including TSF]((https://github.com/keymanapp/keyman/wiki/Desktop-Kbd-developer)
+- [Test Installed desktop Keyboards with Keyman Developer Test Page -including TSF](https://github.com/keymanapp/keyman/wiki/Desktop-Kbd-developer)
 
 ### Workflow
 
