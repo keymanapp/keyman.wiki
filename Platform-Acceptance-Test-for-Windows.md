@@ -265,19 +265,25 @@ The _shift_frees_caps.kmp_ keyboard will enable caps lock by pressing the `CapsL
   Background: Some windows applications use the windows TSF these include: MS Word, Firefox, Fieldworks and the windows search field on the taskbar.
 
 **Setup Text Services Framework(TSF) testing with Keyman for Windows**
-<details>
-<summary>click to expand</summary>
+
 1. Install Keyman Developer version 15 or greater. 
 2. Open the Keyman Developers Test page in Firefox. **It must be [`Firefox Browser`](https://www.mozilla.org/en-US/firefox/new/)**
-    i. By default this is at `localhost:8008` so you could type this location in to the firefox address bar
+
+    i. By default this is at `localhost:8008` so you could type this location in to the firefox address bar.
+
     ii. You can also access it by pressing the `Test package on web` button found in the `Compile` tab for any keyboard package.
+
 3. On the `Keymand Developer Keyboard Test Page` use the `Keyboard` dropdown to select `system keyboard`
 4. Use the Windows `Status Bar` to select the desired Keyman for the Windows keyboard. 
 5. Typing text into the input field will now use the TSF with the keyboard selected in step 4.
   
-</details>
+
 
 ### Test cases: double processing
+
+<details>
+<summary>click to expand</summary>
+
 To run these tests the EuroLatin (SIL) Keyboard from [here](https://keyman.com/keyboards/sil_euro_latin).
   
 - GROUP_WIN10
@@ -307,6 +313,8 @@ To run these tests the EuroLatin (SIL) Keyboard from [here](https://keyman.com/k
   4. Expected result: `abcd`
 
 ---
+
+</details>
 
 ## SUITE_IMX_KEYBOARDS
 Test IMX keyboards still work after core integration. see tests suite on #5936 and also #6187
