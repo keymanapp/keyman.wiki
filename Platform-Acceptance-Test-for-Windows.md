@@ -262,16 +262,34 @@ The _shift_frees_caps.kmp_ keyboard will enable caps lock by pressing the `CapsL
 ---
 
 ## SUITE_TSF_APP: 
-  Type in-app that uses the windows TSF (MS Word, Fieldworks windows search field on the taskbar).
+  Background: Some windows applications use the windows TSF these include: MS Word, Firefox, Fieldworks and the windows search field on the taskbar.
 
+**Setup Text Services Framework(TSF) testing with Keyman for Windows**
+<details>
+<summary>click to expand</summary>
+1. Install Keyman Developer version 15 or greater. 
+2. Open the Keyman Developers Test page in Firefox. **It must be [`Firefox Browser`](https://www.mozilla.org/en-US/firefox/new/)**
+    i. By default this is at `localhost:8008` so you could type this location in to the firefox address bar
+    ii. You can also access it by pressing the `Test package on web` button found in the `Compile` tab for any keyboard package.
+3. On the `Keymand Developer Keyboard Test Page` use the `Keyboard` dropdown to select `system keyboard`
+4. Use the Windows `Status Bar` to select the desired Keyman for the Windows keyboard. 
+5. Typing text into the input field will now use the TSF with the keyboard selected in step 4.
   
-  To run these tests the EuroLatin (SIL) Keyboard from [here](https://keyman.com/keyboards/sil_euro_latin).
+</details>
+
+### Test cases: double processing
+To run these tests the EuroLatin (SIL) Keyboard from [here](https://keyman.com/keyboards/sil_euro_latin).
   
 - GROUP_WIN10
 - GROUP_WIN11
 
-### Test cases: double processing
+- **TEST_DOUBLE_PROCESSING_FIREFOX**:
 
+  1. Follow steps 1-4 from `Setup Text Services Framework(TSF) testing with Keyman for Window` above selecting the EuroLatin Keyboard at step 4.
+  2. Select the EuroLatin Keyboard 
+  3. Type in to the windows search bar `a` `b` `c` `d` <kbd>Backspace</kbd>
+  4. Expected result is `abc`
+   
 - **TEST_DOUBLE_PROCESSING_SEARCHBAR**:
 
   1. Start Keyman
