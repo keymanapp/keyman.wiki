@@ -275,6 +275,8 @@ The _shift_frees_caps.kmp_ keyboard will enable caps lock by pressing the `CapsL
 
 3. On the `Keymand Developer Keyboard Test Page` use the `Keyboard` dropdown to select `system keyboard`
 4. Use the Keyman for Windows icon located in the `System Tray` to select the desired Keyman for the Windows keyboard. 
+![system_tray](https://user-images.githubusercontent.com/58423624/193028036-23fa2d10-8f9e-40ad-a3ba-9b68dda1532e.png)
+
 5. Typing text into the input field will now use the TSF with the keyboard selected in step 4.
   
 
