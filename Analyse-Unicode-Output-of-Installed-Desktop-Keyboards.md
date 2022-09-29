@@ -11,5 +11,6 @@ way to see Unicode character codes output when using an installed Keyman Desktop
     ii. You can also access it by pressing the `Test package on web` button found in the `Compile` tab for any keyboard package.
 
 3. On the `Keymand Developer Keyboard Test Page` use the `Keyboard` dropdown to select `system keyboard`
-4. Use the Windows `Status Bar` to select the desired Keyman for the Windows keyboard. 
+4. Use the Keyman for Windows icon located in the `System Tray` to select the desired Keyman for the Windows keyboard. 
+![system_tray](https://user-images.githubusercontent.com/58423624/193028036-23fa2d10-8f9e-40ad-a3ba-9b68dda1532e.png)
 5. Typing text into the input field will now use the TSF(if using Firefox) with the keyboard selected in step 4.
