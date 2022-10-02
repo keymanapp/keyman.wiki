@@ -4,3 +4,28 @@
 * Developer: Introduced support for Hints to the Touch Layout Editor [#6936](https://github.com/keymanapp/keyman/pull/6936)
 * Developer: It is now possible to set the "languageUsesCasing" flag from the Model Editor UI [#7008](https://github.com/keymanapp/keyman/pull/7008)
 * Developer: We have added the ability to provide extensions and customizations to the Unicode-spec based wordbreaker for lexical models [#7279](https://github.com/keymanapp/keyman/pull/7279)
+
+# Keyman for Windows
+
+* Minimum supported version of Windows is 10.0
+
+# Keyman for macOS
+
+* Minimum supported version of Windows is 10.10?
+
+# Keyman for iPhone and iPad
+
+* Minimum supported version of iOS is x.y
+
+# Keyman for Android
+
+* Minimum supported version of Android is 4.4?
+
+# KeymanWeb
+
+* Minimum supported version of iOS is 13.0 (up from 9.0) -- all browsers
+* Minimum supported version of Chrome for Android is x.y (up from 35.0)
+* Minimum supported version of Firefox for Android is x.y (up from x.y)
+* Minimum supported version of Opera for Android is x.y (up from x.y)
+* Android Browser (Android 4.x) is no longer supported
+* KeymanWeb no longer uses an "aliased element" to support touch-based input on mobile devices. KeymanWeb now uses the "inputmode='none'" functionality supported in recent browsers, which supports text selection, improved presentation, improved scrolling and better compatibility with websites and speech input (#7343)
