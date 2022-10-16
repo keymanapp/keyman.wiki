@@ -21,6 +21,10 @@
 
 * Minimum supported version of Android is 4.4?
 
+# Keyman for Linux
+
+* Linux: Improved reordering and backspace behavior in Chrome(ium) and other apps that don’t support surrounding text (#7079). (Additionally requires updated ibus)
+
 # KeymanWeb
 
 * Minimum supported version of iOS is 13.0 (up from 9.0) -- all browsers
