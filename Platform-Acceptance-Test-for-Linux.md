@@ -54,6 +54,25 @@ Either VM or physical machine will work.
     This should output `wayland`.
   </details>
 
+- [ ] Ubuntu 22.10 Kinetic with Gnome Shell and X11 ("Ubuntu on Xorg")
+
+  <details>
+  <summary>Expand to see how to do and verify this</summary>
+
+  - when login in, click the cog and select "Ubuntu on Xorg"
+
+    ![Screenshot from 2022-01-19 18-28-11](https://user-images.githubusercontent.com/181336/150183345-f07c7191-b12b-4739-b4fc-c585148db56c.png)
+
+  - verify that you're using X11 by running the following command in a terminal:
+
+    ```bash
+    echo $XDG_SESSION_TYPE
+    ```
+
+    This should output `x11`.
+
+  </details>
+
 - [ ] Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
 </details>
