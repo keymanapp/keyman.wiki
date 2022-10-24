@@ -11,15 +11,15 @@
 
 # Keyman for macOS
 
-* Minimum supported version of Windows is 10.10?
+* Minimum supported version of macOS is 10.10 Yosemite.
 
 # Keyman for iPhone and iPad
 
-* Minimum supported version of iOS is x.y
+* Minimum supported version of iOS is 12.1.
 
 # Keyman for Android
 
-* Minimum supported version of Android is 4.4?
+* Minimum supported version of Android is 5.0 (Chrome 37.0)
 
 # Keyman for Linux
 
@@ -27,9 +27,9 @@
 
 # KeymanWeb
 
-* KeymanWeb no longer uses an "aliased element" to support touch-based input on mobile devices. KeymanWeb now uses the "inputmode='none'" functionality supported in recent browsers, which supports text selection, improved presentation, improved scrolling and better compatibility with websites and speech input (#7343).  As a result...
+* KeymanWeb no longer uses an "aliased element" to support touch-based input on mobile devices. KeymanWeb now uses the "inputmode='none'" functionality supported in recent browsers, which supports text selection, improved presentation, improved scrolling and better compatibility with websites and speech input (#7343).
 * Minimum supported version of iOS is 13.0 (up from 9.0) -- all browsers
 * Minimum supported version of Chrome for Android is 66.0 (up from 35.0)
-* Minimum supported version of Firefox for Android is 79.0 (up from x.y)
-* Minimum supported version of Opera for Android is 47.0 (up from x.y)
+* Minimum supported version of Firefox for Android is 79.0
+* Minimum supported version of Opera for Android is 47.0
 * Android Browser (Android 4.x) is no longer supported
