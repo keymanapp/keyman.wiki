@@ -24,7 +24,7 @@
 
 # Keyman for Linux
 
-* Linux: Improved reordering and backspace behavior in Chrome(ium) and other apps that don’t support surrounding text (#7079). (Additionally requires updated ibus)
+* Linux: Improved reordering and backspace behavior in Chrome(ium) and other apps that don’t support surrounding text [#7079](https://github.com/keymanapp/keyman/pull/7079). (Additionally requires updated ibus)
 
 # KeymanWeb
 
