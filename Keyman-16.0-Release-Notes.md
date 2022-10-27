@@ -28,7 +28,7 @@
 
 # KeymanWeb
 
-* KeymanWeb no longer uses an "aliased element" to support touch-based input on mobile devices. KeymanWeb now uses the "inputmode='none'" functionality supported in recent browsers, which supports text selection, improved presentation, improved scrolling and better compatibility with websites and speech input (#7343).
+* KeymanWeb no longer uses an "aliased element" to support touch-based input on mobile devices. KeymanWeb now uses the "inputmode='none'" functionality supported in recent browsers, which supports text selection, improved presentation, improved scrolling and better compatibility with websites and speech input [#7343](https://github.com/keymanapp/keyman/pull/7343).
 * Minimum supported version of iOS is 13.0 (up from 9.0) -- all browsers
 * Minimum supported version of Chrome for Android is 66.0 (up from 35.0)
 * Minimum supported version of Firefox for Android is 79.0
