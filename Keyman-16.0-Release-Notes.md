@@ -20,6 +20,7 @@
 # Keyman for Android
 
 * Minimum supported version of Android is 5.0 (Chrome 37.0)
+* Removed the help bubble tooltip [#7473](https://github.com/keymanapp/keyman/pull/7473)
 
 # Keyman for Linux
 
@@ -33,3 +34,6 @@
 * Minimum supported version of Firefox for Android is 79.0
 * Minimum supported version of Opera for Android is 47.0
 * Android Browser (Android 4.x) is no longer supported
+
+# New Localizations
+* Dutch [#7498](https://github.com/keymanapp/keyman/pull/7498)
