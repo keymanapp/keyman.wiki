@@ -32,7 +32,8 @@ The steps to move to beta, then, are:
 4. Run the user test protocol against the `master` branch.
 5. Delete the existing `beta` branch on keymanapp/keyman repo (including unprotecting it as necessary).
 6. ````
-   git checkout -b beta master
+   git switch master
+   git switch -c beta
    ````
    
    * Add an entry to HISTORY.md for the beta release
@@ -42,7 +43,8 @@ The steps to move to beta, then, are:
 
    ````
    git push -u origin beta
-   git checkout -b alpha master
+   git switch master
+   git switch -c alpha
    ````
 7. Update `/VERSION.md` to the new version number, add and commit it.
 8. `git push -u origin alpha`
