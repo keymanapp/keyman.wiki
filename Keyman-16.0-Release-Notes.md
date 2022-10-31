@@ -1,3 +1,11 @@
+# DEPRECATED 
+
+This content is now deprecated. Future edits in:
+
+* https://community.software.sil.org/t/keyman-16-0-beta-release/6850
+
+---
+
 # Developer
 
 * Developer: Redesigned Touch Layout Editor and introduced support for Flicks and Multitap [#6884](https://github.com/keymanapp/keyman/pull/6884)
@@ -21,11 +29,11 @@
 # Keyman for Android
 
 * Minimum supported version of Android is 5.0 (Chrome 37.0)
-* Removed the help bubble tooltip [#7473](https://github.com/keymanapp/keyman/pull/7473)
+* Removed the help bubble tooltip [#7473](https://github.com/keymanapp/keyman/pull/7473) - pending a redesign
 
 # Keyman for Linux
 
-* Linux: Improved reordering and backspace behavior in Chrome(ium) and other apps that don’t support surrounding text [#7079](https://github.com/keymanapp/keyman/pull/7079). (Additionally requires updated ibus)
+* Linux: Improved reordering and backspace behavior in Chrome(ium) and other apps that don’t support surrounding text [#7079](https://github.com/keymanapp/keyman/pull/7079). (currently requires [updated ibus](https://launchpad.net/~keymanapp/+archive/ubuntu/keyman))
 
 # KeymanWeb
 
