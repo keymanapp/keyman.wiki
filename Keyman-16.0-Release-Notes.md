@@ -4,6 +4,7 @@
 * Developer: Introduced support for Hints to the Touch Layout Editor [#6936](https://github.com/keymanapp/keyman/pull/6936)
 * Developer: It is now possible to set the "languageUsesCasing" flag from the Model Editor UI [#7008](https://github.com/keymanapp/keyman/pull/7008)
 * Developer: We have added the ability to provide extensions and customizations to the Unicode-spec based wordbreaker for lexical models [#7279](https://github.com/keymanapp/keyman/pull/7279)
+* Developer: Keyman Engine for Android, KMManager - Deprecate isHelpBubbleEnabled() and setHelpBubbleEnabled() [help.keyman.com#617](https://github.com/keymanapp/help.keyman.com/pull/617)
 
 # Keyman for Windows
 
@@ -36,4 +37,5 @@
 * Android Browser (Android 4.x) is no longer supported
 
 # New Localizations
+
 * Dutch [#7498](https://github.com/keymanapp/keyman/pull/7498)
