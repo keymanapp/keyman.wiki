@@ -6,7 +6,7 @@
 
 
 ## Gather Assets for Testing ##
-- [ ] Physical Android phone (record device's Android -- versions 5, 8 and 11)
+- [ ] Physical Android phone (record device's Android -- versions 5, 9 and 12)
 - [ ] External Bluetooth or USB QWERTY keyboard
 - [ ] External Bluetooth or USB AZERTY keyboard (European AZERTY layout with 102nd key)
 
@@ -18,7 +18,7 @@
 # User Testing
 ## SUITE_INSPECT: Visual Inspection of master branch
 - **TEST_CI_WEB_MASTER**: Verify latest CI Android build of master is successful on https://status.keyman.com/
-- **TEST_VERIFY_HISTORY**: Verify [`HISTORY.md`](https://github.com/keymanapp/keyman/blob/chore/web/no-more-lerna/HISTORY.md) contains all the current changes
+- **TEST_VERIFY_HISTORY**: Verify [`HISTORY.md`](https://github.com/keymanapp/keyman/blob/beta/HISTORY.md) contains all the current changes
 
 ## SUITE_MENU_FUNCTIONALITY: Menu Functionality Tests ##
 <details>
@@ -27,8 +27,8 @@
 ## Various versions of Androids
   UI for these tests assume default English locale
   * GROUP_ANDROID_5
-  * GROUP_ANDROID_8
-  * GROUP_ANDROID_11
+  * GROUP_ANDROID_9
+  * GROUP_ANDROID_12
 
 - **TEST_GET_STARTED:** This tests the "Get Started" menu from a fresh installation
   <details>
@@ -213,8 +213,8 @@
 ## Various versions of Androids
   UI for these tests assume default English locale
   * GROUP_ANDROID_5
-  * GROUP_ANDROID_8
-  * GROUP_ANDROID_11
+  * GROUP_ANDROID_9
+  * GROUP_ANDROID_12
 
 ### In-app Keyboards
 These tests are run in the context of typing in the Keyman app
@@ -409,8 +409,8 @@ This test is run with an external European AZERTY keyboard paired to the device.
 ## Various versions of Androids
   UI for these tests assume default English locale
   * GROUP_ANDROID_5
-  * GROUP_ANDROID_8
-  * GROUP_ANDROID_11
+  * GROUP_ANDROID_9
+  * GROUP_ANDROID_12
 
 - **TEST_KMP_DISTRIBUTION** KMP distribution
 
@@ -428,8 +428,8 @@ This test is run with an external European AZERTY keyboard paired to the device.
 ## Various versions of Androids
   UI for these tests assume default English locale
   * GROUP_ANDROID_5
-  * GROUP_ANDROID_8
-  * GROUP_ANDROID_11
+  * GROUP_ANDROID_9
+  * GROUP_ANDROID_12
 
 - **TEST_GLOBE_KEY** Holding backspace should not trigger a longpress on another random key ([7155](https://github.com/keymanapp/keyman/issues/7155))
 
