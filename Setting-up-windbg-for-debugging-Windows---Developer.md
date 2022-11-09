@@ -1,0 +1,7 @@
+```
+c:\projects\keyman\app\windows\debug\desktop
+c:\projects\keyman\app\windows\debug\engine
+c:\projects\keyman\app\developer\debug
+srv*c:\symbols*https://downloads.keyman.com/windows/symbols
+srv*c:\symbols*https://msdl.microsoft.com/download/symbols
+```
