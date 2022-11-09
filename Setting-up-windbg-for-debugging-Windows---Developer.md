@@ -1,3 +1,5 @@
+A sensible default for Symbol Search Path:
+
 ```
 c:\projects\keyman\app\windows\debug\desktop
 c:\projects\keyman\app\windows\debug\engine
