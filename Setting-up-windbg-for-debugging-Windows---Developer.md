@@ -7,3 +7,5 @@ c:\projects\keyman\app\developer\debug
 srv*c:\symbols*https://downloads.keyman.com/windows/symbols
 srv*c:\symbols*https://msdl.microsoft.com/download/symbols
 ```
+
+Note: some versions of windbg require paths to be semicolon separated
