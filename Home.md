@@ -20,6 +20,7 @@ Some shortcuts to pages in this wiki:
 
 - [How to test artifacts from pull requests for Keyman for Linux](https://github.com/keymanapp/keyman/wiki/How-to-test-artifacts-from-pull-requests-for-Keyman-for-Linux)
 - [How to downgrade to latest stable version of Keyman for Linux](https://github.com/keymanapp/keyman/wiki/How-to-downgrade-to-latest-stable-version-of-Keyman-for-Linux)
+- [How to uninstall Keyman for macOS for testing](https://github.com/keymanapp/keyman/wiki/How-to-uninstall-Keyman-for-macOS-for-testing)
 
 ### User testing
 
