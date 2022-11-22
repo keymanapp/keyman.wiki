@@ -2,7 +2,7 @@ When removing a copy of Keyman from a Mac for testing purposes, it may be import
 
 ## Uninstalling Privacy Settings
 
-To get to the Privacy Settings, Open the System Preferences application or go to the Apple Menu and Choose 'System Preferences..."
+To get to the Privacy Settings, Open the System Preferences application or go to the Apple Menu and Choose 'System Preferences...'
 ￼
 ![image](https://user-images.githubusercontent.com/89134789/203267269-d6f1beb8-84d4-448c-98ec-5217f9f24c00.png)
 
