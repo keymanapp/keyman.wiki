@@ -12,15 +12,15 @@ We need to test in a variety of Operating Systems and Browsers:
 Prosemirror have a test on their homepage: https://prosemirror.net/. Load it up on the respective OS and browser to test the followings:
 
    * TEST_KHMER_ANGKOR: Khmer Angkor
-    * Ensure the key combination <kbd>Ctrl</kbd>+<kbd>Alt</kbd> <kbd>B</kbd> produces `ឞ`.
-    * Type the following (US) keys in sequence: <kbd>s</kbd> <kbd>u</kbd> <kbd>j</kbd> <kbd>r</kbd> <kbd>k</kbd>. You should see `ស្រុក`.
+      * Ensure the key combination <kbd>Ctrl</kbd>+<kbd>Alt</kbd> <kbd>B</kbd> produces `ឞ`.
+      * Type the following (US) keys in sequence: <kbd>s</kbd> <kbd>u</kbd> <kbd>j</kbd> <kbd>r</kbd> <kbd>k</kbd>. You should see `ស្រុក`.
    * TEST_SIL_EURO_LATIN: SIL Euro Latin
-    * Type <kbd>%</kbd>+<kbd>a</kbd>. Ensure the output is `ǎ`
+      * Type <kbd>%</kbd>+<kbd>a</kbd>. Ensure the output is `ǎ`
    * TEST_GALAXIE_HEBREW: Galaxie Hebrew or another good SIL RTL keyboard
-    * TBD
+      * TBD
    * TEST_SIL_IPA: sil_ipa
-    * Ensure the key sequence <kbd>n</kbd>+<kbd>></kbd> produces `ŋ`.
+      * Ensure the key sequence <kbd>n</kbd>+<kbd>></kbd> produces `ŋ`.
    * TEST_INTERACTION_WITH_TEXT_FORMATTING: ?
-    * TBD
+      * TBD
    * TEST_CJK_IMX: Korean KORDA Jamo (SIL)
-    * Type <kbd>h</kbd>+<kbd>a</kbd>+<kbd>n</kbd>+`<space>`+<kbd>g</kbd>+<kbd>e</kbd>+<kbd>u</kbd>+<kbd>l</kbd>+`<space>`. Verify that the result is `한글`.
+      * Type <kbd>h</kbd>+<kbd>a</kbd>+<kbd>n</kbd>+`<space>`+<kbd>g</kbd>+<kbd>e</kbd>+<kbd>u</kbd>+<kbd>l</kbd>+`<space>`. Verify that the result is `한글`.
