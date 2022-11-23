@@ -1,7 +1,5 @@
 The basic idea is to load the example page for each Text Editor, and then test input with latest release version of Keyman apps and a variety of keyboards.
 
-## SUITE_PROSEMIRROR_DESKTOP
-
 We need to test in a variety of Operating Systems and Browsers:
 * GROUP_WIN10_CHROME: Windows 10 / Chrome browser
 * GROUP_WIN10_FIREFOX: Windows 10 / Firefox browser
