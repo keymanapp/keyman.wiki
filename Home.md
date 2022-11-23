@@ -38,6 +38,10 @@ Some shortcuts to pages in this wiki:
 
 - [Baseline Configurations](https://github.com/keymanapp/keyman/wiki/User-Testing---Baseline-Configurations)
 
+## Compatibility tests
+- [desktop app compatibility test](https://github.com/keymanapp/keyman/wiki/Desktop-app-compatibility-tests)
+- [mobile app compatibility test](https://github.com/keymanapp/keyman/wiki/Mobile-app-compatibility-tests)
+
 ## Documentation for Developers
 
 - [Keyman Code Style Guide](https://github.com/keymanapp/keyman/wiki/Keyman-Code-Style-Guide)
