@@ -52,6 +52,8 @@ We use the same types and scopes as listed above for branch names. The basic for
 
 For cherry-picked branches we should add the `cherry-pick/` component. If the branch addresses a specific issue, try and include the issue number. Keep names lower case and use hyphens to separate words ('kebab case').
 
+We may choose to push branches to github that we are using for temporary or testing purposes only. For these branches, start the branch name with `temp/` so that it is clear that it in not a stale branch that needs attention (suggest that these branches will be deleted after 3 months).
+
 # Pull Requests
 
 ## Workflow - draft and work-in-progress pull requests
