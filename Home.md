@@ -50,6 +50,12 @@ Some shortcuts to pages in this wiki:
 - [Pull Request and Commit workflow notes](https://github.com/keymanapp/keyman/wiki/Pull-Request-and-Commit-workflow-notes)
 - [User Testing](https://github.com/keymanapp/keyman/wiki/User-Testing-Workflows)
 
+Documentation should be found in the following four locations:
+- [Keyman repository /docs](https://github.com/keymanapp/keyman/tree/master/docs): preferred location for good quality notes; should be kept reasonably up-to-date (in Markdown).
+- [This Keyman wiki](https://github.com/keymanapp/keyman/wiki): rough notes (in Markdown)
+- [Help website](https://help.keyman.com): public-facing documentation, API documentation, etc. (Some in HTML, moving to Markdown)
+- [Google Drive](https://drive.google.com/drive/folders/0AOPuv7laAvshUk9PVA): architecture, planning, and design docs, Google Docs and various formats. Generally these should move to Keyman Repository /docs as we implement.
+
 ### Setup
 
 - [How to set up a local web server for the Keyman web pages](https://github.com/keymanapp/keyman/wiki/How-to-set-up-a-local-web-server-for-the-Keyman-web-pages)
