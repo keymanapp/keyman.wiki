@@ -13,7 +13,7 @@ Load "the app or 'test page' being tested" on the respective OS (and browser) to
    * TEST_SIL_EURO_LATIN: SIL Euro Latin
       * Longpress on <kbd>a</kbd> and choose <kbd>ǎ</kbd> to output `ǎ`
    * TEST_GALAXIE_HEBREW: Galaxie Hebrew or another good SIL RTL keyboard
-      * Type <kbd>b</kbd> <kbd>\</kbd> <kbd>=</kbd> <kbd>r</kbd> <kbd>@</kbd> <kbd>a</kbd> <kbd>v</kbd> <kbd>!</kbd> <kbd>y</kbd> <kbd>t</kbd> to output `בְּרֵאשִׁית`. FAILED if the output is different.
+      * Type <kbd>b</kbd> <kbd>\\</kbd> <kbd>=</kbd> <kbd>r</kbd> <kbd>@</kbd> <kbd>a</kbd> <kbd>v</kbd> <kbd>!</kbd> <kbd>y</kbd> <kbd>t</kbd> to output `בְּרֵאשִׁית`. FAILED if the output is different.
    * TEST_SIL_IPA: sil_ipa
       * Ensure the key sequence <kbd>n</kbd> <kbd>></kbd> (long press of <kbd>]</kbd> on `123` layer) produces `ŋ`.
    * TEST_INTERACTION_WITH_TEXT_FORMATTING: 
