@@ -22,5 +22,5 @@ Load "the app or 'test page' being tested" on the respective OS (and browser) to
    * TEST_INTERACTION_WITH_TEXT_FORMATTING:
       * when a Keyman keyboard is active and you are able to enable bold by using the keyboard shortcut (i.e. <kbd>Ctrl</kbd> + <kbd>b</kbd>).
       * PASSED if the bold is enabled on the first character and the rest of the text being typed, otherwise FAILED.
-   * TEST_CJK_IMX: 
-      * (n/a for now, if there is, include it here)
+   * TEST_CJK_IMX: Korean KORDA Jamo (SIL)
+      * Type <kbd>h</kbd> <kbd>a</kbd> <kbd>n</kbd> `<space>` <kbd>g</kbd> <kbd>e</kbd> <kbd>u</kbd> <kbd>l</kbd> `<space>`. Verify that the result is `한글`.
