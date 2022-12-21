@@ -11,7 +11,7 @@ The app may need to be tested in multiple environments. Each environment can be 
 
 Load "the app or 'test page' being tested" on the respective OS (and browser) to test the followings:
    * TEST_KHMER_ANGKOR: Khmer Angkor
-      * Ensure the key combination <kbd>Ctrl</kbd>+<kbd>Alt</kbd> <kbd>B</kbd> produces `ឞ`.
+      * Ensure the key combination <kbd>AltGr</kbd> <kbd>B</kbd> produces `ឞ`. Note that on macOS, the function key to use is right `option`.
       * Type the following (US) keys in sequence: <kbd>s</kbd> <kbd>u</kbd> <kbd>j</kbd> <kbd>r</kbd> <kbd>k</kbd>. You should see `ស្រុក`.
    * TEST_SIL_EURO_LATIN: SIL Euro Latin
       * Type <kbd>%</kbd> <kbd>a</kbd>. Ensure the output is `ǎ`
@@ -22,5 +22,6 @@ Load "the app or 'test page' being tested" on the respective OS (and browser) to
    * TEST_INTERACTION_WITH_TEXT_FORMATTING:
       * when a Keyman keyboard is active and you are able to enable bold by using the keyboard shortcut (i.e. <kbd>Ctrl</kbd> + <kbd>b</kbd>).
       * PASSED if the bold is enabled on the first character and the rest of the text being typed, otherwise FAILED.
+      * _Note that on macOS, the keyboard shortcut for Bold is `command`+`b`._
    * TEST_CJK_IMX: Korean KORDA Jamo (SIL)
       * Type <kbd>h</kbd> <kbd>a</kbd> <kbd>n</kbd> `<space>` <kbd>g</kbd> <kbd>e</kbd> <kbd>u</kbd> <kbd>l</kbd> `<space>`. Verify that the result is `한글`.
