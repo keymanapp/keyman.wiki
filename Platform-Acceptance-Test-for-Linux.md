@@ -388,6 +388,21 @@ Run the following tests in a terminal window.
 - **TEST_KO_GEDIT:** Open gedit. Switch to "Korean KORDA Jamo (SIL)" keyboard. Type `han<space>geul<space>`. Verify that the result is "한글".
 - **TEST_KM_WRITER:** Open LibreOffice Writer. Switch to "Khmer Angkor" keyboard. Type `xEjmr`. Verify that the output is "ខ្មែរ".
 - **TEST_KM_GEDIT:** Open gedit. Switch to "Khmer Angkor" keyboard. Type `xEjmr`. Verify that the output is "ខ្មែរ".
+- **TEST_CONTEXT:**
+  - Open gedit
+  - Switch to "IPA (SIL)" keyboard.
+  - Type
+    ```
+    an
+    m
+    ```
+  - click after `n`
+  - type `>`
+  - verify that the output is
+    ```
+    aŋ
+    m
+    ```
 
 ## SUITE_UNINSTALL: Uninstallation
 
