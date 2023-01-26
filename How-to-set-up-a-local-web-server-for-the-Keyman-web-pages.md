@@ -1,3 +1,8 @@
+This document covers local web server with IIS. As websites get migrated to Apache, refer to
+https://github.com/keymanapp/keyman/blob/master/docs/websites/README.md for setting up dev environment with Docker.
+
+----
+
 The following explains how to set up a web server with PHP installed in order to host the Keyman web pages locally.
 
 # On Windows 10:
