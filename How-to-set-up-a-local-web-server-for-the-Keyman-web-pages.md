@@ -1,6 +1,38 @@
 This document covers local web server with IIS. As websites get migrated to Apache, refer to
 https://github.com/keymanapp/keyman/blob/master/docs/websites/README.md for setting up dev environment with Docker.
 
+Some IIS rewrite notes during this transition period.
+
+Edit `\windows\system32\inetsrv\config\applicationHost.config`, add following section under `<system.webServer>` (edit `<rewrite>` if it already exists). Add additional sites and port numbers as needed:
+
+```xml
+        <rewrite>
+            <globalRules>
+                <rule name="help.keyman-local.com forward proxy" stopProcessing="true">
+                    <match url=".*" />
+                    <conditions>
+                        <add input="{HTTP_HOST}" pattern="^help\.keyman-local\.com|help\.keyman\.com\.local$" />
+                    </conditions>
+                    <action type="Rewrite" url="http://localhost:8055/{R:0}" />
+                </rule>
+                <rule name="s.keyman.com proxy" stopProcessing="true">
+                    <match url=".*" />
+                    <conditions>
+                        <add input="{HTTP_HOST}" pattern="^s\.keyman-local\.com|s\.keyman\.com\.local$" />
+                    </conditions>
+                    <action type="Rewrite" url="http://localhost:8054/{R:0}" />
+                </rule>
+                <rule name="web.keyman-local.com proxy" stopProcessing="true">
+                    <match url=".*" />
+                    <conditions>
+                        <add input="{HTTP_HOST}" pattern="^web\.keyman-local\.com|keymanweb\.com\.local$" />
+                    </conditions>
+                    <action type="Rewrite" url="http://localhost:8057/{R:0}" />
+                </rule>
+            </globalRules>
+        </rewrite>
+```
+
 ----
 
 The following explains how to set up a web server with PHP installed in order to host the Keyman web pages locally.
