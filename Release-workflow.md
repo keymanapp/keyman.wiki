@@ -77,9 +77,8 @@ Note: this should never be done with PRs in beta that have not been merged.
 
    ````
 5. Protect the branch in GitHub
-6. Create a pull request aginst stable-x.y to update history with the new release details. This will allow the stable build to run.
-7. Trigger the stable build for the stable-x.y branch in TeamCity, making sure you specify `-f` for the `force` parameter
-8. Once all builds have finished successfully, and you are ready to publicise, remove embargo.txt from downloads.keyman.com again
+6. Trigger the stable build for the stable-x.y branch in TeamCity, making sure you specify `-f` for the `force` parameter
+7. Once all builds have finished successfully, and you are ready to publicise, remove embargo.txt from downloads.keyman.com again
 
 # Windows Keyman API versions
 
