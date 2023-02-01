@@ -67,18 +67,19 @@ Make sure the environment variable `TIER` is correctly set on the build agent. (
 Note: this should never be done with PRs in beta that have not been merged.
 
 1. Freeze the beta branch
-2. Add embargo.txt to the root of downloads.keyman.com to prevent the new version being publicised before it is all ready.
-2. Add stable-xx.0 trigger definitions to trigger-definitions.sh (e.g. see #6774)
-3. ````
-   git checkout -b stable-10.0 beta
+2. Create embargo.txt with the contents being the version number of the release. See [downloads README](https://github.com/keymanapp/downloads.keyman.com/#release-embargo) for details, and add it to the root of downloads.keyman.com to prevent the new version being publicised before it is all ready.
+3. Add stable-xx.0 trigger definitions to trigger-definitions.sh (e.g. see [#6774](https://github.com/keymanapp/keyman/pull/6774))
+4. ````
+   git switch -c stable-16.0 beta
    echo stable > TIER.md
    git commit ...
-   git push origin stable-10.0
+   git push origin stable-16.0
 
    ````
-4. Protect the branch in GitHub
-5. Trigger the stable build for the stable-x.y branch in TeamCity
-6. Once all builds have finished successfully, and you are ready to publicise, remove embargo.txt from downloads.keyman.com again
+5. Protect the branch in GitHub
+6. Create a pull request aginst stable-x.y to update history with the new release details. This will allow the stable build to run.
+7. Trigger the stable build for the stable-x.y branch in TeamCity, making sure you specify `-f` for the `force` parameter
+8. Once all builds have finished successfully, and you are ready to publicise, remove embargo.txt from downloads.keyman.com again
 
 # Windows Keyman API versions
 
