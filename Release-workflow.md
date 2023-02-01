@@ -79,6 +79,8 @@ Note: this should never be done with PRs in beta that have not been merged.
 5. Protect the branch in GitHub
 6. Trigger the stable build for the stable-x.y branch in TeamCity, making sure you specify `-f` for the `force` parameter
 7. Once all builds have finished successfully, and you are ready to publicise, remove embargo.txt from downloads.keyman.com again
+8. Make a final beta->master merge PR
+9. Delete `beta` branch
 
 # Windows Keyman API versions
 
