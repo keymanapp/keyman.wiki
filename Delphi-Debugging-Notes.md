@@ -8,7 +8,7 @@ Open an elevated command prompt (Run as administrator)
 Change directory to the where the release build is created for local developer builds. 
 For example 
 
-Prompt:> `cd “c:\Projects\keyman\app\windows/src\engine\kmcomapi\bin\Win32\Release\”`
+Prompt:> `cd "c:\Projects\keyman\app\windows\src\engine\kmcomapi\bin\Win32\Release\"`
 
 Prompt:> `Regsvr32 kmcomapi.dll`
 
