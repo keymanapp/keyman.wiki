@@ -171,12 +171,12 @@ Test Cases
 - **TEST_KM_LOCALE** 
   - from System Preferences, switch the UI language to Khmer by adding it in `Language & Region` using `+`
   - drag Khmer to the top of the list to set it as a primary UI language
-  - check the dropdown menu to see it in Khmer (there is a known issue on this though, cf. https://github.com/keymanapp/keyman/issues/6527)
+  - check the dropdown menu to see it in Khmer 
   - verify the UI language switch to Khmer
 - **TEST_AM_LOCALE**
   - from System Preferences, switch the UI language to Amharic by adding it in `Language & Region` using `+`
   - drag Amharic to the top of the list to set it as a primary UI language
-  - check the dropdown menu to see it in Amharic (there is a known issue on this though, cf. https://github.com/keymanapp/keyman/issues/6527)
+  - check the dropdown menu to see it in Amharic
   - verify the UI language switch to Amharic
 
 ---
