@@ -17,7 +17,6 @@ The login screen allows you to select different environments by clicking on the 
 
 Either VM or physical machine will work.
 
-- [ ] Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
 - [ ] Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - [ ] Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
 
@@ -38,10 +37,10 @@ Either VM or physical machine will work.
 
   </details>
 
-- [ ] Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
+<!-- - [ ] Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
 
   <details>
-  <summary>Expand to see how to do and verify this</summary>
+  <summary><s>Expand to see how to do and verify this</s></summary>
 
   - when login in, click the cog and select "Ubuntu" (not "Ubuntu on Xorg")
 
@@ -53,6 +52,7 @@ Either VM or physical machine will work.
 
     This should output `wayland`.
   </details>
+-->
 
 - [ ] Ubuntu 22.10 Kinetic with Gnome Shell and X11 ("Ubuntu on Xorg")
 
@@ -89,24 +89,10 @@ Either VM or physical machine will work.
   sudo apt --autoremove upgrade
   ```
 
-  On Ubuntu 18.04 Bionic use the following commands instead:
-
-  ```bash
-  sudo apt update
-  sudo apt upgrade
-  sudo apt autoremove
-  ```
-
 - [ ] Uninstall previous versions of Keyman for Linux on the system:
 
   ```bash
   sudo apt --autoremove remove keyman ibus-keyman python3-keyman-config libkmnkbp0-0
-  ```
-
-  On Ubuntu 18.04 Bionic use these commands instead:
-  ```bash
-  sudo apt remove keyman ibus-keyman python3-keyman-config libkmnkbp0-0
-  sudo apt autoremove
   ```
 
 - [ ] Remove left-over artifacts by running:
@@ -182,10 +168,9 @@ Either VM or physical machine will work.
 
 ## SUITE_INSTALLATION: Basic installation
 
-- **GROUP_BIONIC**: Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
-- **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
+<!-- - **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")-->
 - **GROUP_KINETIC_X11**: Ubuntu 22.10 Kinetic with Gnome Shell and X11 ("Ubuntu on Xorg")
 - **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
@@ -216,7 +201,7 @@ Either VM or physical machine will work.
   - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
   - Verify the keyboard appears in the "Input Sources" list with the language name (Khmer) and keyboard name (Khmer Angkor)
 - **TEST_KB_WORKS**: Verify that typing with Keyman keyboard works in gedit
-  - Type Windows-spacebar (on Ubuntu 18.04 Bionic: Ctrl-spacebar) to switch to the Khmer Angkor keyboard
+  - Type Windows-spacebar to switch to the Khmer Angkor keyboard
   - verify that the language tag "km" appears in the taskbar
 
     ![Screenshot from 2022-02-03 12-04-10](https://user-images.githubusercontent.com/181336/152330927-85322e71-5f48-4c35-8cf3-af0b69e2b447.png)
@@ -282,10 +267,9 @@ It is sufficient to run these tests on one platform only.
 
 ## SUITE_OSK: On Screen Keyboard tests
 
-- **GROUP_BIONIC**: Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
-- **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu") (TEST_OSK currently failing due to #6239)
+<!-- - **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu") (TEST_OSK currently failing due to #6239)-->
 - **GROUP_KINETIC_X11**: Ubuntu 22.10 Kinetic with Gnome Shell and X11 ("Ubuntu on Xorg")
 - **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
@@ -373,7 +357,6 @@ Run the following tests in a terminal window.
 
 ## SUITE_KBDS: Verify specific keyboards
 
-- **GROUP_BIONIC**: Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
 <!-- - **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")-->
@@ -384,8 +367,8 @@ Run the following tests in a terminal window.
 
 - **TEST_IPA_WRITER:** Open LibreOffice Writer. Switch to "IPA (SIL)" keyboard. Type `n>`. Verify that the result is "ŋ".
 - **TEST_IPA_GEDIT:** Open gedit. Switch to "IPA (SIL)" keyboard. Type `n>`. Verify that the result is "ŋ".
-- **TEST_KO_WRITER:** Open LibreOffice Writer. Switch to "Korean KORDA Jamo (SIL)" keyboard. Type `han<space>geul<space>`. Verify that the result is "한글".
-- **TEST_KO_GEDIT:** Open gedit. Switch to "Korean KORDA Jamo (SIL)" keyboard. Type `han<space>geul<space>`. Verify that the result is "한글".
+- **TEST_KO_WRITER:** Open LibreOffice Writer. Switch to "Korean KORDA Jamo (SIL)" keyboard. Type `han<space>geul<space>`. Verify that the result is "한글".
+- **TEST_KO_GEDIT:** Open gedit. Switch to "Korean KORDA Jamo (SIL)" keyboard. Type `han<space>geul<space>`. Verify that the result is "한글".
 - **TEST_KM_WRITER:** Open LibreOffice Writer. Switch to "Khmer Angkor" keyboard. Type `xEjmr`. Verify that the output is "ខ្មែរ".
 - **TEST_KM_GEDIT:** Open gedit. Switch to "Khmer Angkor" keyboard. Type `xEjmr`. Verify that the output is "ខ្មែរ".
 - **TEST_CONTEXT:**
@@ -406,10 +389,9 @@ Run the following tests in a terminal window.
 
 ## SUITE_UNINSTALL: Uninstallation
 
-- **GROUP_BIONIC**: Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
-- **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
+<!-- - **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")-->
 - **GROUP_KINETIC_X11**: Ubuntu 22.10 Kinetic with Gnome Shell and X11 ("Ubuntu on Xorg")
 - **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
@@ -427,21 +409,14 @@ Keyman. Afterwards run `sudo apt install keyman` before running the following te
   sudo apt --autoremove remove keyman
   ```
 
-  (on Ubuntu 18.04 Bionic use these commands instead:
-  ```bash
-  sudo apt remove keyman
-  sudo apt autoremove
-  ```
-
   - Verify no errors are displayed
   - Verify the directory and files in `/usr/lib/python3/dist-packages/keyman_config` are gone
   - Verify that the user installed keyboards didn't get removed, i.e. the subdirectories under `~/.local/share/keyman` still exist and still contain the `*.kmx` and other files.
 
 ## SUITE_UPDATE: Update an existing installation
 
-- **GROUP_BIONIC**: Ubuntu 18.04 Bionic with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
-- **GROUP_JAMMY**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg") or Wayland ("Ubuntu")
+<!-- - **GROUP_JAMMY**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg") or Wayland ("Ubuntu")-->
 - **GROUP_KINETIC_X11**: Ubuntu 22.10 Kinetic with Gnome Shell and X11 ("Ubuntu on Xorg")
 - **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 
