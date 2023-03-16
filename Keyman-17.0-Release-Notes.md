@@ -17,6 +17,8 @@
 
 * Minimum supported version of Android is 5.0 (Chrome 37.0)
 
+* Removed in-app browser [#8430](https://github.com/keymanapp/keyman/pull/8430)
+
 # Keyman for Linux
 
 
