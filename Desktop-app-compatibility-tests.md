@@ -1,6 +1,6 @@
 The basic idea is to load the app or test page, and then test input with latest release version of Keyman apps and a variety of keyboards.
 
-# Gather Assets for Testing
+## Gather Assets for Testing
 Install the following keyboards and have the test page link ready to load on the respective browser.
 * Keyman app - Latest version (please record the version in the test results)
 * Khmer Angkor keyboard [package](https://keyman.com/go/package/download/khmer_angkor?version=1.3&tier=stable)
@@ -10,6 +10,7 @@ Install the following keyboards and have the test page link ready to load on the
 * The editor being tested should have a test page with text area to type and test, i.e. Slatejs text editor test [page](https://www.slatejs.org/examples/richtext)
 <img src="https://user-images.githubusercontent.com/28331388/208841241-7574473d-7559-4992-a737-fd616d997e6c.png" width="400">
 
+## User Testing
 The app may need to be tested in multiple environments. Each environment can be defined as a group here. For example, if you wanted to test a web app, you may have the following groups:
 * GROUP_WIN10_CHROME: Windows 10 / Chrome browser
 * GROUP_WIN10_FIREFOX: Windows 10 / Firefox browser
