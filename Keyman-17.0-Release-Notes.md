@@ -24,6 +24,8 @@
 
 # KeymanWeb
 
+* **BREAKING** Initialization option [`setActiveOnRegister`](https://help.keyman.com/developer/engine/web/17.0/reference/core/init) is now a boolean and not a string #8458
+
 # Keyman Engine for Android
 
 * **BREAKING** Change package name from `com.tavultesoft.kmea` to `com.keyman.engine` #7881
