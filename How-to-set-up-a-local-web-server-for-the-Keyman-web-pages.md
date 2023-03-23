@@ -3,6 +3,10 @@ https://github.com/keymanapp/keyman/blob/master/docs/websites/README.md for sett
 
 Some IIS rewrite notes during this transition period.
 
+Install [Microsoft Application Request Routing](https://www.microsoft.com/en-us/download/confirmation.aspx?id=47333)
+
+From IIS Manager --> Application Request Routing Cache --> Server Proxy Settings... --> Enable proxy --> Apply
+
 Edit `\windows\system32\inetsrv\config\applicationHost.config`, add following section under `<system.webServer>` (edit `<rewrite>` if it already exists). Add additional sites and port numbers as needed:
 
 ```xml
