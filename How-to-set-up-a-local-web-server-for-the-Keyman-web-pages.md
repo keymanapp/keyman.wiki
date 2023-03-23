@@ -7,6 +7,8 @@ Install [Microsoft Application Request Routing](https://www.microsoft.com/en-us/
 
 From IIS Manager --> Application Request Routing Cache --> Server Proxy Settings... --> Enable proxy --> Apply
 
+From IIS Manager --> Remove .local sites that are now running with Docker
+
 Edit `\windows\system32\inetsrv\config\applicationHost.config`, add following section under `<system.webServer>` (edit `<rewrite>` if it already exists). Add additional sites and port numbers as needed:
 
 ```xml
