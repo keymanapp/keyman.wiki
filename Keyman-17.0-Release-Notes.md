@@ -30,4 +30,6 @@
 
 * **BREAKING** Change package name from `com.tavultesoft.kmea` to `com.keyman.engine` #7881
 
+* **BREAKING** Update to Java 11 #8543
+
 # New Localizations
