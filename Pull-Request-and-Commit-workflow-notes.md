@@ -77,6 +77,36 @@ We may choose to push branches to github that we are using for temporary or test
 
 See https://github.com/keymanapp/keyman/wiki/User-Testing-Workflows
 
+## Flowchart of PR Workflow
+```mermaid
+flowchart TD
+    %% PR Creation
+    A(Create PR) --> B{Is it Work-in-progress?};
+    B -- Yes --> C(PR in Draft);
+    B -- No --> D(Ready to review);
+    C --> E(Author makes updates)
+
+    %% CI Test
+    D --> F{Did CI test build pass?};
+    F -- No --> E
+
+    %% keymanapp-test-bot
+    F -- Yes --> G{Are User Tests required?}
+
+    %% Reviewers
+    G -- No --> H{Do reviewers request changes?}
+
+    %% User Testing
+    G -- Yes --> J{Did User Testing pass?}
+
+    H -- No --> I(Approved)
+    H -- Yes --> E
+    J -- Yes --> I
+    J -- No --> E
+    E --> B
+
+```
+
 # Metadata 
 
 ## Labels
