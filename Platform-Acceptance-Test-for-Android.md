@@ -68,7 +68,7 @@
 
 <br/>
 
-- **TEST_KEYMAN_SETTTINGS:**
+- **TEST_KEYMAN_SETTINGS:**
   <details>
   <summary>Expand to see how to do and verify this</summary>
 
