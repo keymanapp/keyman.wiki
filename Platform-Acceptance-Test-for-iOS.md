@@ -109,7 +109,7 @@ This menu is accessed via **Get Started** menu or **Settings** menu
 
 ---
 
-SUITE_IN_APP_PHONE_ONLY: 
+## SUITE_IN_APP_PHONE_ONLY: 
 - GROUP_IPHONE_PORTRAIT: portrait mode in iPhone
 - GROUP_IPHONE_LANDSCAPE: landscape mode in iPhone
 
@@ -141,7 +141,7 @@ SUITE_IN_APP_PHONE_ONLY:
 
 ---
 
-SUITE_IN_APP_KEYBOARD:
+## SUITE_IN_APP_KEYBOARD:
 - GROUP_IPHONE_PORTRAIT: portrait mode in iPhone
 - GROUP_IPHONE_LANDSCAPE: landscape mode in iPhone
 - GROUP_IPAD_PORTRAIT: portrait mode in iPad
