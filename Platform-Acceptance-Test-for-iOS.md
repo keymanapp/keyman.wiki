@@ -34,7 +34,7 @@ At this time, Keyman for iOS does not support external keyboard input.
 
 ---
 
-## SUITE_MENU_FUNCTIONALITY: Menu Functionality Tests, in-app##
+## SUITE_MENU_FUNCTIONALITY: Menu Functionality Tests, in-app
 - GROUP_IPHONE_PORTRAIT: portrait mode in iPhone
 - GROUP_IPHONE_LANDSCAPE: landscape mode in iPhone
 - GROUP_IPAD_PORTRAIT: portrait mode in iPad
@@ -107,18 +107,11 @@ This menu is accessed via **Get Started** menu or **Settings** menu
   - Add/Remove dictionaries - validate
   - If multiple dictionaries are available, test swapping between them
 
-- **TEST_EUROLATIN**: `English (Eurolatin)` in-app
-  - In portrait orientation, verify that the OSK appears and fills the width the bottom of the screen
-  - Verify long-press `q` key works
-  - Verify long-press `k` key works
-      - Verify that any predictive suggestions generated feel 'reasonable' (based upon 'k', the selected subkey, or one of its neighbors)
-  - Verify uppercase layer can be selected via `SHIFT`
-  - Verify number layer can be selected via `123`
-  - Verify long-press `1` key works
-  - Verify long-press `0` key works
-  - Verify backspace, space, and enter keys work
+---
 
-Note that EuroLatin2, a highly customized keyboard explicitly designed for mobile, is not found; hence EuroLatin (SIL) is used for testing this instead.
+SUITE_IN_APP_PHONE_ONLY: 
+- GROUP_IPHONE_PORTRAIT: portrait mode in iPhone
+- GROUP_IPHONE_LANDSCAPE: landscape mode in iPhone
 
 - **TEST_US_BASIC**: English: `US Basic` in-app
   - Verify that the **US Basic** keyboard can be downloaded through Settings > Installed Languages > English > `+`
@@ -145,6 +138,25 @@ Note that EuroLatin2, a highly customized keyboard explicitly designed for mobil
   - Verify that the keyboard appears correctly and ensure basic key inputs work.
     - This is to ensure that uninstalling for one language doesn't adversely affect installations of the same resource for another language.
   - Uninstall the **US Basic** keyboard via Settings for English.
+
+---
+
+SUITE_IN_APP_KEYBOARD:
+- GROUP_IPHONE_PORTRAIT: portrait mode in iPhone
+- GROUP_IPHONE_LANDSCAPE: landscape mode in iPhone
+- GROUP_IPAD_PORTRAIT: portrait mode in iPad
+- GROUP_IPAD_LANDSCAPE: landscape mode in iPad
+
+- **TEST_EUROLATIN**: `English (Eurolatin)` in-app
+  - In portrait orientation, verify that the OSK appears and fills the width the bottom of the screen
+  - Verify long-press `q` key works
+  - Verify long-press `k` key works
+      - Verify that any predictive suggestions generated feel 'reasonable' (based upon 'k', the selected subkey, or one of its neighbors)
+  - Verify uppercase layer can be selected via `SHIFT`
+  - Verify number layer can be selected via `123`
+  - Verify long-press `1` key works
+  - Verify long-press `0` key works
+  - Verify backspace, space, and enter keys work
 
 ---
 
