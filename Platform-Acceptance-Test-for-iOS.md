@@ -159,6 +159,7 @@ Test the following after setting Keyman as a system keyboard.
 Test Cases
 - **TEST_BASIC_USAGE**: ensure that the keyboards functions as expected on all layers. Please test on multiple keyboards, i.e. EuroLatin (SIL), Cameroon QWERTY keyboard and Khmer Angkor.
 - **TEST_LONG_PRESS**: ensure that longpress on all applicable layers are working as intended
+    - Note that `khmer_angkor` lacks longpress keys on tablet form-factor devices.
 - **TEST_GLOBE_KEY**: ensure that a short press on the globe key switch to the next keyboard and a longpress on it open the keyboard menu where you can select a keyboard of your choice
 
 ## SUITE_SWITCH_LOCALE
