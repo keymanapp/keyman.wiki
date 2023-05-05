@@ -113,6 +113,8 @@ This menu is accessed via **Get Started** menu or **Settings** menu
 - GROUP_IPHONE_PORTRAIT: portrait mode in iPhone
 - GROUP_IPHONE_LANDSCAPE: landscape mode in iPhone
 
+### Test Cases
+
 - **TEST_US_BASIC**: English: `US Basic` in-app
   - Verify that the **US Basic** keyboard can be downloaded through Settings > Installed Languages > English > `+`
     - This should automatically bring up search results for **English** keyboards.
@@ -147,6 +149,8 @@ This menu is accessed via **Get Started** menu or **Settings** menu
 - GROUP_IPAD_PORTRAIT: portrait mode in iPad
 - GROUP_IPAD_LANDSCAPE: landscape mode in iPad
 
+### Test Cases
+
 - **TEST_EUROLATIN**: `English (Eurolatin)` in-app
   - In portrait orientation, verify that the OSK appears and fills the width the bottom of the screen
   - Verify long-press `q` key works
@@ -170,8 +174,8 @@ Test the following after setting Keyman as a system keyboard.
 
 Test Cases
 - **TEST_BASIC_USAGE**: ensure that the keyboards functions as expected on all layers. Please test on multiple keyboards, i.e. EuroLatin (SIL), Cameroon QWERTY keyboard and Khmer Angkor.
-- **TEST_LONG_PRESS**: ensure that longpress on all applicable layers are working as intended
-    - Note that `khmer_angkor` lacks longpress keys on tablet form-factor devices.
+- **TEST_LONG_PRESS**: ensure that longpress on all applicable layers are working as intended.
+    - Note that `khmer_angkor` lacks longpress keys on tablet form-factor devices, though the other two listed above still have them.
 - **TEST_GLOBE_KEY**: ensure that a short press on the globe key switch to the next keyboard and a longpress on it open the keyboard menu where you can select a keyboard of your choice
 
 ## SUITE_SWITCH_LOCALE
