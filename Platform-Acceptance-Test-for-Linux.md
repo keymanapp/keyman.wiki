@@ -272,8 +272,9 @@ It is sufficient to run these tests on one platform only.
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
 <!-- - **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu") (TEST_OSK currently failing due to #6239)-->
-- **GROUP_KINETIC_X11**: Ubuntu 22.10 Kinetic with Gnome Shell and X11 ("Ubuntu on Xorg")
-- **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
+- **GROUP_LUNAR_X11**: Ubuntu 23.04 Lunar with Gnome Shell and X11 ("Ubuntu on Xorg")
+- **GROUP_WASTA20**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
+- **GROUP_WASTA22**: Wasta 22.04 with Cinnamon ("Cinnamon (Default)")
 
 ### Tests
 
@@ -362,8 +363,9 @@ Run the following tests in a terminal window.
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
 <!-- - **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")-->
-- **GROUP_KINETIC_X11**: Ubuntu 22.10 Kinetic with Gnome Shell and X11 ("Ubuntu on Xorg")
-- **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
+- **GROUP_LUNAR_X11**: Ubuntu 23.04 Lunar with Gnome Shell and X11 ("Ubuntu on Xorg")
+- **GROUP_WASTA20**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
+- **GROUP_WASTA22**: Wasta 22.04 with Cinnamon ("Cinnamon (Default)")
 
 ### Tests
 
@@ -394,8 +396,9 @@ Run the following tests in a terminal window.
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
 <!-- - **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")-->
-- **GROUP_KINETIC_X11**: Ubuntu 22.10 Kinetic with Gnome Shell and X11 ("Ubuntu on Xorg")
-- **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
+- **GROUP_LUNAR_X11**: Ubuntu 23.04 Lunar with Gnome Shell and X11 ("Ubuntu on Xorg")
+- **GROUP_WASTA20**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
+- **GROUP_WASTA22**: Wasta 22.04 with Cinnamon ("Cinnamon (Default)")
 
 ### Sanity check
 
@@ -419,8 +422,9 @@ Keyman. Afterwards run `sudo apt install keyman` before running the following te
 
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 <!-- - **GROUP_JAMMY**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg") or Wayland ("Ubuntu")-->
-- **GROUP_KINETIC_X11**: Ubuntu 22.10 Kinetic with Gnome Shell and X11 ("Ubuntu on Xorg")
-- **GROUP_WASTA**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
+- **GROUP_LUNAR_X11**: Ubuntu 23.04 Lunar with Gnome Shell and X11 ("Ubuntu on Xorg")
+- **GROUP_WASTA20**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
+- **GROUP_WASTA22**: Wasta 22.04 with Cinnamon ("Cinnamon (Default)")
 
 ### Preparation
 
