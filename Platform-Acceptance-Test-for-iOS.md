@@ -198,4 +198,49 @@ Test Cases
 
 ---
 
-## [TODO] SUITE_PREDICTIVE_TEXT: Predictive Text
+## SUITE_PREDICTIVE_TEXT_AND_AUTO_CORRECTION: Predictive Text and Auto Correction
+
+- GROUP_IPHONE_PORTRAIT: portrait mode in iPhone
+- GROUP_IPHONE_LANDSCAPE: landscape mode in iPhone
+- GROUP_IPAD_PORTRAIT: portrait mode in iPad
+- GROUP_IPAD_LANDSCAPE: landscape mode in iPad
+
+### Test Cases
+
+- **TEST_BROKEN_SUGGESTION**:  Verify that the following reproduction is no longer affected by this [bug](https://github.com/keymanapp/keyman/issues/7167).
+
+  1. In Keyman for iOS, type <kbd>P</kbd><kbd>r</kbd><kbd>o</kbd><kbd>b</kbd> using the default keyboard (EuroLatin).
+  2. Select `Problem` from banner.
+  3. Press <kbd>Backspace</kbd>, then select `"Prob"` (undoing the last suggestion).
+  4. Then press <kbd>Spacebar</kbd>.
+  5. You should see  `Prob `, as if no suggestion were auto-applied from the spacebar.
+
+- **TEST_QUOTE_O**:  Using the default English keyboard for your test environment, type `'` followed immediately by `o`.
+  - If most of the displayed suggestions do not begin with an 'o', _**FAIL**_ this test.
+    - Do not fail if "I" is one of them - it's a super-common word, and 'o' does neighbor 'i'.
+  - Apply any of the displayed suggestions.  If the `'` mark is replaced, _**FAIL*__ this test.
+  - _(nts: This test and the other two below are adopted from https://github.com/keymanapp/keyman/pull/7205.)_
+
+- **TEST_QUOTE_OP**:  Using the default English keyboard for your test environment, type `'` followed immediately by `o`, then `p`.
+  - If most of the displayed suggestions do not begin with an 'op', _**FAIL**_ this test.
+    - Do not fail if "OP" is suggested, despite its capitalization.
+  - Apply any of the displayed suggestions.  If the `'` mark is replaced, _**FAIL**_ this test.
+
+- **TEST_OP**:  Using the default English keyboard for your test environment, type `you`, add a space, then type `o`, then `p`.
+  - If most of the displayed suggestions do not begin with an `op`, _**FAIL**_ this test.
+    - Do not fail if "OP" is suggested, despite its capitalization.
+  - Apply any of the displayed suggestions.  If unwanted effects occur, _**FAIL**_ this test.
+    - No prior whitespace should be deleted and the suggestion should be cleanly applied.
+    - Example:  applying `open` to `you op` should result in `you open ` for the full context.
+
+- **TEST_NW_Q**:  Using the default (`sil_euro_latin`) keyboard, press the far upper-left of the 'q' (or 'Q') key.
+  - All suggestions should begin with the corresponding letter and case.  (So, 'question' for 'q' or 'Question' for 'Q'.)
+  - _(nts: This test and the one below are adopted from https://github.com/keymanapp/keyman/pull/7241.)_
+
+- **TEST_E_P**:  Using the default (`sil_euro_latin`) keyboard, press the far upper-right of the 'p' (or 'P') key.
+  - All suggestions should begin with the corresponding letter and case.
+
+- **TEST_GUILLEMET**: Guillemets («») are used to quote a speech in some language, i.e. Khmer and Jarai. We would like to ensure that the quillemet won't get delete when a predictive text is in action.
+  - In Keyman for iOS app with [Jarai](https://keyman.com/keyboards/sil_jarai?bcp47=jra-khmr) keyboard active, go to the shift layer and press `«` on the first row.
+  - Now press `ស` (the second key from the left on the third row) and pick the first option on the suggestion banner.
+  - FAIL this test if the guillemet disappears.
