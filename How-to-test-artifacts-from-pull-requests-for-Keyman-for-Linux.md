@@ -46,13 +46,12 @@ You can install the packages in a terminal window with:
 ```bash
 cd $HOME/Downloads/archive/results # replace with the location of the .deb files
 sudo apt update
-sudo dpkg -i \
-{ibus-keyman,libkmnkbp0}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
-{keyman,python3-keyman-config}*$(lsb_release -s -c)*all.deb
+sudo apt install \
+./{ibus-keyman,libkmnkbp0,keyman-system-service}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
+./{keyman,python3-keyman-config}*$(lsb_release -s -c)*all.deb
 ```
-Afterwards reboot the machine.
 
-**Note:** _If you get an error message from the `dpkg` step that processing `python3-keyman-config` (and also `keyman`) failed - that is expected because `dpkg` doesn't automatically install the required dependencies. This can be rectified by running `sudo apt install -f` which will install the missing dependencies._
+Afterwards reboot the machine.
 
 ## Sanity check
 
