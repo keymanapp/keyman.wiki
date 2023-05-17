@@ -390,7 +390,7 @@ Run the following tests in a terminal window.
     aŋ
     m
     ```
-- **TEST_SELECTION_BS_ETA:**
+- **TEST_SELECTION_BS_E2A:**
   - Open gedit
   - Switch to "IPA (SIL)" keyboard
   - Type `abcdef`
@@ -398,7 +398,7 @@ Run the following tests in a terminal window.
   - press `←` (cursor left) three times to select `def`
   - press Backspace
   - verify that `def` is deleted and the remaining text is `abc`
-- **TEST_SELECTION_BS_ATE:**
+- **TEST_SELECTION_BS_A2E:**
   - Open gedit
   - Switch to "IPA (SIL)" keyboard
   - Type `abcdef`
