@@ -10,14 +10,17 @@
 - [ ] Windows 10 (x64) - VM or physical okay
 - [ ] Windows 11 (x64) - VM or physical okay
 - [ ] Keyboards for Caps Lock test sets - The test keyboard layouts are found in the keyman repo at [`app/windows/src/test/manual-tests/caps-lock-stores`](https://github.com/keymanapp/keyman/tree/master/windows/src/test/manual-tests/caps-lock-stores).
-- [ ] Build off of https://github.com/keymanapp/keyman/pull/6629
+- [ ] Download the 64-bit version of the basic Text Editor this is built as part of the `Test Artifacts` found in the PR.
+
+![Download_Text_Editor](https://github.com/keymanapp/keyman/assets/58423624/9d9375e0-0c8a-4a8e-a28c-571c26111ad5)
+
 
 ## Setup Steps ##
 1. Uninstall previous versions of Keyman Desktop and Keyman Developer on the system
 2. Restart system, install updates
 3. Make sure all additional Windows languages are removed
 4. Make sure no debug flags are set in HKCU/Software/Keyman/Debug
-5. Install the PR6629 build version of Keyman for Windows
+5. Place the Basic Text editor executable in a location on the test machine. Run it where mentioned throughout the acceptance test procedure. e.g the `Downloads` folder, `Documents` folder. 
 
 ---
 
@@ -41,7 +44,7 @@
   - If the package includes a readme file, verify that it appears in the install window.
   - If the package includes a welcome file, verify that it appears after installation.
   - Click OK to close Keyman Configuration
-  - Start Notepad
+  - Start the `Text Editor`
   - Verify that the newly installed keyboard appears in the Keyman menu and can be selected
 
 - **TEST_INSTALL_PKG_DISK**: 
@@ -49,11 +52,11 @@
   - Locate a .kmp file on disk and double-click to install it
   - If the package includes a readme file, verify that it appears in the install window.
   - If the package includes a welcome file, verify that it appears after installation.
-  - Start Notepad
+  - Start `Text Editor`
   - Verify that the keyboard appears in the Keyman menu
 
 - **TEST_KEYBOARD_OUTPUT**: 
-  - Start Notepad and select a Keyman keyboard (testing Legacy integration)
+  - Start `Text Editor` and select a Keyman keyboard (testing Legacy integration)
   - Verify that various test sequences are output correctly
   - Start Word and select a Keyman keyboard (testing TSF integration)
   - Verify that various test sequences are output correctly
@@ -307,8 +310,8 @@ To run these tests the EuroLatin (SIL) Keyboard from [here](https://keyman.com/k
    
   ![Search_bar](https://user-images.githubusercontent.com/58423624/152917408-785a34be-ad1e-4e06-bcc6-bea2bd86d70d.png)
 
-- **TEST_DOUBLE_PROCESSING_NOTEPAD**:
-  1. Open Notepad
+- **TEST_DOUBLE_PROCESSING_TEXTEDITOR**:
+  1. Open `Text Editor`
   2. Start Keyman
   2. Select the EuroLatin Keyboard
   3. Type a sequence of letters `a` `b` `c` `d`  
@@ -361,7 +364,7 @@ For example when type `he`  the text will become `h[1ɛ 2ɜ 3ə 4e 5ɘ]` then yo
   - Expected Result: `try æ###`
 
 * **TEST_IMSAMPLE_BACKSPACE:**
-Using Notepad or Libreoffice 
+Using `Text Editor`or `Libreoffice` 
   - Type `f`
   - Type `e`
   - The screen should have f[1ɛ 2ɜ 3ə 4e 5ɘ]
@@ -404,19 +407,19 @@ This keyboard will display the IMX window as soon as a string the matches the pi
 For all these tests install the Simplified Chinese Keyboard cs-pinyin.cmp found [here](https://keyman.com/keyboards/cs-pinyin)
 
 * **TEST_SIMPLIFIED_CHINESE_SINGLE**:
-    Using Notepad or equivalent.
+    Using `Text Editor` or equivalent.
     - Type `o`  - The IMX window should appear
     - Choose the 4th option
     - Expected result: 喔
 
 * **TEST_SIMPLIFIED_CHINESE_MULTIPLE**:
-    Using Notepad or equivalent.
+    Using `Text Editor` or equivalent.
     - Type `h` `a` `n` `z` `i`  - The IMX window will appear and in the top left the letters `hanzi` will be present
     - Choose the 5th option
     - Expected result: 汉字变换
 
 * **TEST_SIMPLIFIED_CHINESE_BACKSPACE_1**:
-    Using Notepad or equivalent.
+    Using `Text Editor` or equivalent.
     This is to test the backspace occurring mid pinyin sequence before a character is output to the app
     - Type `h` `a` `n` `z` `i` - The IMX window will appear and in the top left the letters `hanzi` will be present
     - Press Backspace twice  - The IMX window should now have the top left letters of `han`.
@@ -424,7 +427,7 @@ For all these tests install the Simplified Chinese Keyboard cs-pinyin.cmp found 
     - Expected result: 汗
 
 * **TEST_SIMPLIFIED_CHINESE_BACKSPACE_2**:
-    Using Notepad or equivalent.
+    Using `Text Editor` or equivalent.
     This is to test the backspace of already output characters.
     - Type `h` `a` `n` `z` `i` - The IMX window will appear and in the top left the letters `hanzi` will be present.
     - Choose the 5th option
@@ -452,7 +455,7 @@ Keyboards for the following test are found in the zip file [store_context_kbd.zi
 
 **TEST_21_OPTION_STORE:**
 1. Install **021 - options.kmx**
-2. Open Notepad
+2. Open `Text Editor`
 3. Select  021-options.kmx as the current keyboard.
 4. Type <kbd>a</kbd><kbd>1</kbd><kbd>a</kbd><kbd>0</kbd><kbd>a</kbd>
 
@@ -460,7 +463,7 @@ Expected Result: "no foo.foo.no foo"
 
 **TEST_OUTPUT_KEYSTROKE**
 1. Install **043 - output and keystroke.kmx**
-2. Open Notepad
+2. Open `Text Editor`
 3. Select  043 - output and keystroke.kmx as the current keyboard.
 4. Type <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd>
 
@@ -469,7 +472,7 @@ Expected Result: "abd3"
 **TEST_OUTPUT_KEYSTROKE_INVALID_CONTEXT**
 
 1. If not installed from the previous test - Install **043 - output and keystroke.kmx**
-2. Open Notepad
+2. Open `Text Editor`
 3. Select  043 - output and keystroke.kmx as the current keyboard.
 4. Type <kbd>1</kbd><kbd>2</kbd><kbd>Enter</kbd><kbd>3</kbd>
 
@@ -479,7 +482,7 @@ Expected Result: \
 
 **TEST_DEADKEY_AND_CONTEXT**
 1. Install **045 - deadkey and context.kmx**
-2. Open Notepad
+2. Open `Text Editor`
 3. Select  045 - deadkey and context.kmx as the current keyboard.
 4. Type <kbd>y</kbd><kbd>z</kbd><kbd>Shift</kbd>+<kbd>/</kbd>
 
