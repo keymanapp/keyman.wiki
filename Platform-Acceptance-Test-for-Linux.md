@@ -37,7 +37,7 @@ Either VM or physical machine will work.
 
   </details>
 
-<!-- - [ ] Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
+- [ ] Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu") **(only with Keyman 17+!)**
 
   <details>
   <summary><s>Expand to see how to do and verify this</s></summary>
@@ -52,7 +52,6 @@ Either VM or physical machine will work.
 
     This should output `wayland`.
   </details>
--->
 
 - [ ] Ubuntu 23.04 Lunar with Gnome Shell and X11 ("Ubuntu on Xorg")
 
@@ -71,6 +70,22 @@ Either VM or physical machine will work.
 
     This should output `x11`.
 
+  </details>
+
+- [ ] Ubuntu 23.04 Lunar with Gnome Shell and Wayland ("Ubuntu") **(only with Keyman 17+!)**
+
+  <details>
+  <summary><s>Expand to see how to do and verify this</s></summary>
+
+  - when login in, click the cog and select "Ubuntu" (not "Ubuntu on Xorg")
+
+  - verify that you're using Wayland by running the following command in a terminal:
+
+    ```bash
+    echo $XDG_SESSION_TYPE
+    ```
+
+    This should output `wayland`.
   </details>
 
 - [ ] Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
@@ -171,7 +186,7 @@ Either VM or physical machine will work.
 
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
-<!-- - **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")-->
+- **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu") **(Only with Keyman 17+)**
 - **GROUP_LUNAR_X11**: Ubuntu 23.04 Lunar with Gnome Shell and X11 ("Ubuntu on Xorg")
 - **GROUP_WASTA20**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 - **GROUP_WASTA22**: Wasta 22.04 with Cinnamon ("Cinnamon (Default)")
@@ -362,8 +377,9 @@ Run the following tests in a terminal window.
 
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
-<!-- - **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")-->
+- **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")  **(Only with Keyman 17+)**
 - **GROUP_LUNAR_X11**: Ubuntu 23.04 Lunar with Gnome Shell and X11 ("Ubuntu on Xorg")
+- **GROUP_LUNAR_WAYLAND**: Ubuntu 23.04 Lunar with Gnome Shell and Wayland ("Ubuntu")  **(Only with Keyman 17+)**
 - **GROUP_WASTA20**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 - **GROUP_WASTA22**: Wasta 22.04 with Cinnamon ("Cinnamon (Default)")
 
@@ -427,7 +443,7 @@ Run the following tests in a terminal window.
 
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
 - **GROUP_JAMMY_X11**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg")
-<!-- - **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")-->
+- **GROUP_JAMMY_WAYLAND**: Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")  **(Only with Keyman 17+)**
 - **GROUP_LUNAR_X11**: Ubuntu 23.04 Lunar with Gnome Shell and X11 ("Ubuntu on Xorg")
 - **GROUP_WASTA20**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 - **GROUP_WASTA22**: Wasta 22.04 with Cinnamon ("Cinnamon (Default)")
@@ -453,7 +469,7 @@ Keyman. Afterwards run `sudo apt install keyman` before running the following te
 ## SUITE_UPDATE: Update an existing installation
 
 - **GROUP_FOCAL**: Ubuntu 20.04 Focal with Gnome Shell and X11 ("Ubuntu")
-<!-- - **GROUP_JAMMY**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg") or Wayland ("Ubuntu")-->
+- **GROUP_JAMMY**: Ubuntu 22.04 Jammy with Gnome Shell and X11 ("Ubuntu on Xorg") or Wayland ("Ubuntu")
 - **GROUP_LUNAR_X11**: Ubuntu 23.04 Lunar with Gnome Shell and X11 ("Ubuntu on Xorg")
 - **GROUP_WASTA20**: Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 - **GROUP_WASTA22**: Wasta 22.04 with Cinnamon ("Cinnamon (Default)")
