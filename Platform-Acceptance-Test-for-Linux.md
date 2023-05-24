@@ -395,7 +395,7 @@ Run the following tests in a terminal window.
   - Switch to "IPA (SIL)" keyboard
   - Type `abcdef`
   - click after `f`
-  - press `←` (cursor left) three times to select `def`
+  - press `←` key (cursor left) three times to select `def`
   - press Backspace
   - verify that `def` is deleted and the remaining text is `abc`
 - **TEST_SELECTION_BS_ABE:**
@@ -403,9 +403,25 @@ Run the following tests in a terminal window.
   - Switch to "IPA (SIL)" keyboard
   - Type `abcdef`
   - click after `c`
-  - press `→` (cursor right) three times to select `def`
+  - press `→` key (cursor right) three times to select `def`
   - press Backspace
   - verify that `def` is deleted and the remaining text is `abc`
+- **TEST_SELECTION_REPLACE_EBA:**
+  -  Open gedit
+  -  Switch to "IPA (SIL)" keyboard
+  -  Type `abcndef`
+  -  click after `f`
+   - press `←` key (cursor left) three times to select `def`
+   - press Backspace
+   - verify that `def` is deleted and the remaining text is `abcŋ`
+- **TEST_SELECTION_REPLACE_ABE:**
+  -  Open gedit
+  -  Switch to "IPA (SIL)" keyboard
+  -  Type `abcndef`
+  -  click after `c`
+  -  press `→` key (cursor right) three times to select def
+  -  press Backspace
+  -  verify that `def` is deleted and the remaining text is `abŋ`
 
 ## SUITE_UNINSTALL: Uninstallation
 
