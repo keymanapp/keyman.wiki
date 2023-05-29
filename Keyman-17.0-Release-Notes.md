@@ -21,6 +21,7 @@
 
 # Keyman for Linux
 
+* Works now with Wayland ([#4273](https://github.com/keymanapp/keyman/issues/4273))
 
 # KeymanWeb
 
