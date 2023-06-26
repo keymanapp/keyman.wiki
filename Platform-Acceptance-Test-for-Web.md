@@ -15,7 +15,6 @@ Remember that KeymanWeb is embedded into the iOS and Android apps, thus we need 
 - **TEST_CI_IOS_MASTER:** ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_iOS_Master)/statusIcon) Verify latest CI build of [the iOS master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_iOS_Master) is successful
 - **TEST_VERIFY_HISTORY:** Verify `web/history.md` contains information on all the current changes.
 
-
 ## SUITE_DESKTOP: Desktop Platforms
 
 Ensure that all tests in the selections below are run on a representative set of the following browsers and setups:
@@ -29,7 +28,7 @@ Ensure that all tests in the selections below are run on a representative set of
 
 ### Baseline Tests 
 
-Use the [`web/samples/minified.html`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/samples/minified.html) sample page for the following tests.
+From the testing index page, use the first link ("View Keymanweb use samples") and then select "[Example 1](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/src/samples/simplest/)" for the following tests.
 
 * **TEST_BASELINE_ADD_SIL_IPA:** Using the "Add a keyboard by keyboard name" section, add `sil_ipa`.
   - Ensure the key sequence <kbd>n</kbd><kbd>></kbd> produces `ŋ`.
@@ -53,7 +52,7 @@ Use the [`web/samples/minified.html`](https://build.palaso.org/repository/downlo
 
 ### Text Selection Tests
 
-These tests are all run with the **web_context_tests** keyboard, in the [Unminified Test Page](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/testing/unminified.html). They should be run on both INPUT and TEXTAREA elements. **Press Ctrl+F5 to reload the page between tests**.
+These tests are all run with the **web_context_tests** keyboard on the [Test unminified Keymanweb test page](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/src/test/manual/web/unminified.html). They should be run on both INPUT and TEXTAREA elements. **Press Ctrl+F5 to reload the page between tests**.
 
 * **TEST_SELECTION:** Type <kbd>a</kbd><kbd>b</kbd><kbd>c</kbd><kbd>x</kbd>. Select `bc` and type <kbd>q</kbd>. The output after the final key should be `aqx`. (This is testing selection replacement with no matching keyboard rule.)
 
@@ -69,9 +68,15 @@ These tests are all run with the **web_context_tests** keyboard, in the [Unminif
 
 * **TEST_CONTEXT_SELECTION_4:** Type <kbd>x</kbd><kbd>a</kbd><kbd>b</kbd><kbd>c</kbd><kbd>x</kbd>. Select the `abc` characters, and type <kbd>d</kbd>. The output after the final key should be `xdx`.
 
+* **TEST_SELECTION_SHIFT:** Type <kbd>a</kbd><kbd>b</kbd><kbd>c</kbd><kbd>x</kbd>.  Select `bc` and then press the left <kbd>Shift</kbd> key on the OSK.  The output after pressing shift should be `abcx`, with `bc` still selected.
+
+* **TEST_TYPING_AUTOSCROLL:** Type a very long string of text into the "input field" element using the "English - English" keyboard until the text reaches its right-hand side.  
+    - Type three additional letters.  
+    - Verify that the text is automatically scrolled so that the last three characters and the caret (the thin, blinking `|` mark for text position) are visible.
+
 ### Element Attachment Tests
 
-* **TEST_ATTACHMENT_API:** Utilize the [`web/testing/attachment-api`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/testing/attachment-api/index.html?mode=auto) samples page to test the following:
+* **TEST_ATTACHMENT_API:** Utilize the [Attachment/Enablement API functionality](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/src/test/manual/web/attachment-api/index.html?mode=auto) samples page to test the following:
   - `'auto'` attachment mode properly and automatically attaches to each dynamically-added control.
   - `'manual'` attachment mode results in a page with no KMW-activated controls.
   - Each 'attached' control functions as expected for the keyboard(s) selected.
@@ -82,7 +87,7 @@ These tests are all run with the **web_context_tests** keyboard, in the [Unminif
 
 All behavior exhibited here should feel "normal".  These tests are solely to ensure that nothing got accidentally broken.
 
-For each of these, make use of the [`Tests the new Attachment/Enablement API functionality`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/testing/attachment-api/?mode=auto) test page.
+For each of these, make use of the [Attachment/Enablement API functionality](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/src/test/manual/web/attachment-api/index.html?mode=auto) test page.
 
 - **TEST_NORMAL_USE**:  Ensure that the keyboard displays and works correctly when first loaded up.
 
@@ -117,7 +122,7 @@ For each of these, make use of the [`Tests the new Attachment/Enablement API fun
   
 ### Tests CJK keyboard functionality
 
-Use the standard "Test unminified KeymanWeb" page.
+Use the standard [Test unminified Keymanweb test page](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/src/test/manual/web/unminified.html).
 
 - **TEST_JAPANESE_TYPING**:  Verify that a CJK keyboard still works.
 
@@ -153,7 +158,7 @@ Ensure that all tests in the selections below are run on a representative set of
 
 ### Baseline Tests 
 
-Use the [`web/samples/minified.html`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/samples/minified.html) sample page for the following tests.
+From the testing index page, use the first link ("View Keymanweb use samples") and then select "[Example 1](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/src/samples/simplest/)" for the following tests.
 
 * **TEST_BASELINE_ADD_SIL_IPA:** Using the "Add a keyboard by keyboard name" section, add `sil_ipa`.
   - For physical devices, ensure the key sequence <kbd>n</kbd><kbd>></kbd> produces `ŋ`.
@@ -163,8 +168,9 @@ Use the [`web/samples/minified.html`](https://build.palaso.org/repository/downlo
 
 * **TEST_BASELINE_ADD_KHMER_ANGKOR:** Using the "Add a keyboard by keyboard name" section, add `khmer_angkor`.
   - If using a physical keyboard, ensure the key combination <kbd>Ctrl</kbd>+<kbd>Alt</kbd><kbd>B</kbd> produces `ឞ`. Delete the character again.
-  - Type in the following sequence on touch:  <kbd>ស</kbd> <kbd> ុ</kbd> <kbd> ្រ</kbd> (subkey of <kbd>រ</kbd>) <kbd>ក</kbd>.  You should see `ស្រុក`.
-  - For physical devices, typing the following (US) keys in sequence: <kbd>s</kbd> <kbd>u</kbd> <kbd>j</kbd> <kbd>r</kbd> <kbd>k</kbd>. You should see `ស្រុក`.
+  - If the keyboard has four rows (phone form-factor):  Type in the following sequence on touch:  <kbd>ស</kbd> <kbd> ុ</kbd> <kbd> ្រ</kbd> (subkey of <kbd>រ</kbd>) <kbd>ក</kbd>.  You should see `ស្រុក`.
+  - If the keyboard has five rows (tablet form-factor): <kbd>s</kbd> <kbd>u</kbd> <kbd>j</kbd> <kbd>r</kbd> <kbd>k</kbd>. You should see `ស្រុក`.
+      - If the number of rows shown does not match the type of device you're using, fail the test for this.
   - Continuing from the last test, hit <kbd>Backspace</kbd>, checking each time to ensure the output is as expected.  As this is a reorder (keyboard) rule test, you should see:
     - `ស្រុ`
     - `ស្រ`
@@ -183,9 +189,23 @@ Use the [`web/samples/minified.html`](https://build.palaso.org/repository/downlo
   - Ensure that the tri-color key (on both 'default' and 'shift' layers) changes layer appropriately and that keys pressed automatically transition back to the default layer.  (The 'default' layer's variant is very unusual, as it matches a keyboard rule and changes layer, but doesn't generate direct output!)
   - Test that a subkey on the 'default' and on the 'shift' layers output the expected character.
 
+* **TEST_BASELINE_AUTOSCROLL:** Type a very long string of text into the "input field" element using the "English - English" keyboard until the text reaches its right-hand side.  
+    - Type three additional letters.  
+    - Verify that the text is automatically scrolled so that the last three characters and the caret (the thin, blinking `|` mark for text position) are visible.
+    - Verify that the keyboard does not disappear at any point while typing and that it is still visible.
+
+* **TEST_ROTATION:** Put the test device into 'portrait' orientation - with the longer dimension held vertically.
+    * Type <key>a</key> into the input field.
+    * Rotate your device to a landscape (horizontal) orientation.
+    * Verify that the OSK repositions itself at the bottom of the screen and occupies the full width of the device.
+    * Rotate the device back to a portrait (vertical) orientation.
+    * Again, verify that the OSK repositions itself at the bottom of the screen and occupies the full width of the device.
+        - After rotation, it is possible that the previously-typed 'a' will not be visible.  
+        - If so, please create a separate issue for this, but do not fail the test.  (It appears to be a 16.0 issue, too.)
+
 ### Element Attachment Tests
 
-* **TEST_ATTACHMENT_API:** Utilize the [`web/testing/attachment-api`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/testing/attachment-api/index.html?mode=auto) samples page to test the following:
+* **TEST_ATTACHMENT_API:** Utilize the [Attachment/Enablement API functionality](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/src/test/manual/web/attachment-api/index.html?mode=auto) test page to test the following:
   - `'auto'` attachment mode properly and automatically attaches to each dynamically-added control.
   - `'manual'` attachment mode results in a page with no KMW-activated controls.
   - Each 'attached' control functions as expected for the keyboard(s) selected.
@@ -195,7 +215,7 @@ Use the [`web/samples/minified.html`](https://build.palaso.org/repository/downlo
 ### Site-based tests of attachment API
 All behavior exhibited here should feel "normal".  These tests are solely to ensure that nothing got accidentally broken.
 
-For each of these, make use of the [`Tests the new Attachment/Enablement API functionality`](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/testing/attachment-api/?mode=auto) test page.
+For each of these, make use of the [Attachment/Enablement API functionality](https://build.palaso.org/repository/download/Keymanweb_TestPullRequests/TBD:id/src/test/manual/web/attachment-api/index.html?mode=auto) test page.
 
 - **TEST_NORMAL_USE**:  Ensure that the keyboard displays and works correctly when first loaded up.
 
