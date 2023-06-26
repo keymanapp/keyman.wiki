@@ -1,9 +1,11 @@
 
 # Developer
 
+* `&displayMap` allows keyboard developers to specify a font mapping to PUA for the On Screen Keyboard and Touch Layout to resolve diacritic rendering issues (#9032)
+
 # Keyman for Windows
 
-* Minimum support version of WIndows is 10.0
+* Minimum support version of Windows is 10.0
 
 # Keyman for macOS
 
