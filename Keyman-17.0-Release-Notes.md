@@ -2,6 +2,9 @@
 # Developer
 
 * `&displayMap` allows keyboard developers to specify a font mapping to PUA for the On Screen Keyboard and Touch Layout to resolve diacritic rendering issues (#9032)
+* `kmcomp` will be removed and replaced with `kmc` in 17.0 (#9158)
+  * TODO: transition guide
+  * TODO: documentation
 
 # Keyman for Windows
 
@@ -34,5 +37,11 @@
 * **BREAKING** Change package name from `com.tavultesoft.kmea` to `com.keyman.engine` #7881
 
 * **BREAKING** Update to Java 11 #8543
+
+# Keyman Engine for Web
+
+* We have reworked Keyman Engine for Web internally to use more modern JS practices; this has resulted in significant internal changes. 
+Use of Web’s documented API (see Web’s reference section on help.keyman.com) will be unaffected, but uses of undocumented functions may break #8560
+* The on-screen-keyboard for Keyman Engine for Web has been almost fully modularized in a manner designed for embedding in our other Keyman platforms #8560
 
 # New Localizations
