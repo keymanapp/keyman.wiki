@@ -40,8 +40,8 @@
 
 * **BREAKING** Initialization option [`setActiveOnRegister`](https://help.keyman.com/developer/engine/web/17.0/reference/core/init) is now a boolean and not a string #8458
 
-* **BREAKING** We have reworked Keyman Engine for Web internally to use more modern JS practices; this has resulted in significant internal changes. 
-Use of Web’s documented API (see Web’s reference section on help.keyman.com) will be unaffected, but uses of undocumented functions may break #8560
-* The on-screen-keyboard for Keyman Engine for Web has been almost fully modularized in a manner designed for embedding in our other Keyman platforms #8560
+* **BREAKING** We have reworked Keyman Engine for Web internally to use ES modules throughout; this has resulted in significant internal changes. 
+The current [API](https://help.keyman.com/developer/engine/web/current-version/) will continue to work without modification, but use of undocumented functionality may break #8560
+* The on-screen-keyboard for Keyman Engine for Web has been modularized in preparation for embedding in other Keyman platforms #8560
 
 # New Localizations
