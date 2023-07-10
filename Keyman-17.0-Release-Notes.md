@@ -30,8 +30,6 @@
 
 # KeymanWeb
 
-* **BREAKING** Initialization option [`setActiveOnRegister`](https://help.keyman.com/developer/engine/web/17.0/reference/core/init) is now a boolean and not a string #8458
-
 # Keyman Engine for Android
 
 * **BREAKING** Change package name from `com.tavultesoft.kmea` to `com.keyman.engine` #7881
@@ -40,7 +38,9 @@
 
 # Keyman Engine for Web
 
-* We have reworked Keyman Engine for Web internally to use more modern JS practices; this has resulted in significant internal changes. 
+* **BREAKING** Initialization option [`setActiveOnRegister`](https://help.keyman.com/developer/engine/web/17.0/reference/core/init) is now a boolean and not a string #8458
+
+* **BREAKING** We have reworked Keyman Engine for Web internally to use more modern JS practices; this has resulted in significant internal changes. 
 Use of Web’s documented API (see Web’s reference section on help.keyman.com) will be unaffected, but uses of undocumented functions may break #8560
 * The on-screen-keyboard for Keyman Engine for Web has been almost fully modularized in a manner designed for embedding in our other Keyman platforms #8560
 
