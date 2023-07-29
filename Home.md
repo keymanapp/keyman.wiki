@@ -16,6 +16,9 @@ Some shortcuts to pages in this wiki:
 - [KMP Metadata File (kmp.inf and kmp.json)](https://github.com/keymanapp/keyman/wiki/KMP-Metadata-File-(kmp.inf-and-kmp.json))
 - [Permalinks for keyboards](https://github.com/keymanapp/keyman/wiki/Permalinks-for-keyboards)
 
+## Glossary
+- [Useful Definitions for Keyman Developers](https://github.com/keymanapp/keyman/wiki/Keyman-glossary)
+
 ## Testing
 
 - [How to test artifacts from pull requests for Keyman for Linux](https://github.com/keymanapp/keyman/wiki/How-to-test-artifacts-from-pull-requests-for-Keyman-for-Linux)
