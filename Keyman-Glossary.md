@@ -3,7 +3,7 @@
 The existing text in the document the immediately preceeds the position where new text will be inserted. The context, particularly the last character of the context, may impact what text will be produced for the next keystroke.
 
 ### Keyboard
-Several discrete things may be referred to as a 'keyboard'. In the context of Keyman, the word 'keyboard' often refers to the [Keyman Keyboard](./Keyman-Glossary#Keyman-Keyboard), a dynamic keyboard implemented in software and designed to support text input for one or more scripts.
+Several discrete things are referred to as a keyboards. In the context of Keyman, 'keyboard' often refers to the [Keyman Keyboard](./Keyman-Glossary#Keyman-Keyboard), a dynamic keyboard implemented in software and designed to support text input for one or more scripts.
 
 Keyboard may also mean:
 
