@@ -12,4 +12,4 @@ Keyboard may also mean:
 - **Touch Keyboard** - the keyboard displayed for text input on a mobile device with a [touchscreen](https://en.wikipedia.org/wiki/Touchscreen) such as a smartphone or tablet
 
 #### Keyman Keyboard
-A software component that accepts incoming keystrokes and produces text output appropriate to a certain script. A Keyman Keyboard is built using Keyman Developer and contains rules that determine what text to output for a given keystroke and [context](./Keyman-Glossary#Context).
+A software component that accepts incoming keystrokes and produces text output appropriate to a certain script. A Keyman Keyboard is built using Keyman Developer and contains rules that determine what text to output for a given keystroke and [context](#Context).
