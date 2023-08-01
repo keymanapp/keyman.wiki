@@ -1,6 +1,7 @@
 
 ### Context
 The existing text in the document that immediately preceeds the insertion point. The context, particularly the last character of the context, can impact what text will be produced by the next keystroke. 
+
 For example, a user is editing a document containing the text "abc123", and the user has clicked between the letters b and c so that the insertion point is after the second character in the document. The context in this scenario would be simply "ab".
 
 ### Client Application
