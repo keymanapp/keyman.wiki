@@ -40,7 +40,7 @@ Clicking the link will download the artifacts as a zip file. Unpack the zip file
 You can install the packages in a terminal window with:
 
 ```bash
-cd $HOME/Downloads/archive/results # replace with the location of the .deb files
+cd $HOME/Downloads/keyman-binarypkgs # replace with the location of the .deb files
 sudo apt update
 sudo apt install \
 ./{ibus-keyman,libkmnkbp0,keyman-system-service}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
