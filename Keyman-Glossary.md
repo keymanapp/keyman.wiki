@@ -11,6 +11,9 @@ A key that does not produce text output on its own but impacts the text produced
 ### Input Method
 A software component that is invoked by the operating system to support text input. An input method may support a single language and a single script, or it may support many scripts and languages with a single input method as Keyman does.
 
+### Key Code
+(Also known as 'virtual key code') The value used by the operating system to identify the physical key that was pressed. For example, Microsoft Windows identifies the S key with key code 0x53 and macOS identifies the S key with key code 0x01.
+
 ### Keyboard
 Several discrete things are referred to as a keyboards. In the context of Keyman, 'keyboard' often refers to the [Keyman Keyboard](#keyman-keyboard), a dynamic keyboard implemented in software and designed to support text input for one or more scripts.
 
