@@ -24,4 +24,4 @@ A data structure that represents the words in use for a language and their relat
 See [Dead Key](#dead-key)
 
 ### Predictive Text
-A keyboard feature that attempts to predict what words the user is typing, offering suggestions as the user types and also corrections in case the user has misspelled a word. Predictive Text requires a language-specific [Lexical Model](#lexical-model) to inform its predictions. 
+A keyboard feature that attempts to predict what words the user is typing, offering suggestions as the user types and also corrections in case the user has misspelled a word. To implement predictive text for a given language, a [lexical model](#lexical-model) is required. 
