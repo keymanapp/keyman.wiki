@@ -1,8 +1,8 @@
-Each pull request (PR) that touches files from Keyman for Linux or core processor gets build on our Jenkins continuous integration server. Testing those packages requires some manual steps.
+Each pull request (PR) that touches files from Keyman for Linux or core processor gets build with [GitHub Actions](https://github.com/keymanapp/keyman/actions/workflows/deb-packaging.yml). Testing those packages requires some manual steps.
 
 ## Prerequisites
 
-- create an account on Jenkins (see [below](#Creating-an-account-on-Jenkins))
+- you'll need to be logged in to GitHub in order to be able to download the packages from GitHub Actions.
 
 ## Downloading and installing PR packages
 
@@ -23,19 +23,15 @@ To download the build artifacts for Linux it is easiest to follow the "Test Arti
 
 2. go through status section of PR on GitHub
 
-Another option is to look in the status section of the PR on GitHub and click on the "Details" link behind "Test: Keyman packaging (Linux)":
+Another option is to look in the status section of the PR on GitHub and click on the "Details" link behind "Debian packaging":
 
-Note: Do **not** use the "Test-14.0 (Keyman - Linux)" link.
+![image](https://github.com/keymanapp/keyman/assets/181336/9f560876-9e1e-4b56-9f3d-088a931d1e35)
 
-![GitHubStatusSection](https://user-images.githubusercontent.com/181336/131090904-38d9c1b4-07dc-4f12-8e09-b5677f1770b9.png)
+On the GitHub action page click on "keyman-binarypkgs" link in the _Artifacts_ section:
 
-On the PR build page on Jenkins click on the "Build Artifacts" link at the top:
+![image](https://github.com/keymanapp/keyman/assets/181336/3a7521e8-1d3e-4f87-8c78-7777f3a47e53)
 
-![JenkinsBuildArtifacts](https://user-images.githubusercontent.com/181336/131090959-0f8a3476-6a32-45a7-b52b-dac9bfd4a720.png)
-
-You can either download all artifacts in a zip file, or click on the "results" link and then download only the packages for your Ubuntu version.
-
-If you downloaded all artifacts, unpack the zip file.
+Clicking the link will download the artifacts as a zip file. Unpack the zip file.
 
 </details>
 
