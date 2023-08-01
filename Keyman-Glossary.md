@@ -5,6 +5,9 @@ The existing text in the document that immediately preceeds where new text will 
 ### Dead Key
 A key that does not produce text output on its own but impacts the text produced by the next keystroke. For example, if the apostrophe key is defined as a dead key, then typing the apostrophe followed by the letter e, could produce the output é.
 
+### Input Method
+A software component that is invoked by the operating system while typing to support text input. An input method may support a single language and a single script, or it may support many with a single input method as Keyman does.
+
 ### Keyboard
 Several discrete things are referred to as a keyboards. In the context of Keyman, 'keyboard' often refers to the [Keyman Keyboard](#keyman-keyboard), a dynamic keyboard implemented in software and designed to support text input for one or more scripts.
 
