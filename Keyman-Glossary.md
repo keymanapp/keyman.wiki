@@ -8,13 +8,17 @@ For example, a user is editing a document containing the text "abc123", and the 
 The application that is receiving and applying the text input. The application could be a word processor or a browser or the system settings app -- any application that supports text input. 
 
 ### Dead Key
-(Or **Marker**) A key that does not produce text output on its own but impacts the text produced by the next keystroke. For example, if the apostrophe key is defined as a dead key, then typing the apostrophe followed by the letter e, could produce the output é.
+(Or **Marker**) A key that does not produce text output on its own but impacts the text produced by the next keystroke. 
+
+For example, if the apostrophe key is defined as a dead key, then typing the apostrophe followed by the letter e, could produce the output é.
 
 ### Input Method
 A software component that is invoked by the operating system to support text input. An input method may support a single language and a single script, or it may support many scripts and languages with a single input method as Keyman does.
 
 ### Key Code
-(Or **Virtual Key Code**) The value used by the operating system to identify the physical key that was pressed. For example, Microsoft Windows identifies the S key with key code 0x53 and macOS identifies the S key with key code 0x01.
+(Or **Virtual Key Code**) The value used by the operating system to identify the physical key that was pressed. 
+
+For example, Microsoft Windows identifies the S key with key code 0x53 and macOS identifies the S key with key code 0x01.
 
 ### Keyboard
 Several discrete things are referred to as a keyboards. In the context of Keyman, 'keyboard' often refers to the [Keyman Keyboard](#keyman-keyboard), a dynamic keyboard implemented in software and designed to support text input for one or more scripts.
