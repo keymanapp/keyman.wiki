@@ -2,7 +2,7 @@ Each pull request (PR) that touches files from Keyman for Linux or core processo
 
 ## Prerequisites
 
-- you'll need to be logged in to GitHub in order to be able to download the packages from GitHub Actions.
+- You'll need to be logged in to GitHub in order to be able to download the packages from GitHub Actions.
 
 ## Downloading and installing PR packages
 
@@ -66,7 +66,3 @@ Before running more detailed tests, please run a quick sanity check to verify th
 - and check the dropdown again
 
 If it still doesn't appear, scream for help - something is likely wrong with the system :smile: 
-
-## Creating an account on Jenkins
-
-In order to be able to download artifacts you need an account on the [Jenkins continuous integration server](https://jenkins.lsdev.sil.org). Please use **firstname_lastname** in all lowercase characters as account name. After account creation send an email to _gerrit at sil.org_ with your username so that you can be given the necessary permissions.
