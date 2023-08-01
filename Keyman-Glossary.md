@@ -1,6 +1,6 @@
 
 ### Context
-The existing text in the document that immediately preceeds where new text will be inserted. The context, particularly the last character of the context, can impact what text will be produced by the next keystroke.
+The existing text in the document that immediately preceeds the insertion point. The context, particularly the last character of the context, can impact what text will be produced by the next keystroke.
 
 ### Dead Key
 A key that does not produce text output on its own but impacts the text produced by the next keystroke. For example, if the apostrophe key is defined as a dead key, then typing the apostrophe followed by the letter e, could produce the output é.
