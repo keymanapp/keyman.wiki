@@ -5,6 +5,7 @@
 * `kmcomp` will be removed and replaced with `kmc` in 17.0 (#9158)
   * TODO: transition guide
   * TODO: documentation
+  * kmc is now available as an NPM package in alpha (#8954)
 
 # Keyman for Windows
 
