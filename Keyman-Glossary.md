@@ -8,9 +8,7 @@ For example, a user is editing a document containing the text "abc123", and the 
 The application that is receiving and applying the text input. The application could be a word processor or a browser or the system settings app -- any application that supports text input. 
 
 ### Dead Key
-(Or **Marker**) A key that does not produce text output on its own but impacts the text produced by the next keystroke. 
-
-For example, if the apostrophe key is defined as a dead key, then typing the apostrophe followed by the letter e, could produce the output é.
+See [Marker](#marker)
 
 ### Input Method
 A software component that is invoked by the operating system to support text input. An input method may support a single language and a single script, or it may support many scripts and languages with a single input method as Keyman does.
@@ -36,7 +34,9 @@ A software component that accepts incoming keystrokes and produces text output a
 A data structure that represents the words in use for a language and their relative frequency of occurrence. A lexical model is required to support predictive text for a given language.
 
 ### Marker
-See [Dead Key](#dead-key)
+(Or **Dead Key / deadkey / dk**) A key that does not produce text output on its own but impacts the text produced by the next keystroke. 
+
+For example, if the apostrophe key is defined as a dead key, then typing the apostrophe followed by the letter e, could produce the output é.
 
 ### Predictive Text
 A keyboard feature that attempts to predict what words the user is typing, offering suggestions as the user types and also corrections in case the user has misspelled a word. To implement predictive text for a given language, a [lexical model](#lexical-model) is required. 
