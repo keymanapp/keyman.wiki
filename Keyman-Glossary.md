@@ -7,7 +7,13 @@ For example, a user is editing a document containing the text "abc123", and the 
 ### Client Application
 The application that is receiving and applying the text input. The application could be a word processor or a browser or the system settings app -- any application that supports text input. 
 
-### Dead Key
+### Deadkey
+(Or **Dead Key**, shorthand **dk**) On a keyboard, a key that does not produce text output on its own but impacts the text produced by the next keystroke. 
+
+For example, if the apostrophe key is defined as a dead key, then typing the apostrophe followed by the letter e, could produce the output é.
+
+In Keyman keyboard language, the `deadkey` statement represents a [marker](#marker), and is Keyman's implementation for supporting deadkeys.
+
 See [Marker](#marker)
 
 ### Input Method
@@ -34,9 +40,9 @@ A software component that accepts incoming keystrokes and produces text output a
 A data structure that represents the words in use for a language and their relative frequency of occurrence. A lexical model is required to support predictive text for a given language.
 
 ### Marker
-(Or **Dead Key / deadkey / dk**) A key that does not produce text output on its own but impacts the text produced by the next keystroke. 
+See also [Deadkey](#deadkey).
 
-For example, if the apostrophe key is defined as a dead key, then typing the apostrophe followed by the letter e, could produce the output é.
+A positional token in cached context and which is output from keyboard rules, that stores transient state, but which is not emitted as a character to the document. In the cached context, markers are conceptually stored between characters. Multiple markers can be inserted between a character pair, and those markers are ordered as well.
 
 ### Predictive Text
 A keyboard feature that attempts to predict what words the user is typing, offering suggestions as the user types and also corrections in case the user has misspelled a word. To implement predictive text for a given language, a [lexical model](#lexical-model) is required. 
