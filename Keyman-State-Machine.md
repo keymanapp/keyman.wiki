@@ -6,11 +6,13 @@ graph TD;
     (placed into Keyman file storage)"]);
     I -- uninstall --> S;
     I -- register --> R(["Registered
-    (associated with languages)"]);
+    (associated with language)"]);
     R -- unregister --> I;
-    R -- disable --> D([Disabled]);
+    R -- disable --> D(["Disabled
+    (still registered (in Keyman) but ignored)"]);
     D -- enable --> R;
-    R -- activate --> A([Activated]);
+    R -- activate --> A(["Activated
+    (will be used when typing)"]);
     A -- deactivate --> R;
     A -- disable --> D;
 ```
