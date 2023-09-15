@@ -15,7 +15,7 @@ Some shortcuts to pages in this wiki:
 - [history.md format](https://github.com/keymanapp/keyman/wiki/history.md-format)
 - [KMP Metadata File (kmp.inf and kmp.json)](https://github.com/keymanapp/keyman/wiki/KMP-Metadata-File-(kmp.inf-and-kmp.json))
 - [Permalinks for keyboards](https://github.com/keymanapp/keyman/wiki/Permalinks-for-keyboards)
-- [Keyman Engine State Machine](https://github.com/keymanapp/keyman/wiki/Keyman-Engine-State-Machine)
+- [Keyman State Machine](https://github.com/keymanapp/keyman/wiki/Keyman-State-Machine)
 
 ## Glossary
 - [Useful Definitions for Keyman Developers](https://github.com/keymanapp/keyman/wiki/Keyman-glossary)
