@@ -6,10 +6,12 @@
   * TODO: transition guide
   * TODO: documentation
   * kmc is now available as an NPM package in alpha (#8954)
+* Update to Unicode 15.1 (#9555)
 
 # Keyman for Windows
 
 * Minimum support version of Windows is 10.0
+* Update to Unicode 15.1 (#9555)
 
 # Keyman for macOS
 
