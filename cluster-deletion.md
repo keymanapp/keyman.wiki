@@ -51,4 +51,5 @@ Could then obtain row b. output by entering त
 When the whole cluster is deleted by backspace you lose the whole cluster
 क्क + backspace  → 
 
-## What about Emoji
+## Are there exceptions in which removing a cluster is acceptable?
+Emojis
