@@ -9,7 +9,7 @@ With left-to-right(LTR) language you have a keyboard key sequence that inserts c
 # Why this is a problem? 
 Keyman works as a rules-based input method: it maintains the context of what has been entered. If a certain codepoint sequence matches a rule then it will cause the correct number of codepoints already output to be deleted, using backspaces, and replaced by a new codepoint or sequence of codepoints. When the whole cluster and not a single character is deleted too many characters are removed before inserting the new characters. The end result to the user is that text is now jumbled. See the Malayalam example below.
 
-## Correct Behaviour
+# Correct Behaviour
 In Windows, the standard behaviour with backspace is to delete a single codepoint. The decision of how much to delete with backspace is left to the input method. This behaviour is the norm in Windows edit and richedit controls, Microsoft applications, including Office and Edge, and the majority of third-party applications.
 
 ## Example: Malayalam
