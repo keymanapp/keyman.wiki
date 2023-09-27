@@ -1,4 +1,4 @@
-Occasionally, a text editor will be released or updated, that has issues working with Keyman and other language input methods, specifically related to when a `backspace` key is pressed. 
+Occasionally, a text editor will be released or updated, that has issues working with Keyman and other language input methods, specifically related to when a `backspace` key is 'pressed' or issued. 
 
 # Summary: 
 The problem revolves around the handling of deletion of clusters vs. individual code points. Instead of deleting only the code point preceding the insertion point, some editors delete the entire cluster when the backspace key is pressed.
