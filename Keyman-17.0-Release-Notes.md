@@ -48,3 +48,5 @@ The current [API](https://help.keyman.com/developer/engine/web/current-version/)
 * The on-screen-keyboard for Keyman Engine for Web has been modularized in preparation for embedding in other Keyman platforms #8560
 
 # New Localizations
+
+* Mon (Burmese script) added for Windows, Android, Linux
