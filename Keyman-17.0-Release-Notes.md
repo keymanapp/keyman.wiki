@@ -49,4 +49,4 @@ The current [API](https://help.keyman.com/developer/engine/web/current-version/)
 
 # New Localizations
 
-* Mon (Burmese script) added for Windows, Android, Linux
+* Mon (Burmese script) added for Windows, Android, Linux ([#9550](https://github.com/keymanapp/keyman/pull/9550))
