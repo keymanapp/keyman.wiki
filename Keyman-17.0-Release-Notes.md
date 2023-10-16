@@ -1,11 +1,13 @@
 
 # Developer
 
-* `&displayMap` allows keyboard developers to specify a font mapping to PUA for the On Screen Keyboard and Touch Layout to resolve diacritic rendering issues (#9032)
-* `kmcomp` will be removed and replaced with `kmc` in 17.0 (#9158)
+* **BREAKING** `kmcomp` will be removed and replaced with `kmc` in 17.0 (#9158)
   * TODO: transition guide
   * TODO: documentation
   * kmc is now available as an NPM package in alpha (#8954)
+* **BREAKING** .keyboard_info files are now generated entirely from the package and keyboard files. Extra fields are available in packages for license file, welcome file, typing examples, related packages (including deprecated packages), additional font files (#9485)
+* **BREAKING** Keyboard and Lexical Model repositories have new build scripts (lm#226, kbd#2393)
+* `&displayMap` allows keyboard developers to specify a font mapping to PUA for the On Screen Keyboard and Touch Layout to resolve diacritic rendering issues (#9032)
 * Update to Unicode 15.1 (#9555)
 
 # Keyman for Windows
@@ -32,6 +34,12 @@
 * Works now with Wayland ([#4273](https://github.com/keymanapp/keyman/issues/4273))
 
 # KeymanWeb
+
+# Keyman Core
+
+* **BREAKING** header file has been renamed from keyboardprocessor.h to keyman_core_api.h (#9723)
+
+* **BREAKING** API identifiers have been renamed from km_kbp_ to km_core_ (#9724)
 
 # Keyman Engine for Android
 
