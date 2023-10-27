@@ -94,30 +94,30 @@ In brief:
 
   NO:
   ```c++
-    km_kbp_state_debug_item const *km_kbp_state_debug_items(km_kbp_state const *state, size_t *num_items)
+    km_core_state_debug_item const *km_core_state_debug_items(km_core_state const *state, size_t *num_items)
     {
   ```
 
   NO:
   ```c++
-    km_kbp_state_debug_item const *km_kbp_state_debug_items(km_kbp_state const *state, 
+    km_core_state_debug_item const *km_core_state_debug_items(km_core_state const *state, 
                                                             size_t *num_items)
     {
   ```
 
   YES:
   ```c++
-    km_kbp_state_debug_item const *
-    km_kbp_state_debug_items(
-      km_kbp_state const *state,
+    km_core_state_debug_item const *
+    km_core_state_debug_items(
+      km_core_state const *state,
       size_t *num_items
     ) {
   ```
 
   or YES:
   ```c++
-    km_kbp_state_debug_item const *km_kbp_state_debug_items(
-      km_kbp_state const *state,
+    km_core_state_debug_item const *km_core_state_debug_items(
+      km_core_state const *state,
       size_t *num_items
     ) {
   ```
@@ -314,10 +314,10 @@ Templates are permitted but should be used in private implementation detail and 
 
 ### Namespace
 
-The Keyman Common Core uses the namespace `km::kbp`
+The Keyman Common Core uses the namespace `km::core`
 
-The KMX keyboard processor is nested with in that name space using `kmx`, that is `km::kbp::kmx`.
-Other keyboard processor implementations can follow the same pattern, for example LDML can use `km::kbp::ldml`.
+The KMX keyboard processor is nested with in that name space using `kmx`, that is `km::core::kmx`.
+Other keyboard processor implementations can follow the same pattern, for example LDML can use `km::core::ldml`.
 
 ### Proprietary Language Extensions
 
