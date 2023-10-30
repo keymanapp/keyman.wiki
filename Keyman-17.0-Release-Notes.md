@@ -33,6 +33,8 @@
 
 * Works now with Wayland ([#4273](https://github.com/keymanapp/keyman/issues/4273))
 
+* It is now possible to specify an arbitrary language tag when installing a keyboard package from the command line. Previously this only worked for the language tags listed in the keyboard package. (#8598)
+
 # KeymanWeb
 
 # Keyman Core
