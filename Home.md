@@ -84,6 +84,7 @@ Documentation should be found in the following four locations:
 - [Release workflow](https://github.com/keymanapp/keyman/wiki/Release-workflow)
 - [Sentry workflow](https://github.com/keymanapp/keyman/wiki/Sentry-workflow)
 - [Updating Desktop and Developer for Unicode Releases](https://github.com/keymanapp/keyman/wiki/Updating-Desktop-and-Developer-for-Unicode-Releases)
+- [Monitoring Keyman Community Site and Social Pages](https://github.com/keymanapp/keyman/wiki/Monitoring-Keyman-Community-Site-and-Social-Pages)
 
 ## Miscellaneous
 
