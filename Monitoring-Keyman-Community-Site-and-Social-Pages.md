@@ -56,5 +56,5 @@ Hovering over the button to see a topic in red, e.g. topic 8078 in the screensho
 ## Overview of App Store and Play Store
 This is a place where users can provide feedback to our app on the stores. We have to be friendly and sound as human as possible (not “robotic”). Be creative in the response.
 
-### Overview of Keyman Social Pages
+## Overview of Keyman Social Pages
 What should be done to improve our presence on social media? We have not been doing much other than responding to comments or posts on Facebook, Twitter, Mastodon and YouTube.
