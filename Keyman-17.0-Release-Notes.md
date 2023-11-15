@@ -9,6 +9,7 @@
 * **BREAKING** Keyboard and Lexical Model repositories have new build scripts (lm#226, kbd#2393)
 * `&displayMap` allows keyboard developers to specify a font mapping to PUA for the On Screen Keyboard and Touch Layout to resolve diacritic rendering issues (#9032)
 * Update to Unicode 15.1 (#9555)
+* Added non-printing characters ([#9846](https://github.com/keymanapp/keyman/pull/9846))
 
 # Keyman for Windows
 
@@ -18,6 +19,7 @@
 # Keyman for macOS
 
 * Minimum supported version of macOS is 10.10 Yosemite.
+* Internals of Keyman Engine for Mac has been rewritten to use shared Keyman Core, improving reliability and consistency with other platforms (#7857)
 
 # Keyman for iPhone and iPad
 
