@@ -38,6 +38,13 @@
   - Install test build keyman-a.b.c.exe
   - Make sure Keyman is started and visible in the Notification area
 
+- **TEST_INSTALLING_OFFLINE
+1. Open a command prompt and change to the directory where the installation package is
+3. Type: `keyman-a.b.c.exe -o`
+4. Observe the installation begin, opening a window for installation with the correct version number;
+5. Continue and ensure installation is successful 
+
+
 - **TEST_KEYBOARD_INSTALLATION_REMOTE**: 
   - Start Keyman Configuration
   - Click Download Keyboard, select a keyboard from the download dialog and install it
