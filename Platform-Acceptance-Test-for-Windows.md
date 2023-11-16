@@ -1,3 +1,7 @@
+## Warning
+
+**These acceptance tests are now deprecated as the source for formal testing. Formal testing is done against regression tests stored in a test suite managed by the test team. Developers can update acceptance tests here on the wiki, however, if the developer recommends a test needs to be added to the formal tests contact the test team.**
+
 # Keyman for Windows Acceptance Test Procedures #
 
 1. These test procedures are to be run before moving from alpha to beta, or beta to stable, or before PRs are merged into stable branches.
