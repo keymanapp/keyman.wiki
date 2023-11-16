@@ -1,3 +1,7 @@
+## Warning
+
+**These acceptance tests are now deprecated as the source for formal testing. Formal testing is done against regression tests stored in a test suite managed by the test team. Developers can update acceptance tests here on the wiki, however, if the developer recommends a test needs to be added to the formal tests contact the test team.**
+
 Acceptance testing of the latest Keyman Developer alpha before going into Beta.
 
 # Keyman Developer Acceptance Test Procedures #
