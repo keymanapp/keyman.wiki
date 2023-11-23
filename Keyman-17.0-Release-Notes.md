@@ -29,6 +29,8 @@
 
 * Minimum supported version of Android is 5.0 (Chrome 37.0)
 
+* When suggestions aren't enabled, display a themed banner. This area is for long-press keys and reserved for future enhancements [#9696](https://github.com/keymanapp/keyman/pull/9696)
+
 * Removed in-app browser [#8430](https://github.com/keymanapp/keyman/pull/8430)
 
 # Keyman for Linux
