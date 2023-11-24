@@ -251,3 +251,248 @@ For each of these, make use of the [Attachment/Enablement API functionality](htt
   11. Click `Dynamic area #1.`  The Dzongkha keyboard should be displayed.
   12. Click `Dynamic area #0`'s "Clear Keyboard" button.
   13. Click `Dynamic area #0.`  The Lao keyboard should be displayed.
+
+## SUITE_TOUCH_GESTURES: Gesture-oriented touch platform tests (new in 17.0, from `feature-gestures`)
+
+Ensure that all tests in the selections below are run on a representative set of the following browsers and setups:
+
+* GROUP_ANDROID_CHROME_TOUCH
+* GROUP_IPHONE_SAFARI_TOUCH
+* GROUP_IPAD_SAFARI_TOUCH
+
+### Baseline Tests 
+
+
+**TEST_10_KEY_ROTA**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "English...", then "Classic 10-key".
+2. Verify that all of the keys numbered 1-9 aside from 7 have three or more lowercase letters as key hints.
+3. Tap the `8` key once, then wait for a second.
+4. Tap the `8` key twice in quick succession, then wait for a second.
+    - Expected output: `8a`.
+5. Tap the `8` key continuously for at least 2 seconds.
+    - it should rotate through: `8a8`, `8aa`, `8ab`, `8ac`, `8aA`, `8aB`, `8aC`, then back to `8a8` (and continue from there)
+    - stop tapping when the new character is a capital letter.
+6. Verify that the key hints are now capitalized.
+7. Double-tap the `9` key once.  A `D` should be emitted as the result.
+8. Repeatedly tap `9` for at least five seconds, paying attention to the key hints.
+    - Whenever a lowercase letter is the result, the key hints should be lowercase
+    - Whenever an uppercase letter is the result, the key hints should be uppercase
+
+**TEST_10_KEY_DIACRITICS**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select the text-area element - the first input-accepting element on the page.
+    - Placeholder text:  "Type here".
+    - Is directly underneath "Type in your language in this text area:"
+2. Select "English...", then "Diacritic 10-key Rota". 
+3. Tap the '◌̀' key.  (The key between backspace [above] and enter [below], representing a diacritic)
+4. Double-tap the `8` key.
+    - Expected result: `à`
+5. Triple-tap the '◌̀' key - a circumflex diacritic should appear over the `à`.
+6. Triple-tap the `9` key.
+    - Expected total result: `àê`
+7. Tap the '◌̀' key.  A diacritic should appear over the `ê`.
+8. Deselect the text-area element.
+9. Reselect the text-area element, placing the point of text entry (the caret) at the end, after the `ê`.
+    - Note for future test-maintenance:  the point is to trigger a context-reset.
+10. Double-tap the `8` key.
+    - Expected final result:  `àềa`
+        ![image](https://github.com/keymanapp/keyman/assets/25213402/de257a64-a7b8-4d12-8bd8-012642cd532e)
+    - For clarity:
+        - With a copy of the `à`'s accent-mark on top the original `ê`, as in the cropped screenshot above.  
+            - It looks different in raw-text form here due to GitHub's font / rendering.
+        - Note:  there is no matching accent-mark on the second `a`.
+
+**TEST_APP_10_KEY_DIACRITICS**:  Using the Keyman for Android test artifact...
+
+1. Download this KMP: https://jahorton.github.io/diacritic_rota.kmp
+    - Can also be found via the main page at https://jahorton.github.io.
+2. Open / install it for use within the Keyman app.
+3. Tap the 7 key twice; verify that `77` is output.
+4. Tap the '◌̀' key.  (The key between backspace [above] and enter [below], representing a diacritic)
+5. Double-tap the `8` key.
+    - Expected total result: `77à`
+6. Triple-tap the '◌̀' key - a circumflex diacritic should appear over the `à`.
+7. Triple-tap the `9` key.
+    - Expected total result: `77àê`
+8. Tap the '◌̀' key.  A diacritic should appear over the `ê`.
+9. Open the in-app Settings menu.
+    - Note, for test maintenance:  the point of this step and the next one is to trigger a context-reset.
+10. Close the in-app Settings menu.
+11. Double-tap the `8` key.
+    - Expected final result:  `77àềa`
+        ![image](https://github.com/keymanapp/keyman/assets/25213402/de257a64-a7b8-4d12-8bd8-012642cd532e)
+    - For clarity:
+        - With a copy of the `à`'s accent-mark on top the original `ê`, as in the cropped screenshot above.  
+            - It looks different in raw-text form here due to GitHub's font / rendering.
+        - Note:  there is no matching accent-mark on the second `a`.
+
+**TEST_BASIC_SIMPLE_SHIFT**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "Norwegian" (for the SIL EuroLatin keyboard)
+2. Tap the spacebar.  (The keyboard should be on the default [lowercase] layer after this.)
+3. Tap the shift key once.
+4. Verify that the keyboard changes to, and stays on, the shift layer.
+
+**TEST_BASIC_MODIPRESS**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "Norwegian" (for the SIL EuroLatin keyboard)
+2. Tap the spacebar.  (The keyboard should be on the default [lowercase] layer after this.)
+3. Tap and hold the shift key.
+4. Verify that the keyboard changes to the shift layer.
+5. Tap the `A` key, verifying that it produces an `A`.
+6. Release the shift key.
+7. Verify that the keyboard changes to the default layer as a result of step 6.
+8. Repeat steps 3 through 7 _quickly_, holding shift just long enough to tap the `shift` layer's `A` key, then releasing quickly.
+
+**TEST_BASIC_MODIPRESS_HOLD**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "Norwegian" (for the SIL EuroLatin keyboard)
+2. Tap the spacebar.  (The keyboard should be on the default [lowercase] layer after this.)
+3. Tap and hold the shift key.
+4. Verify that the keyboard changes to the shift layer.
+5. Wait at least one second.
+6. Release the shift key.
+7. Verify that the keyboard changes to the default layer as a result of step 6.
+
+**TEST_NUMERIC_FROM_SHIFT**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "Norwegian" (for the SIL EuroLatin keyboard)
+2. Tap the spacebar.  (The keyboard should be on the default [lowercase] layer after this.)
+3. Tap the shift key, making the shift layer active.
+4. Tap and hold the numeric key (`123`) underneath the shift key.
+5. Verify that the keyboard changes to the numeric layer - numbers in the top row, mathematical symbols elsewhere.
+6. Longpress the `%` key and select the `‱` subkey.
+7. Verify that `‱` is emitted as text.
+8. Release the numeric key.
+11. Verify that the keyboard changes back to the _shift_ layer.
+12. Tap the numeric key, releasing it immediately.
+13. Repeat steps 6 and 7, longpressing the `%` key and select the `‱` subkey.
+14. Verify that the keyboard automatically changes back to the _default_ (lowercase) layer.
+
+**TEST_DELAYED_SUBKEY**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "Norwegian" (for the SIL EuroLatin keyboard)
+2. Tap the spacebar.  (The keyboard should be on the default [lowercase] layer after this.)
+3. Tap the shift key, making the shift layer active.
+4. Tap and hold the numeric key (`123`) underneath the shift key.
+5. Verify that the keyboard changes to the numeric layer - numbers in the top row, mathematical symbols elsewhere.
+6. Longpress the `%` key, but do not select a subkey yet.
+7. Release the numeric key.
+8. Verify that the keyboard changes _remains on the numeric layer_, with the subkey menu still displayed.
+10. Select the `‱` subkey.
+12. Verify that `‱` is emitted as text and that the layer has changed back to the _`shift`_ layer.
+
+**TEST_DOUBLETAP_CAPS**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "Norwegian" - you should then see "Norwegian - EuroLatin (SIL)" in the space bar.
+2. Type `All `.
+3. Double-tap the shift key.  Afterward, the shift key should be highlighted, and its up-arrow should have a thin line underneath, as if underlining it.
+4. Without touching the shift key at any point, type `CAPS `.
+    - If this is impossible - i.e., the layer shifted out from underneath you - FAIL the test.
+5. Single-tap the shift key.  Afterward, you should be returned to the base layer.
+6. Type `work `.
+7. Tap the shift key _once_.
+8. Without touching the shift key at any point, type `Well`.
+    - If this is impossible - i.e., the layer did not drop the the base layer when expected - FAIL the test.
+    - Expected final result, in total: `All CAPS work Well`
+
+**TEST_CUSTOM_MULTITAP_MODIFIER**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "English...", then "Gesture Prototyping".
+2. Tap and hold the `◌́` key.  (The key between the spacebar [left] and the Enter key [right].)
+3. A number of letters, including all of the vowels, should change to versions using the `◌́` accent mark.
+4. Tap the `á` and verify that the corresponding letter is output.
+5. Release the `◌́` key; you should be returned to the default layer.
+6. Note the hints on the `◌́`, then triple-tap it, holding on the third tap.
+7. A number of letters, including all of the vowels, should change to versions using the `◌̂` mark
+    - This corresponds to the second diacritic from the `◌́`-key's hint.
+8. Tap the `â` and verify that the corresponding letter is output.
+9. Release the `◌́` key; you should be returned to the default layer.
+
+TEST_ALTERNATING_SHIFT_AND_KEY:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "English...", then "Gesture Prototyping".
+2. Tap and hold the SHIFT key
+3. Tap the `H` key and release it.
+4. Release the SHIFT key.
+5. Verify that an `H` is output and that the layer returns to `default` after step 4.
+6. Repeat steps 2-5 five times.
+7. Repeat steps 2-4 _quickly_ for at least 10 seconds.
+    - Do not bother checking the result layer; the priority is to be quick here.
+    - FAIL this test if any output text is replaced or removed during these repetitions.
+    - FAIL this test if text (either `h` or `H`) is not output each time you press the `h` / `H` key.
+8. When done with step 7's repetitions, tap the numeric (`123`) key and verify that the layer switches properly to keys with numbers in the top row and symbols in the middle two rows.
+
+**TEST_FLICKS_BASIC**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "English...", then "Gesture Prototyping".
+2. Tap and hold the `u` key.
+3. Drag it in an northwest direction (up and to the left) for at least a key-width.
+4. Release it.
+5. Expected result: `ù`
+6. Tap the `u` key again and drag it in a northeast direction for at least a key-width before releasing it.
+7. Expected result: `ú` (does not replace the previous output)
+8. Tap `u` again and drag north (straight up) in the same manner.
+9. Expected result: `û`.
+
+**TEST_FLICK_CORRECTION**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "English...", then "Gesture Prototyping".
+2. Tap and hold the `u` key.
+3. Drag it in an purely west direction (straight left).
+4. Release it.
+5. Expected result: `ù`
+6. Tap and hold the `u` key.
+7. Drag it purely south (straight down).
+8. Release it.
+9. Expected result:  `u`.  The flick animation and key preview should disappear.
+10. Tap and hold the `u` key again.
+11. Drag it up just a few pixels / millimeters - a _very_ short distance - then release it.
+12. Expected output: `u`.
+
+**TEST_FLICK_LOCKING**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "English...", then "Gesture Prototyping".
+2. Tap and hold the `u` key.
+3. For the following steps, pay attention to the animated preview.
+4. Drag it purely north (straight up) - you should see the `û` key in the preview area (assuming it's not blocked by your finger).
+    - If the animation was "jumpy" - if there was a lack of motion at the same time you moved your finger, then a big "jump" to catch up - FAIL this test.
+    - If any such "jumps" were directly tied to you moving your finger quickly, do _not_ fail this test. 
+5. Return your finger to its original position; the 'u' key should slide back into place. 
+    - Note:  "original position" is kind of important; if you return slightly to the left of the original position, the next step may not work well.
+6. Now, drag your finger in a up-and-right motion:  you should also see a preview for `ú` as you do so.
+    - Again, if the animation felt "jumpy" and not well connected to your input, FAIL this test.
+7. While the `ú` is visible and in the center, lift your finger and end the gesture.
+8. Verify that a `ú` is output.
+9. Repeat steps 2 through 6 for the `a` key; you should see similar previews and text there.  (`â`, `á`)
+
+**TEST_MODIPRESS_MULTITAP_FLICK_PREVIEW**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "English...", then "Gesture Prototyping".
+2. Double-tap and hold the SHIFT key, keeping it stationary for all following steps.
+3. Tap and hold the `U` key.
+4. Verify that the key preview is visible.
+5. Drag the finger on `U` purely north (straight up) - you should see the `Û` key in the preview area (assuming it's not blocked by your finger).
+6. Verify that the flick-animation in the preview scrolls to a `Û`.
+7. With the `Û` fully in-view, release the flick.
+8. Verify that a `Û` is output.
+9. Repeat steps 2 through 6 quickly three times, including the "verify" steps.
+
+**TEST_FLICK_DURING_MODIPRESS**:  Using the standard "Test unminified KeymanWeb" test page from a mobile device...
+
+1. Select "English...", then "Gesture Prototyping".
+2. Tap and hold the SHIFT key, keeping it stationary for all following steps.
+3. Tap and hold the `U` key.
+4. For the following steps, pay attention to the animated preview.
+5. Drag it purely north (straight up) - you should see the `Û` key in the preview area (assuming it's not blocked by your finger).
+    - If the animation was "jumpy" - if there was a lack of motion at the same time you moved your finger, then a big "jump" to catch up - FAIL this test.
+    - If any such "jumps" were directly tied to you moving your finger quickly, do _not_ fail this test.  
+6. Release the SHIFT key (held since step 2).
+7. Verify that the shift layer (all uppercase) remains visible and that the flick animation is still active.
+8. Return your finger to its original position; the 'U' key should slide back into place. 
+12. Now, drag your finger in a up-and-right motion:  you should also see a preview for `Ú` as you do so.
+    - Again, if the animation felt "jumpy" and not well connected to your input, FAIL this test.
+13. While the `Ú` is visible and in the center, tap on the `Q` key.
+14. Verify that the keyboard returns to the default (lowercase) layer and that either `Ú` or `Úq` is output.
+    - `Úq` is ideal, but if your `a` tap is quick, you may only get the `Ú`.
