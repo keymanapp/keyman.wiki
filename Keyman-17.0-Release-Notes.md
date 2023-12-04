@@ -54,6 +54,10 @@
 
 * **BREAKING** Update to Java 11 #8543
 
+# Keyman Engine for iOS
+
+* **BREAKING** Now uses the framework weichsel/ZIPFoundation in place of marmelroy/Zip for unzipping Keyman packages. #9958
+
 # Keyman Engine for Web
 
 * **BREAKING** Initialization option [`setActiveOnRegister`](https://help.keyman.com/developer/engine/web/17.0/reference/core/init) is now a boolean and not a string #8458
