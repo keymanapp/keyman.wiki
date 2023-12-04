@@ -10,6 +10,7 @@
 * `&displayMap` allows keyboard developers to specify a font mapping to PUA for the On Screen Keyboard and Touch Layout to resolve diacritic rendering issues (#9032)
 * Update to Unicode 15.1 (#9555)
 * Added non-printing characters ([#9846](https://github.com/keymanapp/keyman/pull/9846))
+* Virtual keys in output of rules have never worked properly or been officially supported; Keyman Developer will now warn if you attempt to use this pattern (#10062)
 
 # Keyman for Windows
 
