@@ -42,7 +42,13 @@ Keyboard may also mean:
 
 ### Keyboard Processor
 
-Inside Core, there are multiple keyboard processors, one for .kmn keyboards, one for LDML XML keyboards, a mock for unit tests, and possibly more in future. Each Keyboard Processor is responsible for responding to keyboard events passed in from Engine to Core, and providing a set of actions in response.
+Keyboard Processors within Core act as the primary interfaces and objects for processing Keyman keyboard rules.  Within Core, there are multiple types - one for .kmn keyboards, one for LDML XML keyboards, and a mock variant for unit tests.
+
+Keyboard Processors are designed to be platform independent and are completely stateless.  Their only role is to transform preprocessed input events, given a Context and state token, into a set of 'actions' in response. Their primary `process_event` function is idempotent.
+
+Keyboard Processors implement the `km::core::abstract_processor` class in Keyman Core.
+
+Note: the Web Engine currently implements a legacy keyboard processor, but as of 17.0, all other engines have removed the legacy keyboard processors.
 
 ### Keyman Application
 
