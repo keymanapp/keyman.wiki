@@ -1,8 +1,13 @@
 
 ### Context
-The existing text in the document that immediately preceeds the insertion point. The context, particularly the last character of the context, can impact what text will be produced by the next keystroke. 
+The existing text in the document that immediately precedes the insertion point. The context can impact what text will be produced by the next keystroke. 
 
 For example, a user is editing a document containing the text "abc123", and the user has clicked between the letters b and c so that the insertion point is after the second character in the document. The context in this scenario would be simply "ab".
+
+Note that the context is not the entire text preceding the insertion point, but just a window that moves with insertion point, for performance reasons. In Keyman Engine, currently this window is 80 characters wide.
+
+### Text Store
+The entire text of the document, where the [Context](#context) is just the segment preceding the insertion point.
 
 ### Client Application
 The application that is receiving and applying the text input. The application could be a word processor or a browser or the system settings app -- any application that supports text input. 
