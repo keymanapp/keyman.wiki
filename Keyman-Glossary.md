@@ -7,7 +7,12 @@ For example, a user is editing a document containing the text "abc123", and the 
 ### Client Application
 The application that is receiving and applying the text input. The application could be a word processor or a browser or the system settings app -- any application that supports text input. 
 
+### Compliant Client Application
+
+A Client Application which implements system APIs for making the Text Store available, and where Engine can manipulate the Text Store directly without resorting to pushing keystrokes such as Backspace to the application.
+
 ### Deadkey
+
 (Or **Dead Key**, shorthand **dk**) On a keyboard, a key that does not produce text output on its own but impacts the text produced by the next keystroke. 
 
 For example, if the apostrophe key is defined as a dead key, then typing the apostrophe followed by the letter e, could produce the output é.
@@ -33,6 +38,22 @@ Keyboard may also mean:
 - **On-screen Keyboard** - or OSK, a keyboard displayed graphically which represents the layout of the keys on the physical keyboard and what characters they will produce
 - **Touch Keyboard** - the keyboard displayed for text input on a mobile device with a touchscreen such as a smartphone or tablet
 
+### Keyboard Processor
+
+Inside Core, there are multiple keyboard processors, one for .kmn keyboards, one for LDML XML keyboards, a mock for unit tests, and possibly more in future. Each Keyboard Processor is responsible for responding to keyboard events passed in from Engine to Core, and providing a set of actions in response.
+
+### Keyman Application
+
+The User Interface integration, e.g. keyboard install, config dialog, etc, that end users install, and contains the Engine and everything else, for a given platform, e.g. Keyman for Windows, Keyman for Android, etc. Also known as Keyman App.
+
+### Keyman Core
+
+The km_core_ set of functions, platform agnostic, which contains Keyboard Processors and liaises between Engine and Keyboard Processor to manage context and actions.
+
+### Keyman Engine
+
+A consumer of Keyman Core's functionality, providing platform-level integration. This will be bundled inside a Keyman Application
+
 ### Keyman Keyboard
 A software component that accepts incoming keystrokes and produces text output appropriate to a certain script. A Keyman Keyboard is built using Keyman Developer and contains rules that determine what text to output for a given keystroke and [context](#context).
 
@@ -43,6 +64,10 @@ A data structure that represents the words in use for a language and their relat
 See also [Deadkey](#deadkey).
 
 A positional token in cached context and which is output from keyboard rules, that stores transient state, but which is not emitted as a character to the document. In the cached context, markers are conceptually stored between characters. Multiple markers can be inserted between a character pair, and those markers are ordered as well.
+
+### Non-Compliant Client Application
+
+A Client Application which does not make the Text Store directly available, so Engine must emit output characters and keystrokes through system-level keyboarding APIs, to simulate the behaviour of a Compliant Client Application. Typically this includes emitting backspace keystrokes to delete characters from context. Importantly, as Engine cannot read the Context from the Text Store, Core maintains a cached context which is lost whenever the user moves the insertion point.
 
 ### Predictive Text
 A keyboard feature that attempts to predict what words the user is typing, offering suggestions as the user types and also corrections in case the user has misspelled a word. To implement predictive text for a given language, a [lexical model](#lexical-model) is required. 
