@@ -1,5 +1,5 @@
 ```
-title Keyman for Linux serialized input
+title Serialized output
 
 # sequencediagram.org
 User->ibus:[A]
@@ -37,4 +37,5 @@ space 20
 
 ```
 
-![Untitled](https://github.com/keymanapp/keyman/assets/181336/250f0c7e-5c41-40b4-9dbc-db53a5406f1a)
+![KeymanForLinuxSerializedOutput](https://github.com/keymanapp/keyman/assets/181336/76b34c6f-fb12-42bd-9041-b79c3b5809a5)
+
