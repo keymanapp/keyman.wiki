@@ -23,6 +23,7 @@ activate ibus
 ibus->keyman:[B]
 deactivate ibus
 activate keyman
+
 keyman->(4)ibus:[B+]
 deactivate keyman
 activate ibus
@@ -34,5 +35,6 @@ deactivate keyman
 
 space 20
 
-
 ```
+
+![Untitled](https://github.com/keymanapp/keyman/assets/181336/250f0c7e-5c41-40b4-9dbc-db53a5406f1a)
