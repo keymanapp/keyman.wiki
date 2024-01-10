@@ -432,16 +432,16 @@ Run the following tests in a terminal window.
   -  Type `abcndef`
   -  click after `f`
    - press `←` key (cursor left) three times to select `def`
-   - press Backspace
+   - type `>`
    - verify that `def` is deleted and the remaining text is `abcŋ`
 - **TEST_SELECTION_REPLACE_ABE:** (will fail until [#8827](https://github.com/keymanapp/keyman/issues/8827) is fixed)
   -  Open gedit
   -  Switch to "IPA (SIL)" keyboard
   -  Type `abcndef`
-  -  click after `c`
-  -  press `→` key (cursor right) three times to select def
-  -  press Backspace
-  -  verify that `def` is deleted and the remaining text is `abŋ`
+  -  click after `n`
+  -  press `→` key (cursor right) three times to select `def`
+   - type `>`
+  -  verify that `def` is deleted and the remaining text is `abcŋ`
 
 ## SUITE_UNINSTALL: Uninstallation
 
