@@ -410,7 +410,7 @@ Run the following tests in a terminal window.
     aŋ
     m
     ```
-- **TEST_SELECTION_BS_EBA:** (will fail until #8827 is fixed)
+- **TEST_SELECTION_BS_EBA:** (will fail until [#8827](https://github.com/keymanapp/keyman/issues/8827) is fixed)
   - Open gedit
   - Switch to "IPA (SIL)" keyboard
   - Type `abcdef`
@@ -418,7 +418,7 @@ Run the following tests in a terminal window.
   - press `←` key (cursor left) three times to select `def`
   - press Backspace
   - verify that `def` is deleted and the remaining text is `abc`
-- **TEST_SELECTION_BS_ABE:** (will fail until #8827 is fixed)
+- **TEST_SELECTION_BS_ABE:** (will fail until [#8827](https://github.com/keymanapp/keyman/issues/8827) is fixed)
   - Open gedit
   - Switch to "IPA (SIL)" keyboard
   - Type `abcdef`
@@ -426,7 +426,7 @@ Run the following tests in a terminal window.
   - press `→` key (cursor right) three times to select `def`
   - press Backspace
   - verify that `def` is deleted and the remaining text is `abc`
-- **TEST_SELECTION_REPLACE_EBA:** (will fail until #8827 is fixed)
+- **TEST_SELECTION_REPLACE_EBA:** (will fail until [#8827](https://github.com/keymanapp/keyman/issues/8827) is fixed)
   -  Open gedit
   -  Switch to "IPA (SIL)" keyboard
   -  Type `abcndef`
@@ -434,7 +434,7 @@ Run the following tests in a terminal window.
    - press `←` key (cursor left) three times to select `def`
    - press Backspace
    - verify that `def` is deleted and the remaining text is `abcŋ`
-- **TEST_SELECTION_REPLACE_ABE:** (will fail until #8827 is fixed)
+- **TEST_SELECTION_REPLACE_ABE:** (will fail until [#8827](https://github.com/keymanapp/keyman/issues/8827) is fixed)
   -  Open gedit
   -  Switch to "IPA (SIL)" keyboard
   -  Type `abcndef`
