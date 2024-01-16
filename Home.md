@@ -11,7 +11,7 @@ Some shortcuts to pages in this wiki:
 - [_downloads.keyman.com_ keyboard API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-keyboard-API)
 - [_downloads.keyman.com_ model API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-model-API)
 - [_downloads.keyman.com_ version API](https://github.com/keymanapp/keyman/wiki/downloads.keyman.com-version-API)
-- [Keyboard Processor API reference](https://help.keyman.com/developer/core/desktop/current-version/)
+- [Keyman Core (Keyboard Processor) API reference](https://help.keyman.com/developer/core/desktop/current-version/)
 - [history.md format](https://github.com/keymanapp/keyman/wiki/history.md-format)
 - [KMP Metadata File (kmp.inf and kmp.json)](https://github.com/keymanapp/keyman/wiki/KMP-Metadata-File-(kmp.inf-and-kmp.json))
 - [Permalinks for keyboards](https://github.com/keymanapp/keyman/wiki/Permalinks-for-keyboards)
