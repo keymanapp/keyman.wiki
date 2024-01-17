@@ -26,6 +26,8 @@
 
 * Minimum supported version of iOS is 12.1.
 
+* Multitap and flick gestures are now supported for iOS. (#7324)
+
 # Keyman for Android
 
 * Minimum supported version of Android is 5.0 (Chrome 37.0)
@@ -33,6 +35,8 @@
 * When suggestions aren't enabled, display a themed banner. This area is for long-press keys and reserved for future enhancements [#9696](https://github.com/keymanapp/keyman/pull/9696)
 
 * Removed in-app browser [#8430](https://github.com/keymanapp/keyman/pull/8430)
+
+* Multitap and flick gestures are now supported for Android. (#7324)
 
 # Keyman for Linux
 
@@ -64,7 +68,10 @@
 
 * **BREAKING** We have reworked Keyman Engine for Web internally to use ES modules throughout; this has resulted in significant internal changes. 
 The current [API](https://help.keyman.com/developer/engine/web/current-version/) will continue to work without modification, but use of undocumented functionality may break #8560
+
 * The on-screen-keyboard for Keyman Engine for Web has been modularized in preparation for embedding in other Keyman platforms #8560
+
+* Multitap and flick gestures are now supported for Web. (#7324)
 
 # New Localizations
 
