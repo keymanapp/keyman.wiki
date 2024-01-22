@@ -52,6 +52,10 @@
 
 * **BREAKING** API identifiers have been renamed from km_kbp_ to km_core_ (#9724)
 
+* **BREAKING** Context APIs have been dramatically simplified, with only 2 APIs to be used by most consumers (#10401)
+
+* **BREAKING** Introduced debug logging API for retrieving context (#10377)
+
 # Keyman Engine for Android
 
 * **BREAKING** Change package name from `com.tavultesoft.kmea` to `com.keyman.engine` #7881
