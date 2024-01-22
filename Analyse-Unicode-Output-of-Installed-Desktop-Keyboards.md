@@ -1,7 +1,6 @@
 **Using Keyman Developer Test page to verify installed desktop Keyboards**
 
-This way testing was used initially to analyse a Keyman for Windows issue when using the Text Services Frame Work. However, it can be useful  
-way to see Unicode character codes output when using an installed Keyman Desktop Keyboard.
+This way testing was used initially to analyse a Keyman for Windows issue when using the Text Services Frame Work. However, it can be useful way to see Unicode character codes output when using an installed Keyman Desktop Keyboard.
 
 1. Install Keyman Developer version 15 or greater. 
 2. Open the Keyman Developers Test page in Firefox. **It must be [`Firefox Browser`](https://www.mozilla.org/en-US/firefox/new/)** if you want to test the TSF otherwise Chrome or Edge will work also.
