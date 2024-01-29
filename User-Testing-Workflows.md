@@ -110,6 +110,7 @@ A test can have the following properties:
   * `FAILED`: the test failed
   * `BLOCKED`: the tester was not able to run the test due to external factors
   * `UNKNOWN`: a test state that we probably shouldn't use
+  * `SKIPPED`: the test failed but the result was ignored because of an unrelated bug
 
 A test can also be part of a group and/or a suite -- see the [suites and groups
 section](#test-suites-and-groups).
