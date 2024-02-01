@@ -16,6 +16,8 @@ The login screen allows you to select different environments by clicking on the 
 
 ## Gather Assets for Testing
 
+Tests should be run on all supported (i.e. "general support") releases plus the upcoming release, i.e. the current release, the current LTS release, the previous LTS release and probably the next release. See [this wiki article](https://en.wikipedia.org/wiki/Ubuntu#Releases) for a list of the Ubuntu versions. 
+
 <details>
 <summary>click to expand</summary>
 
