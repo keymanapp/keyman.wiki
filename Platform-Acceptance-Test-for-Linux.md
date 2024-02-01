@@ -44,7 +44,7 @@ Either VM or physical machine will work.
 - [ ] Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu") **(only with Keyman 17+!)**
 
   <details>
-  <summary><s>Expand to see how to do and verify this</s></summary>
+  <summary>Expand to see how to do and verify this</summary>
 
   - when login in, click the cog and select "Ubuntu" (not "Ubuntu on Xorg")
 
@@ -57,7 +57,7 @@ Either VM or physical machine will work.
     This should output `wayland`.
   </details>
 
-- [ ] Ubuntu 23.04 Lunar with Gnome Shell and X11 ("Ubuntu on Xorg")
+- [ ] Ubuntu 23.10 Mantic with Gnome Shell and X11 ("Ubuntu on Xorg") **(only with Keyman 17+!)**
 
   <details>
   <summary>Expand to see how to do and verify this</summary>
@@ -76,10 +76,10 @@ Either VM or physical machine will work.
 
   </details>
 
-- [ ] Ubuntu 23.04 Lunar with Gnome Shell and Wayland ("Ubuntu") **(only with Keyman 17+!)**
+- [ ] Ubuntu 23.10 Mantic with Gnome Shell and Wayland ("Ubuntu") **(only with Keyman 17+!)**
 
   <details>
-  <summary><s>Expand to see how to do and verify this</s></summary>
+  <summary>Expand to see how to do and verify this</summary>
 
   - when login in, click the cog and select "Ubuntu" (not "Ubuntu on Xorg")
 
@@ -92,6 +92,8 @@ Either VM or physical machine will work.
     This should output `wayland`.
   </details>
 
+- [ ] Ubuntu 24.04 Noble with Gnome Shell and X11 ("Ubuntu on Xorg") **(only with Keyman 17+!)**
+- [ ] Ubuntu 24.04 Noble with Gnome Shell and Wayland ("Ubuntu") **(only with Keyman 17+!)**
 - [ ] Wasta 20.04 with Cinnamon ("Cinnamon (Default)")
 - [ ] Wasta 22.04 with Cinnamon ("Cinnamon (Default)")
 
