@@ -11,6 +11,8 @@
 * Update to Unicode 15.1 (#9555)
 * Added non-printing characters ([#9846](https://github.com/keymanapp/keyman/pull/9846))
 * Virtual keys in output of rules have never worked properly or been officially supported; Keyman Developer will now warn if you attempt to use this pattern (#10062)
+* Keyman Developer now includes basic LDML keyboard editing and testing (#10459)
+* Keyman Developer now supports ngrok v3 (#10359)
 
 # Keyman for Windows
 
@@ -28,6 +30,10 @@
 
 * Multitap and flick gestures are now supported for iOS. (#7324)
 
+* Predictive text suggestions are now handled more flexibly on the banner -- can now display up to 8 suggestions on screen, the banner can be dragged left and right to see more suggestions, and long suggestions are intuitively shortened to avoid long words overwhelming the available space. (#7934)
+
+* Letters on key caps are scaled better for some keyboards (#10506)
+
 # Keyman for Android
 
 * Minimum supported version of Android is 5.0 (Chrome 37.0)
@@ -38,11 +44,17 @@
 
 * Multitap and flick gestures are now supported for Android. (#7324)
 
+* Predictive text suggestions are now handled more flexibly on the banner -- can now display up to 8 suggestions on screen, the banner can be dragged left and right to see more suggestions, and long suggestions are intuitively shortened to avoid long words overwhelming the available space. (#7934)
+
+* Letters on key caps are scaled better for some keyboards (#10506)
+
 # Keyman for Linux
 
 * Works now with Wayland ([#4273](https://github.com/keymanapp/keyman/issues/4273))
 
 * It is now possible to specify an arbitrary language tag when installing a keyboard package from the command line. Previously this only worked for the language tags listed in the keyboard package. (#8598)
+
+* Keyman for Linux now supports Ubuntu Noble, ends support for Lunar. (#10561)
 
 # KeymanWeb
 
@@ -55,6 +67,10 @@
 * **BREAKING** Context APIs have been dramatically simplified, with only 2 APIs to be used by most consumers (#10401)
 
 * **BREAKING** Introduced debug logging API for retrieving context (#10377)
+
+* Keyman Core on Windows, Linux, and macOS supports full normalization for LDML keyboard output (#10390)
+
+* **BREAKING** Action APIs have now been simplified (#10569)
 
 # Keyman Engine for Android
 
