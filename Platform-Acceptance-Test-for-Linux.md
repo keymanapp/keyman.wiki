@@ -326,7 +326,7 @@ Run the following tests in a terminal window.
 - **TEST_CLI_GET:** Run `km-package-get`. Verify that you get an error message.
 - **TEST_CLI_GET_ID:** Run `km-package-get hieroglyphic`. Verify the file `~/.cache/keyman/hieroglyphic.kmp` got downloaded.
 - **TEST_CLI_GET_MAN:** Run `man km-package-get`. Verify it shows the manual page explaining the parameters.
-- **TEST_CLI_GET_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-package-get> in the browser. Verify you get the same information as in the manual page.
+- **TEST_CLI_GET_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-package-get> in the browser. Verify you get the same information as in the manual page. **Note:** Replace _15.0_ with the Keyman version you're testing.
 
 ### km-package-install
 
@@ -335,7 +335,7 @@ Run the following tests in a terminal window.
 - **TEST_CLI_INST_SHARED:** Run `sudo km-package-install -s -f ~/.cache/keyman/hieroglyphic.kmp`. Verify that this adds the "Hieroglyphic" keyboard for ancient Egyptian to the keyboard dropdown.
 - **TEST_CLI_INST_COMPL:** Type `km-package-install -p gff_amha` and press `TAB` key. Verify that this completes the command to `km-package-install -p gff_amharic`.
 - **TEST_CLI_INST_MAN:** Run `man km-package-install`. Verify it shows the manual page explaining the parameters.
-- **TEST_CLI_INST_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-package-install> in the browser. Verify you get the same information as in the manual page.
+- **TEST_CLI_INST_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-package-install> in the browser. Verify you get the same information as in the manual page.  **Note:** Replace _15.0_ with the Keyman version you're testing.
 
 ### km-package-list-installed
 
@@ -345,7 +345,7 @@ Run the following tests in a terminal window.
 - **TEST_CLI_LIST_SHARED:** Run `km-package-list-installed -s`. This should show the Hieroglyphic keyboard as the only one under "Installed shared Keyman keyboard packages".
 - **TEST_CLI_LIST_OS:** Run `km-package-list-installed -o`. There should be no keyboards under "Installed OS Keyman keyboard packages".
 - **TEST_CLI_LIST_MAN:** Run `man km-package-list-installed`. Verify it shows the manual page explaining the parameters.
-- **TEST_CLI_LIST_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-package-list-installed> in the browser. Verify you get the same information as in the manual page.
+- **TEST_CLI_LIST_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-package-list-installed> in the browser. Verify you get the same information as in the manual page. **Note:** Replace _15.0_ with the Keyman version you're testing.
 
 ### km-kvk2ldml
 
@@ -354,7 +354,7 @@ Run the following tests in a terminal window.
 - **TEST_CLI_LDML_PRNT:** Run `km-kvk2ldml -p ~/.local/share/keyman/khmer_angkor/khmer_angkor.kvk`. Verify that this prints information about the keyboard.
 - **TEST_CLI_LDML_KEYS:** Run `km-kvk2ldml -k -p ~/.local/share/keyman/khmer_angkor/khmer_angkor.kvk`. Verify that in addition to the information about the keyboard it prints the keys contained in the keyboard.
 - **TEST_CLI_LDML_MAN:** Run `man km-kvk2ldml`. Verify it shows the manual page explaining the parameters.
-- **TEST_CLI_LDML_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-kvk2ldml> in the browser. Verify you get the same information as in the manual page.
+- **TEST_CLI_LDML_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-kvk2ldml> in the browser. Verify you get the same information as in the manual page. **Note:** Replace _15.0_ with the Keyman version you're testing.
 
 ### km-package-uninstall
 
@@ -366,7 +366,7 @@ Run the following tests in a terminal window.
   - Verify that this removes the "Hieroglyphic" keyboard from the keyboard dropdown
   - Verify that the folder `/usr/local/share/keyman/hieroglyphic` no longer exists
 - **TEST_CLI_UNINST_MAN:** Run `man km-package-uninstall`. Verify it shows the manual page explaining the parameters.
-- **TEST_CLI_UNINST_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-package-uninstall> in the browser. Verify you get the same information as in the manual page.
+- **TEST_CLI_UNINST_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-package-uninstall> in the browser. Verify you get the same information as in the manual page. **Note:** Replace _15.0_ with the Keyman version you're testing.
 
 ### km-config
 
@@ -379,7 +379,7 @@ Run the following tests in a terminal window.
   - Click "Install" button
   - Verify that the "Pan Africa Positional (SIL)" shows up for Balanta-Ganja in the keyboards dropdown list
 - **TEST_CLI_CFG_MAN:** Run `man km-config`. Verify it shows the manual page explaining the parameters.
-- **TEST_CLI_CFG_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-config> in the browser. Verify you get the same information as in the manual page.
+- **TEST_CLI_CFG_WEB:** Open <https://help.keyman.com/products/linux/15.0/reference/km-config> in the browser. Verify you get the same information as in the manual page. **Note:** Replace _15.0_ with the Keyman version you're testing.
 
 ## SUITE_KBDS: Verify specific keyboards
 
