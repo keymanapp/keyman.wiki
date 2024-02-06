@@ -50,7 +50,7 @@
   * TODO: documentation
   * kmc is now available as an NPM package in alpha [#8954](https://github.com/keymanapp/keyman/pull/8954)
 * **BREAKING** .keyboard_info files are now generated entirely from the package and keyboard files. Extra fields are available in packages for license file, welcome file, typing examples, related packages (including deprecated packages), additional font files [#9485](https://github.com/keymanapp/keyman/pull/9485)
-* **BREAKING** Keyboard and Lexical Model repositories have new build scripts (lm#226, kbd#2393)
+* **BREAKING** Keyboard and Lexical Model repositories have new build scripts [lm#226](https://github.com/keymanapp/lexical-models/pull/226), [kbd#2393](https://github.com/keymanapp/keyboards/pull/2393)
 * `&displayMap` allows keyboard developers to specify a font mapping to PUA for the On Screen Keyboard and Touch Layout to resolve diacritic rendering issues [#9032](https://github.com/keymanapp/keyman/pull/9032)
 * Update to Unicode 15.1 [#9555](https://github.com/keymanapp/keyman/pull/9555)
 * Added non-printing characters [#9846](https://github.com/keymanapp/keyman/pull/9846)
