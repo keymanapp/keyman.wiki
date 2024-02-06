@@ -1,30 +1,15 @@
 
-# Developer
-
-* **BREAKING** `kmcomp` will be removed and replaced with `kmc` in 17.0 (#9158)
-  * TODO: transition guide
-  * TODO: documentation
-  * kmc is now available as an NPM package in alpha (#8954)
-* **BREAKING** .keyboard_info files are now generated entirely from the package and keyboard files. Extra fields are available in packages for license file, welcome file, typing examples, related packages (including deprecated packages), additional font files (#9485)
-* **BREAKING** Keyboard and Lexical Model repositories have new build scripts (lm#226, kbd#2393)
-* `&displayMap` allows keyboard developers to specify a font mapping to PUA for the On Screen Keyboard and Touch Layout to resolve diacritic rendering issues (#9032)
-* Update to Unicode 15.1 (#9555)
-* Added non-printing characters ([#9846](https://github.com/keymanapp/keyman/pull/9846))
-* Virtual keys in output of rules have never worked properly or been officially supported; Keyman Developer will now warn if you attempt to use this pattern (#10062)
-* Keyman Developer now includes basic LDML keyboard editing and testing (#10459)
-* Keyman Developer now supports ngrok v3 (#10359)
-
-# Keyman for Windows
+### Keyman for Windows
 
 * Minimum support version of Windows is 10.0
 * Update to Unicode 15.1 (#9555)
 
-# Keyman for macOS
+### Keyman for macOS
 
 * Minimum supported version of macOS is 10.10 Yosemite.
 * Internals of Keyman Engine for Mac has been rewritten to use shared Keyman Core, improving reliability and consistency with other platforms (#7857)
 
-# Keyman for iPhone and iPad
+### Keyman for iPhone and iPad
 
 * Minimum supported version of iOS is 12.1.
 
@@ -34,7 +19,7 @@
 
 * Letters on key caps are scaled better for some keyboards (#10506)
 
-# Keyman for Android
+### Keyman for Android
 
 * Minimum supported version of Android is 5.0 (Chrome 37.0)
 
@@ -48,7 +33,7 @@
 
 * Letters on key caps are scaled better for some keyboards (#10506)
 
-# Keyman for Linux
+### Keyman for Linux
 
 * Works now with Wayland ([#4273](https://github.com/keymanapp/keyman/issues/4273))
 
@@ -56,9 +41,24 @@
 
 * Keyman for Linux now supports Ubuntu Noble, ends support for Lunar. (#10561)
 
-# KeymanWeb
+### KeymanWeb
 
-# Keyman Core
+### Developer
+
+* **BREAKING** `kmcomp` will be removed and replaced with `kmc` in 17.0 [#9158](https://github.com/keymanapp/keyman/pull/9158)
+  * TODO: transition guide
+  * TODO: documentation
+  * kmc is now available as an NPM package in alpha (#8954)
+* **BREAKING** .keyboard_info files are now generated entirely from the package and keyboard files. Extra fields are available in packages for license file, welcome file, typing examples, related packages (including deprecated packages), additional font files (#9485)
+* **BREAKING** Keyboard and Lexical Model repositories have new build scripts (lm#226, kbd#2393)
+* `&displayMap` allows keyboard developers to specify a font mapping to PUA for the On Screen Keyboard and Touch Layout to resolve diacritic rendering issues (#9032)
+* Update to Unicode 15.1 (#9555)
+* Added non-printing characters ([#9846](https://github.com/keymanapp/keyman/pull/9846))
+* Virtual keys in output of rules have never worked properly or been officially supported; Keyman Developer will now warn if you attempt to use this pattern (#10062)
+* Keyman Developer now includes basic LDML keyboard editing and testing (#10459)
+* Keyman Developer now supports ngrok v3 (#10359)
+
+### Keyman Core
 
 * **BREAKING** header file has been renamed from keyboardprocessor.h to keyman_core_api.h (#9723)
 
@@ -72,17 +72,17 @@
 
 * **BREAKING** Action APIs have now been simplified (#10569)
 
-# Keyman Engine for Android
+### Keyman Engine for Android
 
 * **BREAKING** Change package name from `com.tavultesoft.kmea` to `com.keyman.engine` #7881
 
 * **BREAKING** Update to Java 11 #8543
 
-# Keyman Engine for iOS
+### Keyman Engine for iOS
 
 * **BREAKING** Now uses the framework weichsel/ZIPFoundation in place of marmelroy/Zip for unzipping Keyman packages. #9958
 
-# Keyman Engine for Web
+### Keyman Engine for Web
 
 * **BREAKING** Initialization option [`setActiveOnRegister`](https://help.keyman.com/developer/engine/web/17.0/reference/core/init) is now a boolean and not a string #8458
 
@@ -93,6 +93,6 @@ The current [API](https://help.keyman.com/developer/engine/web/current-version/)
 
 * Multitap and flick gestures are now supported for Web. (#7324)
 
-# New Localizations
+### New Localizations
 
 * Mon (Burmese script) added for Windows, Android, Linux ([#9550](https://github.com/keymanapp/keyman/pull/9550))
