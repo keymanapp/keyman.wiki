@@ -138,6 +138,29 @@ Either VM or physical machine will work.
   sudo apt update
   ```
 
+- [ ] Replace Snap version of Firefox with .deb version:
+
+  ```bash
+  sudo snap remove firefox
+  sudo add-apt-repository ppa:mozillateam/ppa
+  echo '
+  Package: *
+  Pin: release o=LP-PPA-mozillateam
+  Pin-Priority: 1001
+  ' | sudo tee /etc/apt/preferences.d/mozilla-firefox
+  echo 'Unattended-Upgrade::Allowed-Origins:: "LP-PPA-mozillateam:${distro_codename}";'  | sudo tee /etc/apt/apt.conf.d/51unattended-upgrades-firefox
+  sudo apt install firefox
+  ```
+
+- [ ] Remove Snap version of Chromium if it is installed (might not be installed, so you can ignore errors): `sudo snap remove chromium-browser`
+
+- [ ] Install .deb version of Chromium
+
+  ```bash
+  wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+  sudo apt install ./google-chrome-stable_current_amd64.deb
+  ```
+
 - [ ] Add a second non-Keyman keyboard so that the language/keyboard dropdown shows (these are the steps for Ubuntu; for Wasta they are similar):
 
   <details>
