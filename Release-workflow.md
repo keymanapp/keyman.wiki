@@ -55,9 +55,6 @@ Note: search, e.g. `\b14\.0\b` and exclude: `history.md,*.svg,*.dproj,package*.j
 
 12. Create a PR for `alpha`, merge it. This starts a x.y.1 alpha build for master.
 
-#### Notes for Linux ####
-Make sure the environment variable `TIER` is correctly set on the build agent. (Refer to PR [#1670](https://github.com/keymanapp/keyman/pull/1670) )
-
 ## Website updates ##
 
 1. `keyman.com/_includes/2020/KeymanVersion.php`: update stable and beta version numbers
