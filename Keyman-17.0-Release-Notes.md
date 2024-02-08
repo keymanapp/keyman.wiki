@@ -33,6 +33,8 @@
 
 * Letters on key caps are scaled better for some keyboards [#10506](https://github.com/keymanapp/keyman/pull/10506)
 
+* Use web-based popup key longpresses [#9591](https://github.com/keymanapp/pull/9591)
+
 ### Keyman for Linux
 
 * Works now with Wayland [#4273](https://github.com/keymanapp/keyman/issues/4273)
