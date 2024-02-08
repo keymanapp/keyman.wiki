@@ -55,7 +55,7 @@
 * **BREAKING** Keyboard and Lexical Model repositories have new build scripts [lm#226](https://github.com/keymanapp/lexical-models/pull/226), [kbd#2393](https://github.com/keymanapp/keyboards/pull/2393)
 * `&displayMap` allows keyboard developers to specify a font mapping to PUA for the On Screen Keyboard and Touch Layout to resolve diacritic rendering issues [#9032](https://github.com/keymanapp/keyman/pull/9032)
 * Update to Unicode 15.1 [#9555](https://github.com/keymanapp/keyman/pull/9555)
-* Added non-printing characters [#9846](https://github.com/keymanapp/keyman/pull/9846)
+* Added non-printing characters such as spacing, joiner, and marker characters[#9846](https://github.com/keymanapp/keyman/pull/9846)
 * Virtual keys in output of rules have never worked properly or been officially supported; Keyman Developer will now warn if you attempt to use this pattern [#10062](https://github.com/keymanapp/keyman/pull/10062)
 * Keyman Developer now includes basic LDML keyboard editing and testing [#10459](https://github.com/keymanapp/keyman/pull/10459)
 * Keyman Developer now supports ngrok v3 [#10359](https://github.com/keymanapp/keyman/pull/10359)
