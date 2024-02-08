@@ -122,3 +122,29 @@ flowchart TD
 ## Merging PRs
 
 * Currently, we use merge commits.
+
+# Creating Issues
+
+When creating a new issue, there are two templates to choose from, as well as the option to start with a blank issue. The templates, bug or feature, are helpful in ensuring that all the necessary information for the issue is included. 
+## Issue Title
+When creating an issue title, adhere to the following guidelines:
+
+**Issue Title Format:** 
+
+`<type>(scope): <concise description of the issue>`
+
+The `type` and `scope` are defined in the commit guidelines. 
+Focus on the following for the title:
+
+**Be Specific and Descriptive:** Clearly state the nature of the problem or bug without being vague or ambiguous. Use precise language that accurately reflects the issue.
+
+**Avoid Generic Terms:** Instead of using generic phrases like "not working", "not functioning," or "not predictable", provide specific details about what is not working or functioning.
+
+**Limit Unnecessary Details:** For example, do not include the operating system (OS) in the title when the `scope` already identifies it. The Keyman version number will be included in the detailed description and does not need to be in the title.
+
+Example: 
+
+* Instead of:
+
+* Do:
+
