@@ -1,5 +1,9 @@
-This document covers local web server with IIS. As websites get migrated to Apache, refer to
-https://github.com/keymanapp/keyman/blob/master/docs/websites/README.md for setting up dev environment with Docker.
+## Deprecated ##
+This document is now outdated as our main websites have migrated from IIS to Apache (Docker).
+
+Refer to https://github.com/keymanapp/keyman/blob/master/docs/websites/README.md for setting up local dev environment with Docker.
+
+---------------
 
 Some IIS rewrite notes during this transition period.
 
