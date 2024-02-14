@@ -1,3 +1,30 @@
+In version 17.0, the focus has been improving gesture support (flicks, modifier combo, and multi-tap gestures) on touch layouts and creating LDML keyboards with Keyman Developer. The usability of the touch layout suggestion banner has also been improved.
+
+### Using Gestures on the Touch Layout Keys
+You can use gestures to interact with some keys on the keyboard. Keys which have gestures available will normally show them as a hint in the top right of the key:
+
+* **Long press**: you can press and hold a key, and after a moment a submenu will appear. You can slide your finger to the submenu, and when you release it, the highlighted key from the submenu will be output.
+* **Flick**: you can hold and slide in various directions on a key to reach alternate outputs. The key will animate to show you the expected output. A common flick is to slide down to reach numerals on the top row of the keyboard.
+* **Multitap**: some keys allow you to press them repeatedly, rapidly, to reach alternate outputs. Tapping rapidly twice on <kbd>Shift</kbd> will activate <kbd>Caps Lock</kbd> on many keyboards.
+
+#### Improved Suggestion Banner
+* You can slide the banner to see more suggestions by dragging it horizontally with your finger
+* Overly-long suggestions are partially hidden, but expand when you hold your finger on them
+* Displays up to 8 suggestions
+* A suggestion will not be applied while you slide the banner
+
+#### Creating LDML Keyboards with Keyman Developer
+* New project wizard for creating LDML keyboards
+* Specify  additional characters to use as gesture hints on touch layouts
+* Specify up to 8 directions for flick gestures
+
+
+
+### Significant Stability Improvements
+* Refactoring Keyman for macOS to use the same keyboard processing engine already used in Keyman for Windows and Keyman for Linux. This will create a more consistent keyboard behavior across the desktop platforms.
+* 
+
+The full change log is available [here](https://github.com/keymanapp/keyman/blob/master/HISTORY.md).
 
 ### Keyman for Windows
 
