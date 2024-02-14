@@ -7,13 +7,13 @@ You can use gestures to interact with some keys on the keyboard. Keys which have
 * **Flick**: you can hold and slide in various directions on a key to reach alternate outputs. The key will animate to show you the expected output. A common flick is to slide down to reach numerals on the top row of the keyboard.
 * **Multitap**: some keys allow you to press them repeatedly, rapidly, to reach alternate outputs. Tapping rapidly twice on <kbd>Shift</kbd> will activate <kbd>Caps Lock</kbd> on many keyboards.
 
-#### Improved Suggestion Banner
+### Improved Suggestion Banner
 * You can slide the banner to see more suggestions by dragging it horizontally with your finger
 * Overly-long suggestions are partially hidden, but expand when you hold your finger on them
 * Displays up to 8 suggestions
 * A suggestion will not be applied while you slide the banner
 
-#### Creating LDML Keyboards with Keyman Developer
+### Creating LDML Keyboards with Keyman Developer
 * New project wizard for creating LDML keyboards
 * Specify  additional characters to use as gesture hints on touch layouts
 * Specify up to 8 directions for flick gestures
