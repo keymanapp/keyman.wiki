@@ -1,4 +1,4 @@
-In version 17.0, the focus has been improving gesture support (flicks, modifier combo, and multi-tap gestures) on touch layouts and creating LDML keyboards with Keyman Developer. The usability of the touch layout suggestion banner has also been improved.
+In version 17.0, the focus has been improving gesture support (flicks, modifier combo, and multitap gestures) on touch layouts and creating LDML keyboards with Keyman Developer. The usability of the touch layout suggestion banner has also been improved.
 
 ### Using Gestures on the Touch Layout Keys
 You can use gestures to interact with some keys on the keyboard. Keys which have gestures available will normally show them as a hint in the top right of the key:
