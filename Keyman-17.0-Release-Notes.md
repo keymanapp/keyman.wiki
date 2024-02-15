@@ -24,7 +24,7 @@ There are now several gestures available to interact with some keys on the keybo
 
 
 ### Significant Stability Improvements
-* Refactoring Keyman for macOS to use the same keyboard processing engine already used in Keyman for Windows and Keyman for Linux. This will create a more consistent keyboard behavior across the desktop platforms.
+* Refactor Keyman for macOS to use the same keyboard processing engine already in use by Keyman for Windows and Keyman for Linux. This creates a more consistent keyboard behavior across the desktop platforms.
 
 The full change log is available [here](https://github.com/keymanapp/keyman/blob/master/HISTORY.md).
 
@@ -33,12 +33,14 @@ The full change log is available [here](https://github.com/keymanapp/keyman/blob
 ### Keyman for Windows
 
 * Minimum support version of Windows is 10.0
+
 * Update to Unicode 15.1 [#9555](https://github.com/keymanapp/keyman/pull/9555)
 
 ### Keyman for macOS
 
 * Minimum supported version of macOS is 10.10 Yosemite.
-* Internals of Keyman Engine for Mac has been rewritten to use shared Keyman Core, improving reliability and consistency with other platforms [#7857](https://github.com/keymanapp/keyman/pull/7857)
+
+* Internals of Keyman Engine for macOS rewritten to use shared Keyman Core, improving reliability and consistency with other platforms [#7857](https://github.com/keymanapp/keyman/pull/7857)
 
 ### Keyman for iPhone and iPad
 
@@ -46,23 +48,29 @@ The full change log is available [here](https://github.com/keymanapp/keyman/blob
 
 * Multitap and flick gestures are now supported for iOS. [#7324](https://github.com/keymanapp/keyman/pull/7324)
 
-* Predictive text suggestions are now handled more flexibly on the banner -- can now display up to 8 suggestions on screen, the banner can be dragged left and right to see more suggestions, and long suggestions are intuitively shortened to avoid long words overwhelming the available space. [#7934](https://github.com/keymanapp/keyman/pull/7934)
+* Predictive text suggestions are now handled more flexibly on the banner [#7934](https://github.com/keymanapp/keyman/pull/7934)
+  * Can now display up to 8 suggestions on screen
+  * Can drag the banner left and right to see more suggestions
+  * Shorten long suggestions to avoid long words overwhelming the available space. 
 
-* Letters on key caps are scaled better for some keyboards [#10506](https://github.com/keymanapp/keyman/pull/10506)
+* Improve scaling of key caps for some keyboards [#10506](https://github.com/keymanapp/keyman/pull/10506)
 
 ### Keyman for Android
 
 * Minimum supported version of Android is 5.0 (Chrome 37.0)
 
-* When suggestions aren't enabled, display a themed banner. This area is for long-press keys and reserved for future enhancements [#9696](https://github.com/keymanapp/keyman/pull/9696)
+* Multitap and flick gestures are now supported for Android. [#7324](https://github.com/keymanapp/keyman/pull/7324)
+
+* When suggestions aren't enabled, display a themed banner. This area is for displaying top row key gestures and is also reserved for future enhancements [#9696](https://github.com/keymanapp/keyman/pull/9696)
 
 * Removed in-app browser [#8430](https://github.com/keymanapp/keyman/pull/8430)
 
-* Multitap and flick gestures are now supported for Android. [#7324](https://github.com/keymanapp/keyman/pull/7324)
+* Predictive text suggestions are now handled more flexibly on the banner [#7934](https://github.com/keymanapp/keyman/pull/7934)
+  * Can now display up to 8 suggestions on screen
+  * Can drag the banner left and right to see more suggestions
+  * Shorten long suggestions to avoid long words overwhelming the available space. 
 
-* Predictive text suggestions are now handled more flexibly on the banner -- can now display up to 8 suggestions on screen, the banner can be dragged left and right to see more suggestions, and long suggestions are intuitively shortened to avoid long words overwhelming the available space. [#7934](https://github.com/keymanapp/keyman/pull/7934)
-
-* Letters on key caps are scaled better for some keyboards [#10506](https://github.com/keymanapp/keyman/pull/10506)
+* Improve scaling of key caps for some keyboards [#10506](https://github.com/keymanapp/keyman/pull/10506)
 
 * Use web-based popup key longpresses [#9591](https://github.com/keymanapp/pull/9591)
 
@@ -72,7 +80,7 @@ The full change log is available [here](https://github.com/keymanapp/keyman/blob
 
 * It is now possible to specify an arbitrary language tag when installing a keyboard package from the command line. Previously this only worked for the language tags listed in the keyboard package. [#8598](https://github.com/keymanapp/keyman/pull/8598)
 
-* Keyman for Linux now supports Ubuntu Noble, ends support for Lunar. [#10561](https://github.com/keymanapp/keyman/pull/10561)
+* Keyman for Linux now supports Ubuntu Noble and ends support for Lunar. [#10561](https://github.com/keymanapp/keyman/pull/10561)
 
 ### KeymanWeb
 
