@@ -22,7 +22,6 @@ You can use gestures to interact with some keys on the keyboard. Keys which have
 
 ### Significant Stability Improvements
 * Refactoring Keyman for macOS to use the same keyboard processing engine already used in Keyman for Windows and Keyman for Linux. This will create a more consistent keyboard behavior across the desktop platforms.
-* 
 
 The full change log is available [here](https://github.com/keymanapp/keyman/blob/master/HISTORY.md).
 
