@@ -1,21 +1,21 @@
 In version 17.0, the focus has been improving gesture support (flicks, modifier combo, and multitap gestures) on touch layouts and creating LDML keyboards with Keyman Developer. The usability of the touch layout suggestion banner has also been improved.
 
 ### Using Gestures on the Touch Layout Keys
-You can use gestures to interact with some keys on the keyboard. Keys which have gestures available will normally show them as a hint in the top right of the key:
+There are now several gestures available to interact with some keys on the keyboard. Keys which have gestures available will normally show them as a hint in the top right of the key:
 
-* **Long press**: you can press and hold a key, and after a moment a submenu will appear. You can slide your finger to the submenu, and when you release it, the highlighted key from the submenu will be output.
-* **Flick**: you can hold and slide in various directions on a key to reach alternate outputs. The key will animate to show you the expected output. A common flick is to slide down to reach numerals on the top row of the keyboard.
-* **Multitap**: some keys allow you to press them repeatedly, rapidly, to reach alternate outputs. Tapping rapidly twice on <kbd>Shift</kbd> will activate <kbd>Caps Lock</kbd> on many keyboards.
+* **Long press**: Press and hold a key, and after a moment a submenu will appear. Slide the finger to the submenu to select a key. Release the finger, and the highlighted key from the submenu will be output.
+* **Flick**: Press and hold a key, and then slide the finger in various directions on a key to reach alternate outputs. The key will animate to show the expected output when the finger gets released. A common flick is to slide down to reach numerals on the top row of the keyboard.
+* **Multitap**: Some keys can be pressed repeatedly and rapidly to reach alternate outputs. Tapping rapidly twice on <kbd>Shift</kbd> will activate <kbd>Caps Lock</kbd> on many keyboards.
 
 ### Improved Suggestion Banner
-* You can slide the banner to see more suggestions by dragging it horizontally with your finger
-* Overly-long suggestions are partially hidden, but expand when you hold your finger on them
+* Drag the banner horizontally to see more suggestions
+* Overly-long suggestions are partially hidden, but expand when a finger is held on them
 * Displays up to 8 suggestions
-* A suggestion will not be applied while you slide the banner
+* A suggestion will not be applied while sliding the banner
 
 ### Creating LDML Keyboards with Keyman Developer
 * New project wizard for creating LDML keyboards
-* Specify  additional characters to use as gesture hints on touch layouts
+* Specify additional characters to use as gesture hints on touch layouts
 * Specify up to 8 directions for flick gestures
 
 
@@ -37,7 +37,7 @@ The full change log is available [here](https://github.com/keymanapp/keyman/blob
 
 ### Keyman for iPhone and iPad
 
-* Minimum supported version of iOS is 12.1.
+* Minimum supported version of iOS is 12.2.
 
 * Multitap and flick gestures are now supported for iOS. [#7324](https://github.com/keymanapp/keyman/pull/7324)
 
@@ -82,7 +82,7 @@ The full change log is available [here](https://github.com/keymanapp/keyman/blob
 * `&displayMap` allows keyboard developers to specify a font mapping to PUA for the On Screen Keyboard and Touch Layout to resolve diacritic rendering issues [#9032](https://github.com/keymanapp/keyman/pull/9032)
 * Update to Unicode 15.1 [#9555](https://github.com/keymanapp/keyman/pull/9555)
 * Added non-printing characters such as spacing, joiner, and marker characters[#9846](https://github.com/keymanapp/keyman/pull/9846)
-* Virtual keys in output of rules have never worked properly or been officially supported; Keyman Developer will now warn if you attempt to use this pattern [#10062](https://github.com/keymanapp/keyman/pull/10062)
+* Virtual keys in output of rules have never worked properly or been officially supported; Keyman Developer will now warn if attempting to use this pattern [#10062](https://github.com/keymanapp/keyman/pull/10062)
 * Keyman Developer now includes basic LDML keyboard editing and testing [#10459](https://github.com/keymanapp/keyman/pull/10459)
 * Keyman Developer now supports ngrok v3 [#10359](https://github.com/keymanapp/keyman/pull/10359)
 
@@ -114,7 +114,7 @@ The full change log is available [here](https://github.com/keymanapp/keyman/blob
 
 * **BREAKING** Initialization option [`setActiveOnRegister`](https://help.keyman.com/developer/engine/web/17.0/reference/core/init) is now a boolean and not a string [#8458](https://github.com/keymanapp/keyman/pull/8458)
 
-* **BREAKING** We have reworked Keyman Engine for Web internally to use ES modules throughout; this has resulted in significant internal changes. 
+* **BREAKING** Reworked Keyman Engine for Web internally to use ES modules throughout; this has resulted in significant internal changes. 
 The current [API](https://help.keyman.com/developer/engine/web/current-version/) will continue to work without modification, but use of undocumented functionality may break [#8560](https://github.com/keymanapp/keyman/pull/8560)
 
 * The on-screen-keyboard for Keyman Engine for Web has been modularized in preparation for embedding in other Keyman platforms [#8560](https://github.com/keymanapp/keyman/pull/8560)
