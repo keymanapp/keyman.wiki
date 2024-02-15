@@ -14,6 +14,9 @@ There are now several gestures available to interact with some keys on the keybo
 
 * **Long press**: Press and hold a key, and after a moment a submenu will appear. Slide the finger to the submenu to select a key. Release the finger, and the highlighted key from the submenu will be output.
 * **Flick**: Press and hold a key, and then slide the finger in various directions on a key to reach alternate outputs. The key will animate to show the expected output when the finger is released. A common flick is to slide down to reach numerals on the top row of the keyboard.
+
+  ![flick down on y to get 6](https://github.com/keymanapp/keyman/assets/4498365/848eebdd-17d9-4026-8aba-09c6f2a90c2d)
+
 * **Multitap**: Some keys can be pressed repeatedly and rapidly to reach alternate outputs. Tapping rapidly twice on <kbd>Shift</kbd> will activate <kbd>Caps Lock</kbd> on many keyboards.
 
 ### Improved Suggestion Banner
@@ -21,7 +24,7 @@ There are now several gestures available to interact with some keys on the keybo
 * Overly-long suggestions are partially hidden, but expand when a finger is held on them
 * Displays up to 8 suggestions
 
-![improved banner](https://github.com/keymanapp/keyman/assets/7358010/a652b1e9-aa15-4671-8feb-d0fbaccb3c4c)
+![improved banner](https://github.com/keymanapp/keyman/assets/4498365/3d3a20e7-a801-4e20-b631-376f85aff235)
 
 ### Creating LDML Keyboards with Keyman Developer
 * New project wizard for creating LDML keyboards
