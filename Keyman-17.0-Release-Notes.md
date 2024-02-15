@@ -13,6 +13,9 @@ There are now several gestures available to interact with some keys on the keybo
 * Displays up to 8 suggestions
 * A suggestion will not be applied while sliding the banner
 
+![improved banner](https://github.com/keymanapp/keyman/assets/7358010/a652b1e9-aa15-4671-8feb-d0fbaccb3c4c)
+
+
 ### Creating LDML Keyboards with Keyman Developer
 * New project wizard for creating LDML keyboards
 * Specify additional characters to use as gesture hints on touch layouts
@@ -70,6 +73,10 @@ The full change log is available [here](https://github.com/keymanapp/keyman/blob
 * Keyman for Linux now supports Ubuntu Noble, ends support for Lunar. [#10561](https://github.com/keymanapp/keyman/pull/10561)
 
 ### KeymanWeb
+
+* Minimum supported version of Chrome is 53.0
+
+* Now targets ES6 rather than ES5 [#10257](https://github.com/keymanapp/keyman/pull/10257)
 
 ### Developer
 
