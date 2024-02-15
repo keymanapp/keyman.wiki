@@ -28,6 +28,8 @@ There are now several gestures available to interact with some keys on the keybo
 
 The full change log is available [here](https://github.com/keymanapp/keyman/blob/master/HISTORY.md).
 
+-----
+
 ### Keyman for Windows
 
 * Minimum support version of Windows is 10.0
