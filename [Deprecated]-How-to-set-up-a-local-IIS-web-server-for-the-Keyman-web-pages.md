@@ -7,13 +7,15 @@ Refer to https://github.com/keymanapp/keyman/blob/master/docs/websites/README.md
 
 Some IIS rewrite notes during this transition period.
 
-Install [Microsoft Application Request Routing](https://www.microsoft.com/en-us/download/confirmation.aspx?id=47333)
+Reference: https://github.com/keymanapp/keyman.com/issues/337#issuecomment-1336339387
 
-From IIS Manager --> Application Request Routing Cache --> Server Proxy Settings... --> Enable proxy --> Apply
+1. Install [Microsoft Application Request Routing](https://www.microsoft.com/en-us/download/confirmation.aspx?id=47333)
 
-From IIS Manager --> Remove .local sites that are now running with Docker
+2. From IIS Manager --> Application Request Routing Cache --> Server Proxy Settings... --> Enable proxy --> Apply
 
-Edit `\windows\system32\inetsrv\config\applicationHost.config`, add following section under `<system.webServer>` (edit `<rewrite>` if it already exists). Add additional sites and port numbers as needed:
+3. From IIS Manager --> Remove .local sites that are now running with Docker
+
+4. Edit `\windows\system32\inetsrv\config\applicationHost.config`, add following section under `<system.webServer>` (edit `<rewrite>` if it already exists). Add additional sites and port numbers as needed:
 
 ```xml
         <rewrite>
