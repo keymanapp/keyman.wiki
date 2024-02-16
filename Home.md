@@ -62,7 +62,7 @@ Documentation should be found in the following four locations:
 
 ### Setup
 
-- [How to set up a local web server for the Keyman web pages](https://github.com/keymanapp/keyman/wiki/How-to-set-up-a-local-web-server-for-the-Keyman-web-pages)
+- [How to set up a local web server for the Keyman web pages](https://github.com/keymanapp/keyman/blob/master/docs/websites/README.md)
 - [How to setup conventional commits git commit msg hook](https://github.com/keymanapp/keyman/wiki/How-to-setup-conventional-commits-git-commit-msg-hook)
 - [Linux Build Agent Setup](https://github.com/keymanapp/keyman/wiki/Linux-Build-Agent-Setup)
 - [macOS Build Agent Setup](https://github.com/keymanapp/keyman/wiki/macOS-Build-Agent-Setup)
