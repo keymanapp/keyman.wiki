@@ -122,11 +122,9 @@ This is the master list of scopes. It should match `/resources/scopes/scopes.jso
 		resources (internal to project)
 		tools (deployed to users)
 		
-	common
-		core
-			desktop
-			web			@keymanapp/keyman
+	core
 
+	common
 		models
 			types			@keymanapp/models-types
 			templates		@keymanapp/models-templates
