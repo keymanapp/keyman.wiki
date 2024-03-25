@@ -66,7 +66,9 @@ We may choose to push branches to github that we are using for temporary or test
 ## Pull Request body
 
 * Include "Fixes #1234" in the body of the initial PR comment to make it more visible to reviewers.
+* Explain why you are making the change.
 * Make sure that you detail what is changing in the PR and what the potential impacts are.
+* Make sure you copy out stack and error details from Sentry, because Sentry reports disappear after 90 days!
 * If you start from a commit message, remember that the pull request body should not need to be manually wrapped (i.e. you may want to unwrap it).
 
 ## Pull Request Reviews
