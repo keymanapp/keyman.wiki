@@ -18,7 +18,7 @@ python3-keyman-config=17.0.293-1~sil1~$(lsb_release -s -c)
 **Note:** to check if you have the stable ppa activated, you can use this command:
 
 ```bash
-grep -r ppa.launchpad.net/keymanapp/keyman/ /etc/apt/*
+grep -r ppa.launchpadcontent.net/keymanapp/keyman/ /etc/apt/*
 ```
 
 If this finds lines that don't start with `#` then the ppa is activated.
