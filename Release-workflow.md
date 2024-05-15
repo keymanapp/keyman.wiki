@@ -67,6 +67,18 @@ Note: this should never be done with PRs in beta that have not been merged.
 1. Freeze the beta branch
 2. Create embargo.txt with the contents being the version number of the release. See [downloads README](https://github.com/keymanapp/downloads.keyman.com/#release-embargo) for details, and add it to the root of downloads.keyman.com to prevent the new version being publicised before it is all ready.
 3. Add stable-xx.0 trigger definitions to trigger-definitions.sh (e.g. see [#6774](https://github.com/keymanapp/keyman/pull/6774)), ready for commit
+3. Add an entry to HISTORY.md for the release version:
+   ```
+   ## 17.0.324 stable 2024-05-15
+
+   * chore(android): 17.0 stable release
+   * chore(ios): 17.0 stable release
+   * chore(linux): 17.0 stable release
+   * chore(mac): 17.0 stable release
+   * chore(web): 17.0 stable release
+   * chore(windows): 17.0 stable release
+   * chore(developer): 17.0 stable release
+   ```
 4. Edit `linux/debian/control` and change the branch name in the Vcs-Git and Vcs-Browser fields to the new stable release (stable-16.0).
 5. ````
    git switch -c stable-16.0 beta
