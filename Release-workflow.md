@@ -66,16 +66,16 @@ Note: this should never be done with PRs in beta that have not been merged.
 
 1. Freeze the beta branch
 2. Create embargo.txt with the contents being the version number of the release. See [downloads README](https://github.com/keymanapp/downloads.keyman.com/#release-embargo) for details, and add it to the root of downloads.keyman.com to prevent the new version being publicised before it is all ready.
-3. Add stable-xx.0 trigger definitions to trigger-definitions.sh (e.g. see [#6774](https://github.com/keymanapp/keyman/pull/6774))
+3. Add stable-xx.0 trigger definitions to trigger-definitions.sh (e.g. see [#6774](https://github.com/keymanapp/keyman/pull/6774)), ready for commit
 4. Edit `linux/debian/control` and change the branch name in the Vcs-Git and Vcs-Browser fields to the new stable release (stable-16.0).
 5. ````
    git switch -c stable-16.0 beta
    echo stable > TIER.md
-   git commit ...
-   git push origin stable-16.0
+   git commit -m "chore: stable-16.0"
+   git push -u origin stable-16.0
 
    ````
-6. Protect the branch in GitHub
+6. Protect the branch in GitHub (note: no action required, this happens automatically due to the branch protection rules)
 7. Trigger the stable build for the stable-x.y branch in TeamCity, making sure you specify `-f` for the `force` parameter
 8. Once all builds have finished successfully, and you are ready to publicise, remove embargo.txt from downloads.keyman.com again
 9. Make a final beta->master merge PR
