@@ -331,7 +331,7 @@ There has not been a previously being a naming convention as long as it was cons
 Follow the convention of the project you are adding a file to. Otherwise, filenames should be all lowercase and can include underscores (_).
  
 #### Type Names
-Use snake case.  
+Use [snake case](https://en.wikipedia.org/wiki/Snake_case).
 
 ```c
 std::string my_string;  
