@@ -80,6 +80,11 @@ A Client Application which does not make the Text Store directly available, so E
 ### Predictive Text
 A keyboard feature that attempts to predict what words the user is typing, offering suggestions as the user types and also corrections in case the user has misspelled a word. To implement predictive text for a given language, a [lexical model](#lexical-model) is required. 
 
+### Scan Code
+The key code emitted by a hardware keyboard, usually translated to a Key Code by the operating system. For example, S on a US ANSI keyboard has scan code 32. The codes tend to be numbered roughly from top-left of the keyboard, for common scan code mappings.
+
+See also [Key Code](#key-code).
+
 ### Text Store
 The entire text of the document, where the [Context](#context) is just the segment preceding the insertion point.
 
