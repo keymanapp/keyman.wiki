@@ -3,10 +3,12 @@
 * We use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages and PR titles, for example:
 
 ```
-fix(windows): Re-attaches the widget plug which had fallen out
+fix(windows): Re-attach the widget plug which had fallen out
 
-Fixes #1234. The widget plug was wonky so I attached paper clips
-so it would stay in more firmly.
+The widget plug was wonky so I attached paper clips so it would 
+stay in more firmly.
+
+Fixes: #1234
 ```
 
 ## Commit 
@@ -28,15 +30,23 @@ so it would stay in more firmly.
 
 * If your commit crosses multiple scopes, consider breaking it into multiple commits. This helps reviewers!
 
-* Include text "Fixes #1234" in the commit message to automatically link and close issue #1234 when the PR merges.
-
 * Use the present tense ("Add feature" not "Added feature")
 
 * Use the imperative mood ("Move cursor to..." not "Moves cursor to...")
 
 * Reference issues and pull requests liberally after the first line
 
-* Try and make your first line 50 chars or less, and wrap subsequent lines at 72 chars. The "Fixes #1234" text does not have to be on the first line. This may be difficult to achieve so don't stress too much!
+* Commit trailers can be included in a commit message by adding a blank line, and then one or more trailer lines in the format of `Trailer-id: content`.
+
+* Include commit trailer `Fixes: #1234` to automatically link and close issue #1234 when the PR merges.
+
+* Include commit trailer `Fixes: KEYMAN-MODULE-XYZ` to automatically close Sentry issue KEYMAN-MODULE-XYZ when the commit reaches GitHub.
+
+* Include commit trailer `Cherry-pick-of: #2468` for a commit that is part of a PR cherry-picked to another release.
+
+* Include commit trailer `Co-authored-by: Name <email@example.com>` if someone else worked with you on the commit.
+
+* Try and make your first line 100 chars or less, and wrap subsequent lines at 72 chars. This may be difficult to achieve so don't stress too much!
 
 * Tip: If you use VS Code as your default editor for Git for Windows (an option at install time), then it will turns your text red when it overflows and shows a 72 character margin in the commit message editor.
 
@@ -65,7 +75,7 @@ We may choose to push branches to github that we are using for temporary or test
 
 ## Pull Request body
 
-* Include "Fixes #1234" in the body of the initial PR comment to make it more visible to reviewers.
+* Include "Fixes: #1234" in the body of the initial PR comment to make it more visible to reviewers.
 * Explain why you are making the change.
 * Make sure that you detail what is changing in the PR and what the potential impacts are.
 * Make sure you copy out stack and error details from Sentry, because Sentry reports disappear after 90 days!
@@ -143,10 +153,3 @@ Focus on the following for the title:
 **Avoid Generic Terms:** Instead of using generic phrases like "not working", "not functioning," or "not predictable", provide specific details about what is not working or functioning.
 
 **Limit Unnecessary Details:** For example, do not include the operating system (OS) in the title when the `scope` already identifies it. The Keyman version number will be included in the detailed description and does not need to be in the title.
-
-Example: 
-
-* Instead of:
-
-* Do:
-
