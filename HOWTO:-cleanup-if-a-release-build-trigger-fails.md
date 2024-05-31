@@ -3,3 +3,5 @@
 3. re-run the build trigger
 
 Note that comments may be added multiple times to each of the relevant PRs; this is a minor inconvenience...
+
+See also https://github.com/keymanapp/keyman/issues/11640
