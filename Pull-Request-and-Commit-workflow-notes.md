@@ -3,7 +3,7 @@
 * We use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages and PR titles, for example:
 
 ```
-fix(windows): Re-attach the widget plug which had fallen out
+fix(windows): re-attach the widget plug which had fallen out
 
 The widget plug was wonky so I attached paper clips so it would 
 stay in more firmly.
@@ -30,9 +30,11 @@ Fixes: #1234
 
 * If your commit crosses multiple scopes, consider breaking it into multiple commits. This helps reviewers!
 
-* Use the present tense ("Add feature" not "Added feature")
+* Use the present tense ("add feature" not "added feature")
 
-* Use the imperative mood ("Move cursor to..." not "Moves cursor to...")
+* Use the imperative mood ("move cursor to..." not "moves cursor to...", nor "cursor movement", nor "cursor now moves")
+
+* First letter of title should be lower case ("fix(android): check arguments ..." not "fix(android): Check arguments")
 
 * Reference issues and pull requests liberally after the first line
 
