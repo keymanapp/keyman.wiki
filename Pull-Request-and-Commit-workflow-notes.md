@@ -162,5 +162,6 @@ Emoji are used mainly for visual reminders for humans. On [status.keyman.com](ht
 
 * :house: is added automatically when a PR targets stable-17.0 by one of our GH actions
 * :cherries: is appropriate for cherry-picks (should normally be a cherry-pick from master --> stable, not the other way around)
+* 🐡 is used by status.keyman.com for KeymanWeb PRs to indicate that the PR increases the artifact size significantly (so we should be verifying it before merge) 
 
 Other emoji are mostly used for short-lived projects or long-lived epics, and you can pick any emoji that you like for those.
