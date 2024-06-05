@@ -155,3 +155,12 @@ Focus on the following for the title:
 **Avoid Generic Terms:** Instead of using generic phrases like "not working", "not functioning," or "not predictable", provide specific details about what is not working or functioning.
 
 **Limit Unnecessary Details:** For example, do not include the operating system (OS) in the title when the `scope` already identifies it. The Keyman version number will be included in the detailed description and does not need to be in the title.
+
+# Emoji
+
+Emoji are used mainly for visual reminders for humans. On [status.keyman.com](http://status.keyman.com/), the emojis are used to group related PRs in 'project' view.
+
+* :house: is added automatically when a PR targets stable-17.0 by one of our GH actions
+* :cherries: is appropriate for cherry-picks (should normally be a cherry-pick from master --> stable, not the other way around)
+
+Other emoji are mostly used for short-lived projects or long-lived epics, and you can pick any emoji that you like for those.
