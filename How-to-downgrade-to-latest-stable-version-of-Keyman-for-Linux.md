@@ -10,9 +10,10 @@ To downgrade to Keyman 17, use this command:
 
 ```bash
 sudo apt update
-sudo apt install keyman=17.0.293-1~sil1~$(lsb_release -s -c) ibus-keyman=17.0.293-1~sil1~$(lsb_release -s -c) \
-keyman-system-service=17.0.293-1~sil1~$(lsb_release -s -c) libkeymancore1=17.0.293-1~sil1~$(lsb_release -s -c) \
-python3-keyman-config=17.0.293-1~sil1~$(lsb_release -s -c)
+KEYMAN_VERSION=17.0.293
+sudo apt install keyman=${KEYMAN_VERSION}-1~sil1~$(lsb_release -s -c) ibus-keyman=${KEYMAN_VERSION}-1~sil1~$(lsb_release -s -c) \
+keyman-system-service=${KEYMAN_VERSION}-1~sil1~$(lsb_release -s -c) libkeymancore1=${KEYMAN_VERSION}-1~sil1~$(lsb_release -s -c) \
+python3-keyman-config=${KEYMAN_VERSION}-1~sil1~$(lsb_release -s -c)
 ```
 
 **Note:** to check if you have the stable ppa activated, you can use this command:
