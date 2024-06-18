@@ -1,0 +1,58 @@
+In version 18.0, the Keyman team...
+
+-----
+
+
+### Keyman for Windows
+
+* Minimum supported version of Windows is 10.0
+
+
+### Keyman for macOS
+
+* Minimum supported version of macOS is 10.10 Yosemite.
+
+
+### Keyman for iPhone and iPad
+
+* Minimum supported version of iOS is 12.2.
+
+
+### Keyman for Android
+
+* Minimum supported version of Android is 5.0 (Chrome 37.0)
+
+
+### Keyman for Linux
+
+* Keyman for Linux now supports Ubuntu Noble and ends support for Lunar. [#10561](https://github.com/keymanapp/keyman/pull/10561)
+
+
+### KeymanWeb
+
+* Minimum supported version of Chrome is 53.0
+
+* Now targets ES6 rather than ES5 [#10257](https://github.com/keymanapp/keyman/pull/10257)
+
+### Developer
+
+
+### Keyman Core
+
+
+### Keyman Engine for Android
+
+* 
+
+### Keyman Engine for iOS
+
+* 
+
+### Keyman Engine for Web
+
+* 
+
+
+### New Localizations
+
+* 
