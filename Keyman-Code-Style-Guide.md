@@ -52,6 +52,8 @@ Note that this comment is not a doxygen comment; use `/*`, not `/**`.
 
 ## Code Format
 
+(Formatting options for some languages like C/C++ are defined in `.clang-format` and are picked up by the vscode formatter)
+
 In brief:
 
 * Spaces, not tabs
