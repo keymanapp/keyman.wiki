@@ -55,4 +55,4 @@ In version 18.0, the Keyman team...
 
 ### New Localizations
 
-* 
+* Polytonic Greek added for Android and iOS ([#11877](https://github.com/keymanapp/keyman/pull/11877))
