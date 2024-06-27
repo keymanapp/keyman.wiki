@@ -40,13 +40,13 @@ Fixes: #1234
 
 * Commit trailers can be included in a commit message by adding a blank line, and then one or more trailer lines in the format of `Trailer-id: content`.
 
-* Include commit trailer `Fixes: #1234` to automatically link and close issue #1234 when the PR merges.
+  * Include commit trailer `Fixes: #1234` to automatically link and close issue #1234 when the PR merges.
 
-* Include commit trailer `Fixes: KEYMAN-MODULE-XYZ` to automatically close Sentry issue KEYMAN-MODULE-XYZ when the commit reaches GitHub.
+  * Include commit trailer `Fixes: KEYMAN-MODULE-XYZ` to automatically close Sentry issue KEYMAN-MODULE-XYZ when the commit reaches GitHub.
 
-* Include commit trailer `Cherry-pick-of: #2468` for a commit that is part of a PR cherry-picked to another release.
+  * Include commit trailer `Cherry-pick-of: #2468` for a commit that is part of a PR cherry-picked to another release.
 
-* Include commit trailer `Co-authored-by: Name <email@example.com>` if someone else worked with you on the commit.
+  * Include commit trailer `Co-authored-by: Name <email@example.com>` if someone else worked with you on the commit.
 
 * Try and make your first line 100 chars or less, and wrap subsequent lines at 72 chars. This may be difficult to achieve so don't stress too much!
 
