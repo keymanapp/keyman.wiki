@@ -1,3 +1,22 @@
+## Users and People
+
+### [Keyboard] Authors
+
+People using Keyman Developer, keyboard language, creating keyboard layouts. 'Keyboard authors' in full, 'authors' for short
+
+### Developers
+
+People on the Keyman core team creating Keyman products.
+
+### Integrators
+
+People using Keyman Engine to build apps, people working with Keyman APIs online, using schemas.
+
+### [End] Users
+
+People who use Keyman on their device to type, that is: Keyman for Windows, Keyman for macOS, Keyman for Linux, Keyman for Android, Keyman for iOS, KeymanWeb users. 'End users' in full, 'users' for short
+
+## Technical Glossary
 
 ### Context
 The existing text in the Text Store that immediately precedes the insertion point. The context can impact what text will be produced by the next keystroke. 
