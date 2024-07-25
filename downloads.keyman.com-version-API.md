@@ -1,14 +1,25 @@
-# https://downloads.keyman.com/api/version
+```
+https://downloads.keyman.com/api/version
+```
+  
+# API Use Notice
+
+This internal-use-only API is intended for use by api.keyman.com and (*.)keyman.com and by maintenance tasks. It may change without notice. Do not use this API within Keyman or other apps or on 3rd party web sites.
+
+# General single version API
 
 ````
 GET https://downloads.keyman.com/api/version[/platform][/version][?targetVersion=tv]
 ````
 
-Finds the latest versions of downloads and returns a JSON blob with the data. The first *.download_info file in each folder will be checked.
-  
-## API Use Notice
+## Example links
 
-This internal-use-only API is intended for use by api.keyman.com and (*.)keyman.com and by maintenance tasks. It may change without notice. Do not use this API within Keyman or other apps or on 3rd party web sites.
+* https://downloads.keyman.com/api/version
+* https://downloads.keyman.com/api/version/windows
+
+## Description
+
+Finds the latest versions of downloads and returns a JSON blob with the data. The first *.download_info file in each folder will be checked.
 
 ## Parameters
 * `platform`    The target platform. If omitted, returns data for all platforms.
@@ -77,8 +88,44 @@ If no files are found for a given platform, it will either be missing or will ha
   }, ...
 }
 ````
+
+# All Versions API
+
+````
+GET https://downloads.keyman.com/api/version/all
+````
+
+## Example links
+
+* https://downloads.keyman.com/api/version/all
+
+## Description
+
+Returns a JSON blob with a list of all versions of Keyman released since 10.0, grouped by major version. All three tiers will be included, even if there are no releases for a given tier.
+
+## Parameters
+* no parameters
+
+## Returns
+* JSON blob or HTTP/400 on invalid parameters
+
+### JSON blob format
+
+This iterates on the `web` platform, and thus it is theoretically possible that another platform may have release files which are in a version that web does not include -- typically this could only happen with a failed release build where the release files were not subsequently cleaned up.
+
+````json
+    {
+      "10.0": {
+        "stable": ["10.0.66", "10.0.67", ...],
+        "beta": ["10.0.50", "10.0.51", ...],
+        "alpha": ["10.0.1", "10.0.2", ...],
+      }, ...
+    }
+````
+
 ## History
 
+* API Version 2.2, 25 July 2024: Added /all endpoint
 * API Version 2.1, 22 December 2020: Added `targetVersion` parameter.
 * API Version 2.0, 19 July 2017
 * API Version 0.1/1.0, 26 June 2017
