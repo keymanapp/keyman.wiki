@@ -19,6 +19,11 @@ Remember that KeymanWeb is embedded into the iOS and Android apps, thus we need 
 - **TEST_CI_IOS_MASTER:** ![Build Status](https://build.palaso.org/app/rest/builds/buildType:(id:Keyman_iOS_Master)/statusIcon) Verify latest CI build of [the iOS master](https://build.palaso.org/viewType.html?buildTypeId=Keyman_iOS_Master) is successful
 - **TEST_VERIFY_HISTORY:** Verify `web/history.md` contains information on all the current changes.
 
+## SUITE_DEVELOPER
+
+TEST_GENERAL: Test Developer's Web-keyboard testing page; ensure nothing is broken there.
+- More detail should probably be added here in the future; just making note of it now so that this point doesn't get outright-forgotten.
+
 ## SUITE_DESKTOP: Desktop Platforms
 
 Ensure that all tests in the selections below are run on a representative set of the following browsers and setups:
