@@ -23,6 +23,9 @@ In version 18.0, the Keyman team...
 * Minimum supported version of Android is 5.0 (Chrome 37.0)
 
 
+* **FEATURE** - Enhance how the ENTER key is handled in external apps [#12125](https://github.com/keymanapp/keyman/pull/12125)
+ENTER key can handle different actions such as: newline. Previous, Next, Submit, and Search
+
 ### Keyman for Linux
 
 * Keyman for Linux now supports Ubuntu Noble and ends support for Lunar. [#10561](https://github.com/keymanapp/keyman/pull/10561)
