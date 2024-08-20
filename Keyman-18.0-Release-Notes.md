@@ -25,6 +25,7 @@ In version 18.0, the Keyman team...
 
 * **FEATURE** - Enhance how the ENTER key is handled in external apps [#12125](https://github.com/keymanapp/keyman/pull/12125)
 ENTER key can handle different actions such as: newline. Previous, Next, Submit, and Search
+* FIX - Navigation arrows for back / forward actions now show correctly in right-to-left (RTL) languages [#12227](https://github.com/keymanapp/keyman/pull/12227)
 
 ### Keyman for Linux
 
@@ -59,3 +60,4 @@ ENTER key can handle different actions such as: newline. Previous, Next, Submit,
 ### New Localizations
 
 * Polytonic Greek added for Android and iOS ([#11877](https://github.com/keymanapp/keyman/pull/11877))
+* Arabic added for Android ([#12228](https://github.com/keymanapp/keyman/pull/12228))
