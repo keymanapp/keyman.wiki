@@ -20,7 +20,7 @@ In version 18.0, the Keyman team...
 
 ### Keyman for Android
 
-* Minimum supported version of Android is 5.0 (Chrome 37.0)
+* Minimum supported version of Android is 5.0 (requires minimum version of Chrome 57.0)
 
 
 * **FEATURE** - Enhance how the ENTER key is handled in external apps [#12125](https://github.com/keymanapp/keyman/pull/12125)
