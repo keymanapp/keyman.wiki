@@ -65,3 +65,33 @@ These are all defined within `web/src/engine/keyboard/src/codes.ts`.  They are a
 - `code` - expected values may be found within `Codes.keyCodes` & `USVirtualKeyCodes`
 - `shift` - expected values may be found within `Codes.modifierCodes` & `ModifierKeyConstants` - all values 0x00FF and below; before the named constants `CAPS` / `CAPITALFLAG`
 - `lstates` - the remaining entries within `Codes.modifierCodes` & `ModifierKeyConstants`.
+
+### keyman.osk.gestureParams
+
+Once the OSK has been initialized, the parameterization for touch-based gestures within the OSK may be found here.  Changes to its values will apply immediately to any new gestures for the lifetime of the embedded app/webview instance (unless the `keyman.osk` instance itself is swapped out, a feature used by Developer's web-keyboard test-host page).
+
+The parameterization structure is defined within Web's engine/osk child package here (permalinked): https://github.com/keymanapp/keyman/blob/84ede941b96e48d7ed08a776e24278efe0686db8/web/src/engine/osk/src/input/gestures/specsForLayout.ts#L112-L132.  Documentation for the fields can be found earlier within the same file.
+
+`.longpress` - all longpress-focused parameters
+- `.flickDistStart` - the minimum net distance required to match the start of a potential up-flick shortcut for quickly displaying the longpress menu.
+- `.flickDistEnd` - the minimum net distance required to complete the up-flick quick-display shortcut for longpresses
+- `.noiseTolerance` - the maximum distance that the touchpoint is allowed to travel before the press is no longer considered a 'press' instead of a 'move'.  This is a part of modeling 'roaming touch' behaviors.
+- `.waitLength` - the amount of time that should elapse before the longpress subkey menu is displayed whenever the up-flick shortcut isn't used
+
+`.multitap` - all multi-tap focused parameters
+- `.waitLength` - the maximum amount of time allowed between the end of one tap and the start of the tap following it.
+- `.holdLength` - the maximum amount of time a tap may be held before the ability to continue the multitap with additional future taps is disabled.
+
+`.flick` - all flick-focused parameters
+- `.startDist` - the minimum net distance required to "lock in" a flick gesture, disabling all other gesture types aside from simple taps from consideration.
+- `.dirLockDist` - the minimum net distance required to lock in the direction of an in-progress flick and its animation.
+- `.triggerDist` - the minimum net distance required to complete a flick gesture.
+
+🚧
+
+keyman.osk.bannerController.inactiveBanner
+keyman.osk.bannerView.activeBannerHeight
+
+keyman.osk.vkbd.currentLayer.globeKey.highlight(false)
+
+keyman.config.spacebarText
