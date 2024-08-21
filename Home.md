@@ -17,7 +17,7 @@ Some shortcuts to pages in this wiki:
 - [Permalinks for keyboards](https://github.com/keymanapp/keyman/wiki/Permalinks-for-keyboards)
 - [Keyman State Machine](https://github.com/keymanapp/keyman/wiki/Keyman-State-Machine)
 
-- [Mobile App to app/webview internal API](https://github.com/keymanapp/keyman/wiki/Mobile-app---app-webview-API)
+- [Mobile App to app/webview internal API](https://github.com/keymanapp/keyman/wiki/Mobile-app-%E2%80%90-app-webview-API/_edit)
 
 ## Glossary
 - [Useful Definitions for Keyman Developers](https://github.com/keymanapp/keyman/wiki/Keyman-glossary)
