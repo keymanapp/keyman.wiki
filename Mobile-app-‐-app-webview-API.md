@@ -2,6 +2,7 @@ There are a number of internal API functions exposed by the app/webview build of
 
 Raw list of API endpoints (as of 18.0.92 + 17.0-stable):
 
+- `keyman.config`
 - `keyman.context`
     - `.setSelection`
     - `.setText`
@@ -13,11 +14,26 @@ Raw list of API endpoints (as of 18.0.92 + 17.0-stable):
 - `keyman.osk.bannerController.inactiveBanner`
 - `keyman.osk.bannerView.activeBannerHeight`
 - `keyman.osk.vkbd.currentLayer.globeKey.highlight()`
-- `keyman.config.spacebarText`
+
+### `keyman.config`
+
+A number of engine configuration options may be set during app/webview initialization on the configuration object passed into keyman.init.
+
+Ones of note:
+- `insertText` - a method should be provided here that allows app/webview to actively update the host application whenever keyboard rules manipulate the active context.
+- `spacebarText` - a string-based 'enum' indicating what sort of label to generate for each keyboard on its spacebar keys.  Legal values:
+  - `'keyboard'` - Displays only the keyboard name
+  - `'language'` - Displays only the language name
+  - `'blank'` - Does not add a keyboard-specific label to the spacebar
+  - `'languageKeyboard'` - Adds a label displaying both the language and keyboard name.  Pattern: `<language> - <keyboard>`
+
+Refer to: 
+- https://github.com/keymanapp/keyman/blob/ec32e21bf4bd6f7d225126e34deaec7ff728e302/web/src/app/webview/src/configuration.ts#L62-L78
+- https://github.com/keymanapp/keyman/blob/ec32e21bf4bd6f7d225126e34deaec7ff728e302/web/src/engine/main/src/engineConfiguration.ts#L116-L136
 
 ### `keyman.context`
 
-`keyman.context` specifies and represents the active context used for keystroke processing.  It should be kept synchronized with the host application's context at all times.
+`keyman.context` specifies and represents the active context used for keystroke processing.  It should be kept synchronized with the host application's context at all times.  If the app's context is changed, this object's methods should be used proactively to update app/webview's context to match.
 
 `keyman.context.setText()` is used to synchronize the string contents of text, with the caret automatically moved to the end of the resulting context in app/webview.  This should generally be followed up with a call to `keyman.context.setSelection()`, which is used to relocate the caret
 to the correct position within the context.  
@@ -87,11 +103,24 @@ The parameterization structure is defined within Web's engine/osk child package 
 - `.dirLockDist` - the minimum net distance required to lock in the direction of an in-progress flick and its animation.
 - `.triggerDist` - the minimum net distance required to complete a flick gesture.
 
-🚧
+### `keyman.osk.bannerController.inactiveBanner`
 
-keyman.osk.bannerController.inactiveBanner
-keyman.osk.bannerView.activeBannerHeight
+This is the location that controls what banner is presented to users when the predictive-text engine is not active.  As such, the Keyman-logo
+image banner (be it an actual image or instead an HTML element) are set in place here.
 
-keyman.osk.vkbd.currentLayer.globeKey.highlight(false)
+The different banner types suited for this role have constructors accessible from `keyman.osk.bannerController`:
+- `new keyman.osk.bannerController.ImageBanner(imagePath: string)`
+- `new keyman.osk.bannerController.HTMLBanner(htmlContent: string)`
 
-keyman.config.spacebarText
+### `keyman.osk.bannerView.activeBannerHeight`
+
+The height allocated to the banner is managed here; set this value to match what is typical for the user's device.
+
+### `keyman.osk.vkbd.currentLayer.globeKey.highlight(false)`
+
+This deep-reference method may be called to forcibly clear the globe key's highlighting once the picker is dismissed.
+
+Due to how the picker operates within the Android app, the embedded Web engine cannot properly detect when this occurs; this method allows the app
+to properly finalize the gesture in its stead.
+
+
