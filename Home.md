@@ -18,6 +18,7 @@ Some shortcuts to pages in this wiki:
 - [Keyman State Machine](https://github.com/keymanapp/keyman/wiki/Keyman-State-Machine)
 
 - [Mobile App to app/webview internal API](https://github.com/keymanapp/keyman/wiki/Mobile-app-%E2%80%90-app-webview-API/_edit)
+- [Internal APIs for Web's app/browser artifact](https://github.com/keymanapp/keyman/wiki/Internal-APIs-for-Web's-app%E2%80%90browser-artifact)
 
 ## Glossary
 - [Useful Definitions for Keyman Developers](https://github.com/keymanapp/keyman/wiki/Keyman-glossary)
