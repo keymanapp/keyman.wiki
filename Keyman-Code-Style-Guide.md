@@ -44,11 +44,14 @@ Each source file should contain the following header lines:
 /*
  * Keyman is copyright (C) SIL International. MIT License.
  * 
+ * Created by <author> on yyyy-mm-dd
+ * 
  * (Optional description of this file)
  */
 ```
 
 Note that this comment is not a doxygen comment; use `/*`, not `/**`.
+The 'Created by' line is optional.
 
 ## Code Format
 
