@@ -23,8 +23,11 @@ In version 18.0, the Keyman team...
 * Minimum supported version of Android is 5.0 (requires minimum version of Chrome 57.0)
 
 
-* **FEATURE** - Enhance how the ENTER key is handled in external apps [#12125](https://github.com/keymanapp/keyman/pull/12125)
-ENTER key can handle different actions such as: newline. Previous, Next, Submit, and Search
+* **FEATURE** - Enhance how the ENTER key is handled in external apps. 
+ENTER key can handle different actions such as: newline. Previous, Next, Submit, and Search [#12125](https://github.com/keymanapp/keyman/pull/12125)
+
+* **FEATURE** - Add menu to adjust the the number of milliseconds (300 ms to 1500 ms) to trigger a longpress gesture [#12170](https://github.com/keymanapp/keyman/pull/12170) and [12185](https://github.com/keymanapp/keyman/pull/12185)
+
 * FIX - Navigation arrows for back / forward actions now show correctly in right-to-left (RTL) languages [#12227](https://github.com/keymanapp/keyman/pull/12227)
 
 ### Keyman for Linux
@@ -46,7 +49,7 @@ ENTER key can handle different actions such as: newline. Previous, Next, Submit,
 
 ### Keyman Engine for Android
 
-* 
+* API changes for adjusting longpress delay [help.keyman.com#1500](https://github.com/keymanapp/help.keyman.com/pull/1500)
 
 ### Keyman Engine for iOS
 
