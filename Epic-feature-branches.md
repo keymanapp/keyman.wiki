@@ -14,7 +14,7 @@ Epic feature branches are automatically protected on GitHub, and cannot be pushe
 Generally, we discourage usage of `// TODO` style comments in code without a corresponding tracking issue. However, during development of an epic feature, this pattern can be very useful, and adding many tracking issues is just busywork. However, to prevent the comments from disappearing into the background noise, use the epic shortname to make them easy to find:
 
 ```
-// TODO-SHORTNAME: fixup the thingummy
+// TODO-GESTURES: fixup the thingummy
 ```
 
 Before merging the epic root branch into master, a search should be done for any remaining `TODO-SHORTNAME` instances, and these should either be addressed, or turned into issues.
