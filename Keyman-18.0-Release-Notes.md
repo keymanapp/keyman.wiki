@@ -24,7 +24,7 @@ In version 18.0, the Keyman team...
 
 
 * **FEATURE** - Enhance how the ENTER key is handled in external apps. 
-ENTER key can handle different actions such as: newline. Previous, Next, Submit, and Search [#12125](https://github.com/keymanapp/keyman/pull/12125)
+ENTER key can handle different actions such as: newline. Previous, Next, Submit, and Search [#12125](https://github.com/keymanapp/keyman/pull/12125), [#12315](https://github.com/keymanapp/keyman/pull/12315)
 
 * **FEATURE** - Add menu to adjust the the number of milliseconds (300 ms to 1500 ms) to trigger a longpress gesture [#12170](https://github.com/keymanapp/keyman/pull/12170) and [12185](https://github.com/keymanapp/keyman/pull/12185)
 
