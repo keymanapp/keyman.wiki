@@ -41,7 +41,7 @@ ENTER key can handle different actions such as: newline. Previous, Next, Submit,
 
 * Now targets ES6 rather than ES5 [#10257](https://github.com/keymanapp/keyman/pull/10257)
 
-* **BREAKING** - Requires a more strict adherence to the wordbreaker specification [#1220](https://github.com/keymanapp/keyman/issues/12200), [lexical-models#265](https://github.com/keymanapp/lexical-models/pull/265)
+* **BREAKING** - Lexical-models with custom wordbreakers requires a more strict adherence to the wordbreaker specification [#1220](https://github.com/keymanapp/keyman/issues/12200), [lexical-models#265](https://github.com/keymanapp/lexical-models/pull/265)
 
 ### Developer
 
