@@ -5,3 +5,12 @@ https://github.com/keymanapp/keyman/compare/windows-release-beta-11.0.1307.0...w
 See also https://teamcity-support.jetbrains.com/hc/en-us/community/posts/360000016000-TeamCity-missing-git-PR-merge-commits-when-calculating-changes-and-thus-post-build-labelling-
 
 and management/release-report.php (which is currently private but hope to add to repo at some point)
+
+---
+
+### Generating release notes for an upcoming version
+
+The command to get a list of changes is
+```
+node ./resources/build/version/ report-history -b stable-17.0 -t $GITHUB_TOKEN
+```
