@@ -45,6 +45,7 @@ ENTER key can handle different actions such as: newline. Previous, Next, Submit,
 
 ### Developer
 
+* Updated to Unicode 16.0 [#12393](https://github.com/keymanapp/keyman/pull/12393)
 
 ### Keyman Core
 
