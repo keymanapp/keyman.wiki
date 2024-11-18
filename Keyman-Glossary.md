@@ -146,3 +146,8 @@ The entire text of the document, where the [Context](#context) is just the segme
 
 ### Virtual Key Code
 See [Key Code](#key-code)
+
+***
+
+### Platform Domain Keyman Glossarys
+[Windows Domain Glossary](https://github.com/keymanapp/keyman/wiki/keyman-glossary-windows)
