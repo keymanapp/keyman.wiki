@@ -18,7 +18,7 @@ People who use Keyman on their device to type, that is: Keyman for Windows, Keym
 
 ## Technical Glossary
 
-### .ldml
+### .xml (ldml)
 The new thing that isn't the .kmn.
 
 ### Context
