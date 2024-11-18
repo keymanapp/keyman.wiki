@@ -18,8 +18,41 @@ People who use Keyman on their device to type, that is: Keyman for Windows, Keym
 
 ## Technical Glossary
 
-### .xml (ldml)
-The new thing that isn't the .kmn.
+### .keyman-touch-layout file
+See https://help.keyman.com/developer/current-version/reference/file-types/keyman-touch-layout
+
+### .kmn keyboard source file
+See https://help.keyman.com/developer/current-version/reference/file-types/kmn
+
+### .kmp package source file
+See https://help.keyman.com/developer/current-version/reference/file-types/kmp
+
+### .kmx compiled keyboard file
+See https://help.keyman.com/developer/current-version/reference/file-types/kmx
+
+### .kpj keyboard project file
+See https://help.keyman.com/developer/current-version/reference/file-types/kpj
+
+### .kps package source file
+See https://help.keyman.com/developer/current-version/reference/file-types/kps
+
+### .kvk visual keyboard file
+See https://help.keyman.com/developer/current-version/reference/file-types/kvk
+
+### .kvks visual keyboard source file
+See https://help.keyman.com/developer/current-version/reference/file-types/kvks
+
+### .model.js package source file
+See https://help.keyman.com/developer/current-version/reference/file-types/model-js
+
+### .model.ts package source file
+See https://help.keyman.com/developer/current-version/reference/file-types/model-ts
+
+### .tsv wordlist file
+See https://help.keyman.com/developer/current-version/reference/file-types/tsv
+
+### .xml LDML keyboard source file
+See https://help.keyman.com/developer/current-version/reference/file-types/xml
 
 ### Context
 The existing text in the Text Store that immediately precedes the insertion point. The context can impact what text will be produced by the next keystroke. 
