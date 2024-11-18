@@ -62,7 +62,7 @@ For example, a user is editing a document containing the text "abc123", and the 
 Note that the context is not the entire text preceding the insertion point, but just a window that moves with the insertion point, for performance reasons. In Keyman Core, currently this window is 80 characters wide.
 
 ### Client Application
-The application that is receiving and applying the text input. The application could be a word processor or a browser or the system settings app -- any application that supports text input. 
+The application that is receiving and applying the text input. The application could be a word processor or a browser or the system settings app -- any application that supports text input. Client Applications can be either [Compliant](#compliant-client-application) or [Non-Compliant](#non-compliant-client-application).
 
 ### Compliant Client Application
 
