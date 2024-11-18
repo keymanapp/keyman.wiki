@@ -18,6 +18,9 @@ People who use Keyman on their device to type, that is: Keyman for Windows, Keym
 
 ## Technical Glossary
 
+### .ldml
+The new thing that isn't the .kmn.
+
 ### Context
 The existing text in the Text Store that immediately precedes the insertion point. The context can impact what text will be produced by the next keystroke. 
 
