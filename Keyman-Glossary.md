@@ -149,5 +149,5 @@ See [Key Code](#key-code)
 
 ***
 
-### Platform Domain Keyman Glossarys
+### Platform Domain Keyman Glossaries
 [Windows Domain Glossary](https://github.com/keymanapp/keyman/wiki/keyman-glossary-windows)
