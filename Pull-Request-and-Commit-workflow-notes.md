@@ -74,6 +74,7 @@ We may choose to push branches to github that we are using for temporary or test
 * While in draft, feel free to rebase and force push in order to better organise commits.
 * Once a PR exits draft, do not use force pushes. Force pushes make it hard for reviewers to track changes in response to reviews.
 * If a (non-draft) PR needs significant work, then apply the `work-in-progress` label or put the PR back in draft to help others.
+* Consider asking your platform advocate to write a unit test for your changes (pair code may work well here)
 
 ## Pull Request body
 
@@ -85,7 +86,15 @@ We may choose to push branches to github that we are using for temporary or test
 
 ## Pull Request Reviews
 
-* When a PR is ready for review, you can request a review using GitHub, but also share a link to the PR in Slack #general and include the `:stampy:` emoji. Be witty.
+* When a PR is ready for review, you can request a review using GitHub. Make sure you ask for reviews from anyone who you want to review who is not automatically requested via CODEOWNERS.
+* If a PR has been forgotten for a few days, you can share a link to the PR in Slack #general and include the `:stampy:` emoji. Be witty.
+* Similarly, if a PR is urgent, share a link in Slack #general and include both `:stampy:` and `:fire:` emojis.
+* When you start a code review, assign yourself to the PR to notify others that you are taking responsibility for reviewing. This may not be necessary for very quick reviews, but should always be done for longer reviews.
+* If you want to review, and someone else is already doing so, coordinate with them so that we don't end up with duplicate reviews.
+
+>[!Tip]
+> * You are responsible for watching notifications for pull request reviews.
+> * You should make an effort to review other peoples' PRs within 8 "business" hours of the request. In that way we each keep the project moving forward.
 
 ## Requesting User Tests
 
@@ -140,7 +149,9 @@ flowchart TD
 # Creating Issues
 
 When creating a new issue, there are two templates to choose from, as well as the option to start with a blank issue. The templates, bug or feature, are helpful in ensuring that all the necessary information for the issue is included. 
+
 ## Issue Title
+
 When creating an issue title, adhere to the following guidelines:
 
 **Issue Title Format:** 
@@ -155,6 +166,10 @@ Focus on the following for the title:
 **Avoid Generic Terms:** Instead of using generic phrases like "not working", "not functioning," or "not predictable", provide specific details about what is not working or functioning.
 
 **Limit Unnecessary Details:** For example, do not include the operating system (OS) in the title when the `scope` already identifies it. The Keyman version number will be included in the detailed description and does not need to be in the title.
+
+## Issue Project ##
+
+We now add issues to the `Keyman` project automatically (on the main keyman repo at least) and we try to fill in the `Complexity` and `Priority` fields. Don't stress too much on the detail here, just fill in your best guesses, and update as estimations become clearer.
 
 # Emoji
 
