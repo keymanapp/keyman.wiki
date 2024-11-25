@@ -56,6 +56,7 @@ Some shortcuts to pages in this wiki:
 - [Principles of Keyman Code Changes](https://github.com/keymanapp/keyman/wiki/Principles-of-Keyman-Code-Changes)
 - [Pull Request and Commit workflow notes](https://github.com/keymanapp/keyman/wiki/Pull-Request-and-Commit-workflow-notes)
 - [User Testing](https://github.com/keymanapp/keyman/wiki/User-Testing-Workflows)
+- [Test Files and Locations](https://github.com/keymanapp/keyman/wiki/Unit-Test-Files-and-Locations)
 
 Documentation should be found in the following four locations:
 - [Keyman repository /docs](https://github.com/keymanapp/keyman/tree/master/docs): preferred location for good quality notes; should be kept reasonably up-to-date (in Markdown).
