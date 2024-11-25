@@ -19,4 +19,4 @@ Folder/Test file                           | Description
 
 ## Links
 
-- https://docs.google.com/document/d/1KsgT0W3aeVkYbPeiL-cTVwnTnkc44sVZ6Fze6ZIlgy8/edit?tab=t.0#heading=h.zdn5q4981jsp
+- [discussion doc](https://docs.google.com/document/d/1KsgT0W3aeVkYbPeiL-cTVwnTnkc44sVZ6Fze6ZIlgy8/edit?tab=t.0#heading=h.zdn5q4981jsp)
