@@ -46,12 +46,14 @@ Each source file should contain the following header lines:
  * 
  * Created by <author> on yyyy-mm-dd
  * 
- * (Optional description of this file)
+ * (Purpose of this file)
  */
 ```
 
 Note that this comment is not a doxygen comment; use `/*`, not `/**`.
 The 'Created by' line is optional.
+The file purpose line is a short one line description of what the file
+does, e.g. "Implementation of the action output normalization".
 
 ## Code Format
 
