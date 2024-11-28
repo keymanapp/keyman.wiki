@@ -14,7 +14,7 @@ Files containing unit (or other) tests should be named `<filename>.tests.<ext>`,
 Folder/Test file                           | Description
 -------------------------------------------|------------------------
 `<product>/src/foo.cpp`                    | Source code for the product
-`<product>/src/tests/foo.tests.cpp`        | Unit tests for unit `foo.cpp`
+`<product>/tests/foo.tests.cpp`            | Automated tests for unit `foo.cpp` (some places still use `<product>/src/tests/`)
 `<product>/tests/manual/loading.tests.cpp` | Other kinds of tests like manual tests, integration tests etc can go in a sub-folder of `<product>/tests`. The sub-folder should get a descriptive name that shows what kind of tests it contains
 
 ## Links
