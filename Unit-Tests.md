@@ -19,7 +19,37 @@ Folder/Test file                           | Description
 
 ## Patterns
 
+### C/C++
+
 For our homegrown C/C++ tests, do not use `assert()`; instead use `test_assert.h` and `test_assert()` and friends. (Or convert to GoogleTest, which is better). For more information, see [discussion](https://github.com/keymanapp/keyman/commit/d71cb56ca7bc02a974160f656b9ad32b0846c082).
+
+### Typescript
+
+To unit test ESModules, we need to expose private or module-local functions without exporting them for use directly by other modules. We do this by exporting `unitTestEndpoints`, which can then be imported and used in a unit test, for example:
+
+```typescript
+/**
+ * @internal
+ * these are exported only for unit tests, do not use
+ */
+export const unitTestEndpoints = {
+  checkMessageOverride,
+  commandOptionsMessageToCompilerOptionsMessage
+};
+```
+
+Classes can have static and instance functions. The pattern is similar; don't forget to bind to `this` for instance functions:
+
+```typescript
+  private async getCloudSourceProject(source: string): Promise<GitHubRef> {
+    ...
+  }
+
+  /** @internal */
+  public unitTestEndPoints = {
+    getCloudSourceProject: this.getCloudSourceProject.bind(this),
+  };
+```
 
 ## Links
 
