@@ -54,12 +54,19 @@ See https://help.keyman.com/developer/current-version/reference/file-types/tsv
 ### .xml LDML keyboard source file
 See https://help.keyman.com/developer/current-version/reference/file-types/xml
 
-### Context
-The existing text in the Text Store that immediately precedes the insertion point. The context can impact what text will be produced by the next keystroke. 
 
-For example, a user is editing a document containing the text "abc123", and the user has clicked between the letters b and c so that the insertion point is after the second character in the document. The context in this scenario would be simply "ab".
+see more file types [here:]( https://help.keyman.com/developer/17.0/reference/file-types/)
 
-Note that the context is not the entire text preceding the insertion point, but just a window that moves with the insertion point, for performance reasons. In Keyman Core, currently this window is 80 characters wide.
+### Caps Lock
+A key on computer keyboards that causes all letters of bicameral scripts (e.g. Latin) to be generated in capital letters. 
+
+Letters of non-letter characters  and non-bicameral scripts (e.g.  Arabic, Hebrew, Hindi) generate **unshifted** output
+
+See also [Shift Lock](#Shift-Lock).
+
+### Chirality 
+Chirality in general means that an object is not identical to its mirror image. In Keyman context chirality means that data from one key on a keyboard is different from its mirrored key’s data. For example the left control key might behave differently than the right control key.
+In the KeymanWeb core module the [isChiral()](https://help.keyman.com/developer/engine/web/current-version/reference/core/isChiral) function may be used to test if a given keyboard recognizes chiral modifiers.
 
 ### Client Application
 The application that is receiving and applying the text input. The application could be a word processor or a browser or the system settings app -- any application that supports text input. Client Applications can be either [Compliant](#compliant-client-application) or [Non-Compliant](#non-compliant-client-application).
@@ -67,6 +74,13 @@ The application that is receiving and applying the text input. The application c
 ### Compliant Client Application
 
 A Client Application which implements system APIs for making the Text Store available, and where Engine can manipulate the Text Store directly without resorting to pushing keystrokes such as Backspace to the application.
+
+### Context
+The existing text in the Text Store that immediately precedes the insertion point. The context can impact what text will be produced by the next keystroke. 
+
+For example, a user is editing a document containing the text "abc123", and the user has clicked between the letters b and c so that the insertion point is after the second character in the document. The context in this scenario would be simply "ab".
+
+Note that the context is not the entire text preceding the insertion point, but just a window that moves with the insertion point, for performance reasons. In Keyman Core, currently this window is 80 characters wide.
 
 ### Deadkey
 
@@ -77,6 +91,13 @@ For example, if the apostrophe key is defined as a dead key, then typing the apo
 In Keyman keyboard language, the `deadkey` statement represents a [marker](#marker), and is Keyman's implementation for supporting deadkeys.
 
 See [Marker](#marker)
+
+### Encoding
+A technique for detecting  keystrokes and identify which key has been pressed through translating keystrokes from physical keyboards into digital signals for further processing.
+
+
+### Gesture 
+A gesture is a finger motion like long press, flick, and multitap that can be used  in Keyman. [see](https://help.keyman.com/products/android/current-version/context/gestures)
 
 ### Input Method
 A software component that is invoked by the operating system to support text input. An input method may support a single language and a single script, or it may support many scripts and languages with a single input method as Keyman does.
@@ -94,6 +115,11 @@ Keyboard may also mean:
 - **Physical Keyboard** - the hardware keyboard used for text input with a computer
 - **On-screen Keyboard** - or OSK, a keyboard displayed graphically which represents the layout of the keys on the physical keyboard and what characters they will produce
 - **Touch Keyboard** - the keyboard displayed for text input on a mobile device with a touchscreen such as a smartphone or tablet
+
+### Keyboard Layout
+A keyboard layout is any specific physical, visual, or functional arrangement of the keys of a computer.
+In general every key on a keyboard can be identified by either its position on the keyboard or the character it would print out.
+In Keyman a key can be referenced by its position on the US English Keyboard ( K_A,  K_B,  etc.). In this case a [positional keyboard layout](#Positional-Keyboard-Layout) is used. A key can also be referenced by its output ( “A” , “B”, etc.). In this case a [mnemonic keyboard layout](#Mnemonic-Keyboard-Layout) is used.
 
 ### Keyboard Processor
 
@@ -128,6 +154,24 @@ See also [Deadkey](#deadkey).
 
 A positional token in cached context and which is output from keyboard rules, that stores transient state, but which is not emitted as a character to the document. In the cached context, markers are conceptually stored between characters. Multiple markers can be inserted between a character pair, and those markers are ordered as well.
 
+### Mnemonic Keyboard Layout
+In a mnemonic keyboard layout keys are identified by the **character** it prints out. For example the key that prints out the character 'z':
+* on a US engl. Keyboard 'z' is printed out by pressing K_Z  (labeled 'Z' : the leftmost character key on the bottom row)  
+* on a German   Keyboard 'z' is printed out by pressing K_Y  (labeled 'Z' : a key somewhat in the middle of the first row)
+* on a French   Keyboard 'z' is printed out by pressing K_W  (labeled 'Z' : the second key to the left of the first row)
+
+If we, for example specified a Keyboard rule in Keyman Developer for a US layout `(+ K_Z  >  'z')` and used that mnemonic layout with a German physical keyboard for key K_Y (where the keycap is labeled 'Z'), still a 'z' will be printed out.
+
+This means when we specify a key in a mnemonic layout we talk about a key that produces a certain **output** (e.g. 'z') no matter where it is positioned at in different keyboard layouts
+
+See also [Keyboard Layout](#Keyboard-Layout), [Positional Keyboard Layout](#Positional-Keyboard-Layout) 
+
+### Modifier Keys
+Keys on a Computer Keyboard like Shift, Ctrl, Alt, AltGr, Option etc. Modifier Keys may be pressed simultaneously with certain other keys to activate predefined functions. They may also be used to produce different characters. 
+For example on a German keyboard pressing the Q-Key produces 'q', Shift + Q-Key produces 'Q' whereas AltGr + Q-Key produces '@'
+
+See also [here](https://help.keyman.com/developer/core/current-version/#Modifer-Key)
+
 ### Non-Compliant Client Application
 
 A Client Application which does not make the Text Store directly available, so Engine must emit output characters and keystrokes through system-level keyboarding APIs, to simulate the behaviour of a Compliant Client Application. Typically this includes emitting backspace keystrokes to delete characters from context. Importantly, as Engine cannot read the Context from the Text Store, Core maintains a cached context which is lost whenever the user moves the insertion point.
@@ -135,11 +179,30 @@ A Client Application which does not make the Text Store directly available, so E
 ### Platform
 Android, iOS, Linux, macOS, Web, Windows
 
+### Positional Keyboard Layout
+In a positional keyboard layout keys of a keyboard are identified by the **position** on the keyboard. For example the leftmost character key on the bottom row is always called K_Z:
+* on a US engl. Keyboard the key is called K_Z, the keycap is labeled 'Z' and it prints out   'z'
+* on a German   Keyboard the key is called K_Z, the keycap is labeled 'Y' and it prints out   'y'
+* on a French   Keyboard the key is called K_Z, the keycap is labeled 'W' and it prints out   'w'
+
+If we, for example specified a Keyboard rule in Keyman Developer for a US layout `(+ K_Z  >  'z')` and used that positional layout with a German physical keyboard for key K_Z (where the keycap is labeled 'Y') will print out 'z'.
+
+This means when we specify a key in a positional layout we talk about a certain **position** (e.g. K_Z) no matter may be written on a keycap for a specific keyboard layout
+
+See also [Keyboard Layout](#Keyboard-Layout), [Mnemonic Keyboard Layout](#Mnemonic-Keyboard-Layout)
+
 ### Predictive Text
 A keyboard feature that attempts to predict what words the user is typing, offering suggestions as the user types and also corrections in case the user has misspelled a word. To implement predictive text for a given language, a [lexical model](#lexical-model) is required. 
 
 ### Scan Code
 The key code emitted by a hardware keyboard, usually translated to a [Key Code](#key-code) by the operating system. For example, S on a US ANSI keyboard has scan code 32. The codes tend to be numbered roughly from top-left of the keyboard, for common scan code mappings. Scan Codes are not usually the same as Key Codes.
+
+### Shift Lock
+A key on some computer keyboards that causes all letters of bicameral scripts (e.g. Latin) to be generated in capital letters. 
+
+Letters of non-letter characters and non-bicameral scripts (e.g. Arabic, Hebrew, Hindi) generate **shifted** output 
+
+See also [Caps Lock](#Caps-Lock).
 
 ### Text Store
 The entire text of the document, where the [Context](#context) is just the segment preceding the insertion point.
