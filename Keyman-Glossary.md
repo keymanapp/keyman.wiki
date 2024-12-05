@@ -95,9 +95,11 @@ See [Marker](#marker)
 ### Encoding
 A technique for detecting  keystrokes and identify which key has been pressed through translating keystrokes from physical keyboards into digital signals for further processing.
 
-
 ### Gesture 
 A gesture is a finger motion like long press, flick, and multitap that can be used  in Keyman. [see](https://help.keyman.com/products/android/current-version/context/gestures)
+
+### Infrastructure
+A software development infrastructure typically consists of tools, processes, and services used to develop, test, deploy, and manage software applications. The most common components of a software development infrastructure include source control management systems, build servers, testing frameworks, and deployment pipelines.
 
 ### Input Method
 A software component that is invoked by the operating system to support text input. An input method may support a single language and a single script, or it may support many scripts and languages with a single input method as Keyman does.
