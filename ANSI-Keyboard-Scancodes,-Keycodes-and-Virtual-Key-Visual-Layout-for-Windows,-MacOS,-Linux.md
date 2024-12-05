@@ -1,4 +1,3 @@
-# ANSI Keyboard Scancodes, Keycodes and Virtual Key Visual Layout for Windows, MacOS, Linux
 
 ![image](https://github.com/user-attachments/assets/1c6a5a4b-ea0c-4182-a31f-cc8319ebdb5f)
 * _<center>Windows Scancodes and Keyman Virtual  Key Visual Layout<center>_<br><br><br>
