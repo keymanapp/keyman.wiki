@@ -289,7 +289,36 @@ class AppContext
 
 Credit to: http://mesos.apache.org/documentation/latest/doxygen-style-guide/
 
-## C++ Specfic Style Guide
+## Imports (Typescript, node.js etc)
+
+We like to do our imports in a consistent order -- grouping first by category, and then alphabetically within each category:
+
+1. Node-internal modules (`fs`, `path`, etc). Always prefix these with `node:`.
+2. 3rd party NPM modules
+3. `@keymanapp` modules
+4. Local modules
+
+You may optionally split the categories with a line break for clarity.
+
+For example:
+
+```typescript
+import * as fs from 'node:fs';
+import * as path from 'node:path';
+
+import express from 'express';
+
+import * as kmcKmn from '@keymanapp/kmc-kmn';
+
+import { MyConsole } from './console/my-console.js';
+import { Reporter } from './reporter/index.js';
+```
+
+## Delphi `uses`
+
+Use the same basic rules as for Typescript above. One line per Delphi unit reference.
+
+## C++ Specific Style Guide
 
 The "rules" in this section may not apply to other programming languages used in the keyman code base.
 
