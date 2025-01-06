@@ -5,9 +5,8 @@
 ![image](https://github.com/user-attachments/assets/f1806fb6-e090-42a6-b9e6-d7cb0a186012)
 * _<center>Linux Keycodes and Keyman Virtual  Key Visual Layout<center>_<br><br><br>
 
-![image](https://github.com/user-attachments/assets/056942e2-8092-42ad-8411-ba8c154181db)
-* _<center>  MacOS Keycodes and Keyman Virtual  Key Visual Layout<center>_<br><br><br>
-
+![image](https://github.com/user-attachments/assets/ba8c06ca-4b80-4f78-ae6c-790dd488d49c)
+* _<center>MacOS Keycodes and Keyman Virtual  Key Visual Layout<center>_<br><br><br>
 
 ![image](https://github.com/user-attachments/assets/01f62613-cd80-423e-a457-7d51f82af671)
 ![image](https://github.com/user-attachments/assets/b951f820-bfac-4112-8590-d7a1ab3e7e5f)
