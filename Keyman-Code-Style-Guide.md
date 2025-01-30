@@ -135,7 +135,7 @@ In brief:
 
 ## Source Code Documentation Syntax
 
-We follow the [Javadoc syntax](http://en.wikipedia.org/wiki/Javadoc) to mark comment blocks. These have the general form:
+We follow the [Javadoc syntax](http://en.wikipedia.org/wiki/Javadoc) to mark function, class, and similar header comment blocks. These have the general form:
 
 ```c++
 /**
@@ -162,6 +162,8 @@ Example:
  */
 std::string compress(const std::string& uncompressed);
 ```
+
+For comments inline in functions, use normal comment styling for the language (e.g. `/* ... */`, `// ...` etc).
 
 ### Doxygen Tags
 
