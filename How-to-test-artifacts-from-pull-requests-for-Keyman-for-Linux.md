@@ -43,19 +43,22 @@ You can install the packages in a terminal window with:
 cd $HOME/Downloads/keyman-binarypkgs # replace with the location of the .deb files
 sudo apt update
 sudo apt install \
-./{ibus-keyman,libkmnkbp0,keyman-system-service}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
+./{ibus-keyman,libkeymancore,keyman-system-service}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
 ./{keyman,python3-keyman-config}*$(lsb_release -s -c)*all.deb
 ```
 
-Starting with 17.0.195 the correct command sequence is:
+(Prior to 17.0.195 the correct command sequence was:
 
 ```bash
 cd $HOME/Downloads/keyman-binarypkgs # replace with the location of the .deb files
 sudo apt update
 sudo apt install \
-./{ibus-keyman,libkeymancore,keyman-system-service}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
+./{ibus-keyman,libkmnkbp0,keyman-system-service}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
 ./{keyman,python3-keyman-config}*$(lsb_release -s -c)*all.deb
 ```
+)
+
+
 
 Afterwards reboot the machine.
 
