@@ -49,6 +49,7 @@ sudo apt install \
 
 <details>
 <summary>Expand to see the correct command sequence prior to 17.0.195</summary>
+
 ```bash
 cd $HOME/Downloads/keyman-binarypkgs # replace with the location of the .deb files
 sudo apt update
@@ -56,6 +57,7 @@ sudo apt install \
 ./{ibus-keyman,libkmnkbp0,keyman-system-service}*$(lsb_release -s -c)*$(dpkg --print-architecture).deb \
 ./{keyman,python3-keyman-config}*$(lsb_release -s -c)*all.deb
 ```
+
 </details>
 
 
