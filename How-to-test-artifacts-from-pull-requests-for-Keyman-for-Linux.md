@@ -48,7 +48,7 @@ sudo apt install \
 ```
 
 <details>
-<summary>Prior to 17.0.195 the correct command sequence was:</summary>
+<summary>Expand to see the correct command sequence prior to 17.0.195</summary>
 ```bash
 cd $HOME/Downloads/keyman-binarypkgs # replace with the location of the .deb files
 sudo apt update
