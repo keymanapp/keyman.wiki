@@ -13,7 +13,7 @@
 ### Keyman for iPhone and iPad
 
 * Minimum supported version of iOS is 12.2.
-* Predictive text and on screen keyboard performance improvements (#11784, #11264, #11265)
+* Predictive text and on screen keyboard startup performance improvements (#11784, #11264, #11265)
 * Keyboard size can now be adjusted to your preference (#12571)
 
 ### Keyman for Android
@@ -22,7 +22,7 @@
 * ENTER key can now handle different actions such as: newline, Previous, Next, Submit, and Search. (#12125, #12315, #12473)
 * New menu to adjust the the number of milliseconds (300 ms to 1500 ms) required to trigger a longpress gesture (#12170, #12185)
 * Navigation arrows for back / forward actions now show correctly in right-to-left (RTL) languages (#12227)
-* Predictive text and on screen keyboard performance improvements (#11784, #11264, #11265)
+* Predictive text and on screen keyboard startup performance improvements (#11784, #11264, #11265)
 
 ### Keyman for Linux
 
