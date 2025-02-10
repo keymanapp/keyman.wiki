@@ -47,6 +47,10 @@ ENTER key can handle different actions such as: newline, Previous, Next, Submit,
 
 * Updated to Unicode 16.0 [#12393](https://github.com/keymanapp/keyman/pull/12393)
 
+* Keyman Developer now allows you to clone existing keyboard and lexical model projects, both from local file system and also from any open source online Keyman keyboard in Keyman Cloud or GitHub (#13076)
+
+* New npm module @keymanapp/langtags makes langtags.json easily accessible (#13046)
+
 ### Keyman Core
 
 
