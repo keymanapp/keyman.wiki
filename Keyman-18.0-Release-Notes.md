@@ -1,73 +1,65 @@
-In version 18.0, the Keyman team...
-
------
-
-
 ### Keyman for Windows
 
 * Minimum supported version of Windows is 10.0
-
+* Updates to Keyman are now applied before Keyman starts for the first time in a session, so Windows no longer needs to be restarted (#10041)
+* Keyman no longer adds a desktop shortcut when it is installed (#11401)
 
 ### Keyman for macOS
 
 * Minimum supported version of macOS is 10.10 Yosemite.
-
+* Improved handling of Option key and how it relates to Alt key in Keyman keyboards (#12458)
+* Removed redundant 'Always Show OSK' and 'Use Verbose console Logging' options (#13160, #12431, #12355)
 
 ### Keyman for iPhone and iPad
 
 * Minimum supported version of iOS is 12.2.
-
+* Predictive text and on screen keyboard performance improvements (#11784, #11264, #11265)
+* Keyboard size can now be adjusted to your preference (#12571)
 
 ### Keyman for Android
 
 * Minimum supported version of Android is 5.0 (requires minimum version of Chrome 57.0)
-
-
-* **FEATURE** - Enhance how the ENTER key is handled in external apps. 
-ENTER key can handle different actions such as: newline, Previous, Next, Submit, and Search. [#12125](https://github.com/keymanapp/keyman/pull/12125), [#12315](https://github.com/keymanapp/keyman/pull/12315), [#12473](https://github.com/keymanapp/keyman/issues/12743)
-
-* **FEATURE** - Add menu to adjust the the number of milliseconds (300 ms to 1500 ms) to trigger a longpress gesture [#12170](https://github.com/keymanapp/keyman/pull/12170) and [12185](https://github.com/keymanapp/keyman/pull/12185)
-
-* FIX - Navigation arrows for back / forward actions now show correctly in right-to-left (RTL) languages [#12227](https://github.com/keymanapp/keyman/pull/12227)
+* ENTER key can now handle different actions such as: newline, Previous, Next, Submit, and Search. (#12125, #12315, #12473)
+* New menu to adjust the the number of milliseconds (300 ms to 1500 ms) required to trigger a longpress gesture (#12170, #12185)
+* Navigation arrows for back / forward actions now show correctly in right-to-left (RTL) languages (#12227)
+* Predictive text and on screen keyboard performance improvements (#11784, #11264, #11265)
 
 ### Keyman for Linux
 
-* Keyman for Linux now supports Ubuntu Noble and ends support for Lunar. [#10561](https://github.com/keymanapp/keyman/pull/10561)
+* Keyman for Linux now supports Ubuntu Noble and ends support for Lunar. (#10561)
+* Support for simulation of AltGr (right Alt) with Ctrl+Alt (#11852)
 
+---
 
 ### KeymanWeb
 
 * Minimum supported version of Chrome is 53.0
+* KeymanWeb compilation target is now ES6 rather than ES5 (#10257)
+* **BREAKING:** Lexical-models with custom wordbreakers require a more strict adherence to the wordbreaker specification (#12200, lexical-models#265)
 
-* Now targets ES6 rather than ES5 [#10257](https://github.com/keymanapp/keyman/pull/10257)
+### Keyman Developer
 
-* **BREAKING** - Lexical-models with custom wordbreakers require a more strict adherence to the wordbreaker specification [#1220](https://github.com/keymanapp/keyman/issues/12200), [lexical-models#265](https://github.com/keymanapp/lexical-models/pull/265)
-
-### Developer
-
-* Updated to Unicode 16.0 [#12393](https://github.com/keymanapp/keyman/pull/12393)
-
-* Keyman Developer now allows you to clone existing keyboard and lexical model projects, both from local file system and also from any open source online Keyman keyboard in Keyman Cloud or GitHub (#13076)
-
+* Updated to Unicode 16.0 (#12393)
+* Improve automatic detection of minimum Keyman version for a keyboard during compilation (#11981, 311982, #11965, #11957)
+* Generate keyboards and lexical models from templates, with `kmc generate` (#11014)
+* Clone existing keyboard and lexical model projects, both from local file system and also from any open source online Keyman keyboard in Keyman Cloud or GitHub, with `kmc copy` and New Project dialogs (#12555, #12586, #13076)
+* Support extending existing `&displaymap` data files when adding new characters (#12622)
+* Font settings for on screen keyboards are now kept consistent with package metadata during compilation (#12949)
 * New npm module @keymanapp/langtags makes langtags.json easily accessible (#13046)
 
 ### Keyman Core
 
+* Groundwork underway for integration into Keyman for Android, Keyman for iOS, KeymanWeb
 
 ### Keyman Engine for Android
 
-* API changes for adjusting longpress delay [help.keyman.com#1500](https://github.com/keymanapp/help.keyman.com/pull/1500)
+* New API functions `setLongpressDelay()`, `getLongpressDelay()` added for adjusting longpress delay (help.keyman.com#1500, #12185)
 
 ### Keyman Engine for iOS
 
-* 
-
-### Keyman Engine for Web
-
-* 
-
+* New API functions for setting On Screen Keyboard height (TODO)
 
 ### New Localizations
 
-* Polytonic Greek added for Android and iOS ([#11877](https://github.com/keymanapp/keyman/pull/11877))
-* Arabic added for Android ([#12228](https://github.com/keymanapp/keyman/pull/12228))
+* Polytonic Greek added for Android and iOS (#11877)
+* Arabic added for Android (#12228)
