@@ -9,7 +9,9 @@
 
 * Minimum supported version of macOS is 10.10 Yosemite.
 * Improved handling of Option key and how it relates to Alt key in Keyman keyboards (#12458)
-* Removed redundant 'Always Show OSK' and 'Use Verbose console Logging' options (#13160, #12431, #12355)
+* Keyman keyboards are now stored in the preferred location, `/Library/Application Support`, instead of `/Documents` (#12106)
+* Removed 'Use Verbose console Logging' option and use Apple unified logging system instead (#12431)
+* Removed 'Always Show OSK' option and automatically remember OSK window state instead (#12355)
 
 ### Keyman for iPhone and iPad
 
@@ -27,7 +29,8 @@
 
 ### Keyman for Linux
 
-* Keyman for Linux now supports Ubuntu Noble and ends support for Lunar. (#10561)
+* Minimum supported version for Ubuntu is Ubuntu 20.04 Focal. (#10561)
+* Other supported versions of Ubuntu are 22.04 Jammy, 24.04 Noble, 24.10 Oracular
 * Support for simulation of AltGr (right Alt) with Ctrl+Alt (#11852)
 
 ---
