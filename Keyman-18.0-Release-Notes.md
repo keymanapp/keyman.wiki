@@ -7,7 +7,7 @@
 
 ### Keyman for macOS
 
-* Minimum supported version of macOS is 10.10 Yosemite.
+* Minimum supported version of macOS is 10.13 High Sierra.
 * Improved handling of Option key and how it relates to Alt key in Keyman keyboards (#12458)
 * Keyman keyboards are now stored in the preferred location, `/Library/Application Support`, instead of `/Documents` (#12106)
 * Removed 'Use Verbose console Logging' option and use Apple unified logging system instead (#12431)
@@ -15,7 +15,7 @@
 
 ### Keyman for iPhone and iPad
 
-* Minimum supported version of iOS is 12.2.
+* Minimum supported version of iOS is 13.0.
 * Predictive text and on screen keyboard startup performance improvements (#11784, #11264, #11265)
 * Keyboard size can now be adjusted to your preference (#12571)
 
