@@ -54,7 +54,7 @@ The steps to move to beta, then, are:
 Note: search, e.g. `\b14\.0\b` and exclude: `history.md,*.svg,*.dproj,package*.json,windows/src/ext/*,version.rc,manifest.xml`. This gives a reasonable list of files where version number may have crept in.
 
 12. Create a PR for `alpha`, merge it. This starts a x.y.1 alpha build for master.
-13. Manually trigger the first beta build, making sure to set fromversion and toversion parameters (e.g. "release@17.0.266-alpha" and "release@17.0.267-alpha"). Note that this may not be needed in subsequent releases, because it may be linked to the switch from `-` to `@` in release tags.
+13. Manually trigger the first beta build, making sure to set fromversion and toversion parameters (e.g. "release@17.0.266-alpha" and "release@17.0.267-beta"). Note that this may not be needed in subsequent releases, because it may be linked to the switch from `-` to `@` in release tags.
 
 ## Website updates ##
 
