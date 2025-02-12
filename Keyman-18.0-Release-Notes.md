@@ -31,6 +31,7 @@
 
 * Minimum supported version for Ubuntu is Ubuntu 20.04 Focal. (#10561)
 * Other supported versions of Ubuntu are 22.04 Jammy, 24.04 Noble, 24.10 Oracular
+* Keyman no longer requires a patched version of ibus as Keyman now uses a system service to manage keystroke order (#11535)
 * Support for simulation of AltGr (right Alt) with Ctrl+Alt (#11852)
 
 ---
@@ -50,6 +51,7 @@
 * Support extending existing `&displaymap` data files when adding new characters (#12622)
 * Font settings for on screen keyboards are now kept consistent with package metadata during compilation (#12949)
 * New npm module @keymanapp/langtags makes langtags.json easily accessible (#13046)
+* Compiler messages now have links to additional documentation (#13156)
 
 ### Keyman Core
 
