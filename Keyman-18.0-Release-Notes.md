@@ -29,8 +29,8 @@
 
 ### Keyman for Linux
 
-* Minimum supported version for Ubuntu is Ubuntu 20.04 Focal. (#10561)
-* Other supported versions of Ubuntu are 22.04 Jammy, 24.04 Noble, 24.10 Oracular
+* Minimum supported version for Ubuntu is Ubuntu 22.04 Jammy (#12003)
+* Other supported versions of Ubuntu are 24.04 Noble and 24.10 Oracular
 * Keyman no longer requires a patched version of ibus as Keyman now uses a system service to manage keystroke order (#11535)
 * Support for simulation of AltGr (right Alt) with Ctrl+Alt (#11852)
 
