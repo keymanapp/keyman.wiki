@@ -45,7 +45,7 @@
 ### Keyman Developer
 
 * Updated to Unicode 16.0 (#12393)
-* Improve automatic detection of minimum Keyman version for a keyboard during compilation (#11981, 311982, #11965, #11957)
+* Improve automatic detection of minimum Keyman version for a keyboard during compilation (#11981, #11982, #11965, #11957)
 * Generate keyboards and lexical models from templates, with `kmc generate` (#11014)
 * Clone existing keyboard and lexical model projects, both from local file system and also from any open source online Keyman keyboard in Keyman Cloud or GitHub, with `kmc copy` and New Project dialogs (#12555, #12586, #13076)
 * Support extending existing `&displaymap` data files when adding new characters (#12622)
