@@ -16,6 +16,8 @@ keyman-system-service=${KEYMAN_VERSION}-1~sil1~$(lsb_release -s -c) libkeymancor
 python3-keyman-config=${KEYMAN_VERSION}-1~sil1~$(lsb_release -s -c)
 ```
 
+For Keyman 18+, replace `libkeymancore1` with `libkeymancore2`.
+
 **Note:** to check if you have the stable ppa activated, you can use this command:
 
 ```bash
