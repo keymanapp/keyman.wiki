@@ -97,5 +97,6 @@ Documentation should be found in the following four locations:
 - [Keyman 13.0 to 14.0 Migration](https://github.com/keymanapp/keyman/wiki/Keyman-13.0-to-14.0-Migration)
 - [Keyman 15.0 New Functionality](https://github.com/keymanapp/keyman/wiki/Keyman-15.0-New-Functionality)
 - [Keyman 17.0 Release Notes](https://github.com/keymanapp/keyman/wiki/Keyman-17.0-Release-Notes)
+- [Keyman 18.0 Release Notes](https://github.com/keymanapp/keyman/wiki/Keyman-18.0-Release-Notes)
 
 * [ANSI Keyboard Scancodes, Keycodes and Virtual Key Visual Layout for Windows, MacOS, Linux](https://github.com/keymanapp/keyman/wiki/ANSI-Keyboard-Scancodes,-Keycodes-and-Virtual-Key-Visual-Layout-for-Windows,-MacOS,-Linux)
