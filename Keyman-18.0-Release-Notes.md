@@ -69,3 +69,4 @@
 
 * Polytonic Greek added for Android and iOS (#11877)
 * Arabic added for Android (#12228)
+* Vietnamese added for all platforms (#13322)
