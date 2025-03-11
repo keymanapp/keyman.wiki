@@ -38,7 +38,7 @@ Fixes: #1234
 
 * Reference issues and pull requests liberally after the first line
 
-* Commit trailers can be included in a commit message by adding a blank line, and then one or more trailer lines in the format of `Trailer-id: content`.
+* Commit trailers can be included in a commit message by adding a blank line at the end of the free-form commit message, and then one or more trailer lines in the format of `Trailer-id: content`. Commit trailers MUST be at the end of the commit message.
 
   * Include commit trailer `Fixes: #1234` to automatically link and close issue #1234 when the PR merges.
 
