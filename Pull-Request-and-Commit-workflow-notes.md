@@ -83,6 +83,7 @@ We may choose to push branches to github that we are using for temporary or test
 * Make sure that you detail what is changing in the PR and what the potential impacts are.
 * Make sure you copy out stack and error details from Sentry, because Sentry reports disappear after 90 days!
 * If you start from a commit message, remember that the pull request body should not need to be manually wrapped (i.e. you may want to unwrap it).
+* If you make any changes to the user interface, or add new user interface, please include a screenshot (before and after screenshots can be helpful too, if that is appropriate). Similarly, if user workflow changes, please explain that (and make sure you update user documentation in the PR as well).
 
 ## Pull Request Reviews
 
