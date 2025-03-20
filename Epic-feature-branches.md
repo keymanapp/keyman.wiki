@@ -9,6 +9,15 @@ The root epic feature branch, which should normally be based on `master`, should
 
 Epic feature branches are automatically protected on GitHub, and cannot be pushed to directly -- all changes will require a pull request targeting the epic branch. Do not create sub-epics.
 
+## Short notes on working with epics
+
+* Any PRs targeting the epic must be reviewed and approved before merge. 
+* It is important that work that lands in it is treated as 'finished'.
+* It is acceptable to have TODO items in PRs targeting the epic. These TODO comments must be formatted according to the epic name; see below for details
+* Before merge of the epic branch itself, all TODO items should be resolved or promoted into issues for future work, but this way we avoid clogging up the issue list, especially at early stages. (Using the TODO-EPIC-NAME pattern in source code makes it easy to find them amongst other, older, TODO comments in the source)
+* The epic branch itself will receive only cursory review before merge into master -- it is assumed that the PRs landing in it will be fit for production (apart from aforementioned TODOs).
+* Once a sprint, we generate a PR that brings the epic branch up to date with master. This is an opportunity to make sure that any changes in the epic branch do not drift too far from work on the alpha tier. See below for details.
+
 ## Marking code TODOs in epic branches
 
 Generally, we discourage usage of `// TODO` style comments in code without a corresponding tracking issue. However, during development of an epic feature, this pattern can be very useful, and adding many tracking issues is just busywork. However, to prevent the comments from disappearing into the background noise, use the epic shortname to make them easy to find:
