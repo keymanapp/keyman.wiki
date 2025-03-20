@@ -7,6 +7,8 @@ An epic feature branch can be created for a multi-sprint effort on a targeted wo
 
 The root epic feature branch, which should normally be based on `master`, should be named `epic/<shortname>`, where `shortname` is a fairly short but recognizable name, for example `epic/gestures`, `epic/ldml`. Sub-branches should use the normal conventional commits prefixes (`fix`, `feat`, etc).
 
+We will open a PR in draft for the epic and keep it open until the epic is complete. This PR is a good place to add comments relating to the ongoing work. We will pick a suitable emoji for the epic and append it to the title of the epic branch host PR. Our FH Actions will append the emoji to any PRs that target the epic.
+
 Epic feature branches are automatically protected on GitHub, and cannot be pushed to directly -- all changes will require a pull request targeting the epic branch. Do not create sub-epics.
 
 ## Short notes on working with epics
