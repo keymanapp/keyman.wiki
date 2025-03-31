@@ -62,6 +62,8 @@
 * New API functions
   * `setLongpressDelay()`, `getLongpressDelay()` added for adjusting longpress delay (help.keyman.com#1500, #12185)
   * `closeParentAppOnShowKeyboardPicker()`, `dontCloseParentAppOnShowKeyboardPicker()` added for controlling whether system keyboard picker dismisses parent app (#13373)
+  * Added new API endpoints `getPredictionsSuspended()` and `setPredictionsSuspended()` (#13546)
+
 
 ### Keyman Engine for iOS
 
