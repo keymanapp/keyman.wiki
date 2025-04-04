@@ -42,7 +42,7 @@ Either VM or physical machine will work.
 
   </details>
 
-- [ ] Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu") **(only with Keyman 17+!)**
+- [ ] Ubuntu 22.04 Jammy with Gnome Shell and Wayland ("Ubuntu")
 
   <details>
   <summary>Expand to see how to do and verify this</summary>
@@ -58,7 +58,7 @@ Either VM or physical machine will work.
     This should output `wayland`.
   </details>
 
-- [ ] Ubuntu 24.04 Noble with Gnome Shell and X11 ("Ubuntu on Xorg") **(only with Keyman 17+!)**
+- [ ] Ubuntu 24.04 Noble with Gnome Shell and X11 ("Ubuntu on Xorg")
 
   <details>
   <summary>Expand to see how to do and verify this</summary>
@@ -77,7 +77,7 @@ Either VM or physical machine will work.
 
   </details>
 
-- [ ] Ubuntu 24.04 Noble with Gnome Shell and Wayland ("Ubuntu") **(only with Keyman 17+!)**
+- [ ] Ubuntu 24.04 Noble with Gnome Shell and Wayland ("Ubuntu")
 
   <details>
   <summary>Expand to see how to do and verify this</summary>
@@ -93,8 +93,8 @@ Either VM or physical machine will work.
     This should output `wayland`.
   </details>
 
-- [ ] Ubuntu 25.04 Plucky with Gnome Shell and X11 ("Ubuntu on Xorg") **(only with Keyman 17+!)**
-- [ ] Ubuntu 25.04 Plucky with Gnome Shell and Wayland ("Ubuntu") **(only with Keyman 17+!)**
+- [ ] Ubuntu 25.04 Plucky with Gnome Shell and X11 ("Ubuntu on Xorg")
+- [ ] Ubuntu 25.04 Plucky with Gnome Shell and Wayland ("Ubuntu")
 - [ ] Wasta 22.04 with Cinnamon ("Cinnamon (Default)")
 - [ ] Wasta 24.04 with Cinnamon ("Cinnamon (Default)")
 
