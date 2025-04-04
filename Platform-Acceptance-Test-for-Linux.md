@@ -130,7 +130,7 @@ Either VM or physical machine will work.
   - From Ubuntu, start "Settings" --> "Region & Language" (in newer Ubuntu versions: "Settings" --> "Keyboard")
   - On Wasta Linux, open IBus Keyboards instead --> Input Method tab
 
-- [ ] Add the ppa (for pre-beta tests, replace `keyman-beta` with `keyman-alpha`):
+- [ ] Add the ppa (for pre-beta tests, replace `keyman-beta` with `keyman-alpha`, for stable it's just `keyman`):
 
   ```bash
   sudo add-apt-repository ppa:keymanapp/keyman-beta
