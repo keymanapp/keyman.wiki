@@ -91,12 +91,17 @@ Documentation should be found in the following four locations:
 - [Updating Desktop and Developer for Unicode Releases](https://github.com/keymanapp/keyman/wiki/Updating-Desktop-and-Developer-for-Unicode-Releases)
 - [Monitoring Keyman Community Site and Social Pages](https://github.com/keymanapp/keyman/wiki/Monitoring-Keyman-Community-Site-and-Social-Pages)
 
+## Release Notes
+
+- [Keyman 18.0 Release Notes](https://github.com/keymanapp/keyman/wiki/Keyman-18.0-Release-Notes)
+- [Keyman 17.0 Release Notes](https://github.com/keymanapp/keyman/wiki/Keyman-17.0-Release-Notes)
+- [Keyman 16.0 Release Notes](https://github.com/keymanapp/keyman/wiki/Keyman-16.0-Release-Notes)
+- [Keyman 15.0 New Functionality](https://github.com/keymanapp/keyman/wiki/Keyman-15.0-New-Functionality)
+- [Keyman 13.0 to 14.0 Migration](https://github.com/keymanapp/keyman/wiki/Keyman-13.0-to-14.0-Migration)
+
+
 ## Miscellaneous
 
 - [Keyboard bundles build on demand](https://github.com/keymanapp/keyman/wiki/Keyboard-bundles-build-on-demand)
-- [Keyman 13.0 to 14.0 Migration](https://github.com/keymanapp/keyman/wiki/Keyman-13.0-to-14.0-Migration)
-- [Keyman 15.0 New Functionality](https://github.com/keymanapp/keyman/wiki/Keyman-15.0-New-Functionality)
-- [Keyman 17.0 Release Notes](https://github.com/keymanapp/keyman/wiki/Keyman-17.0-Release-Notes)
-- [Keyman 18.0 Release Notes](https://github.com/keymanapp/keyman/wiki/Keyman-18.0-Release-Notes)
 
 * [ANSI Keyboard Scancodes, Keycodes and Virtual Key Visual Layout for Windows, MacOS, Linux](https://github.com/keymanapp/keyman/wiki/ANSI-Keyboard-Scancodes,-Keycodes-and-Virtual-Key-Visual-Layout-for-Windows,-MacOS,-Linux)
