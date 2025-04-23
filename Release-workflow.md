@@ -70,7 +70,7 @@ Note: this should never be done with PRs in beta that have not been merged.
 4. ````
    git switch -c stable-16.0 beta
    echo stable > TIER.md
-   git commit -m "chore: stable-16.0"
+   git commit -am "chore: stable-16.0"
    git push -u origin stable-16.0
 
    ````
