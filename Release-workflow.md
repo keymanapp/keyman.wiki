@@ -82,6 +82,7 @@ Note: this should never be done with PRs in beta that have not been merged.
 9. Once all builds have finished successfully, and you are ready to publicise, remove embargo.txt from downloads.keyman.com again
 10. Make a final beta->master merge PR
 11. Delete `beta` branch
+12. on shared-sites, update _common/KeymanVersions.php, publish a new release and open a PR on all dependent websites (e.g. keyman.com, etc) to consume the new release.
 
 # Windows Keyman API versions
 
