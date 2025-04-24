@@ -83,6 +83,7 @@ Note: this should never be done with PRs in beta that have not been merged.
 10. Make a final beta->master merge PR
 11. Delete `beta` branch
 12. on shared-sites, update _common/KeymanVersions.php, publish a new release and open a PR on all dependent websites (e.g. keyman.com, etc) to consume the new release.
+13. On help.keyman.com, add new current-version/latest-version references, like in https://github.com/keymanapp/help.keyman.com/pull/2017
 
 # Windows Keyman API versions
 
