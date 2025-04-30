@@ -172,9 +172,10 @@ instructions
 ## Retesting
 
 To request that any or all tests be re-run (e.g. you pushed a new commit that
-impacts the test), you can add a control command which the bot will process:
+impacts the test), you can add a control command which the bot will process either of these lines:
 
 ```markdown
+Test-bot: retest [SUITE_ID] [GROUP_ID] [all|TEST_ID...] [, [SUITE_ID] [GROUP_ID] [all|TEST_ID...]]
 @keymanapp-test-bot retest [SUITE_ID] [GROUP_ID] [all|TEST_ID...] [, [SUITE_ID] [GROUP_ID] [all|TEST_ID...]]
 ```
 
@@ -197,9 +198,10 @@ mark all tests within that suite or group for retesting.
 ## Skipping user tests
 
 If a pull request does not require user testing, then make a control command to
-the bot:
+the bot (either of these lines):
 
 ```markdown
+Test-bot: skip
 @keymanapp-test-bot skip
 ```
 
