@@ -22,6 +22,8 @@ One reason for this is that keyboards and models are distributed to users, and u
 
 We cannot assume an evergreen software world for Keyman, where everything is always updated.
 
+Exception: if the compiler has a bug resulting in incorrect behaviour in an earlier version, then a correction to the compiler is okay. This is a bit fuzzy because keyboard authors may try and work around the bug, but we'll do our best to respect the intention of the rules.
+
 ### 3. Compiler backward compatibility: A new version of the compiler MUST be able to compile a keyboard, model or package that targets an earlier version of Keyman.
 
 The Keyman keyboard language `store(&version)` version targeting statement is designed to help backward compatibility. It allows developers to target a specific version of the Keyman Engine and avoid using new functionality that won't work on that version. It directs the compiler to produce a keyboard/package that will work in that earlier version.
