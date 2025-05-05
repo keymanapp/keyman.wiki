@@ -3,7 +3,14 @@
 An epic feature branch can be created for a multi-sprint effort on a targeted work item.
 
 > [!WARNING]
-> An epic feature branch should not be created without the approval of team lead / product manager.
+> An epic feature branch should not be created without the approval of team lead / project manager.
+
+Before creating the epic feature branch, a design phase should be completed. The design phase includes:
+1. a design document (Google Docs)
+2. one or more design discussions (e.g. Monday sprint design meeting) to iterate on the design document
+3. eventually a spec issue, which includes tracking sub-issues and checklists etc, and supercedes the design document (which may get messy over time). This spec should be edited in the development process to match the final outcome of the epic, as far as possible.
+
+All of this should really take place before crafting any code (prototype and exploration aside).
 
 The root epic feature branch, which should normally be based on `master`, should be named `epic/<shortname>`, where `shortname` is a fairly short but recognizable name, for example `epic/gestures`, `epic/ldml`. Sub-branches should use the normal conventional commits prefixes (`fix`, `feat`, etc).
 
