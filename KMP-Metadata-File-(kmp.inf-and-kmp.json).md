@@ -1,8 +1,8 @@
 `kmp.inf` is based on the [INI format](https://en.wikipedia.org/wiki/INI_file).
 
-NOTE: Replaced by https://help.keyman.com/developer/11.0/reference/file-types/metadata
+NOTE: Replaced in Keyman 10.0 with `kmp.json`, see https://help.keyman.com/developer/11.0/reference/file-types/metadata. `kmp.json` is a parallel format but in a more easily parseable JSON format. ([Schema](https://api.keyman.com/schemas/package.json))
 
-`kmp.json` is a parallel format but in a more easily parseable JSON format. ([Schema](https://api.keyman.com/schemas/package.json))
+There are two versions of `kmp.inf` -- a 5.0 format, and 6.0+ format. Version 6.0 is documented below. For version 5.0, see the [implementation](https://github.com/keymanapp/keyman/blob/8cbebf7ade3898412aa2c3bc861992eba67200e2/common/windows/delphi/packages/kmpinffile.pas) in Keyman for Windows.
 
 # Fields
 ## [Package]
