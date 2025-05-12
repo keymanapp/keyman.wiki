@@ -93,6 +93,7 @@ Documentation should be found in the following four locations:
 
 ## Release Notes
 
+- [Keyman 19.0 Release Notes](https://github.com/keymanapp/keyman/wiki/Keyman-19.0-Release-Notes)
 - [Keyman 18.0 Release Notes](https://github.com/keymanapp/keyman/wiki/Keyman-18.0-Release-Notes)
 - [Keyman 17.0 Release Notes](https://github.com/keymanapp/keyman/wiki/Keyman-17.0-Release-Notes)
 - [Keyman 16.0 Release Notes](https://github.com/keymanapp/keyman/wiki/Keyman-16.0-Release-Notes)
