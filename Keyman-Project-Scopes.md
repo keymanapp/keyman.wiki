@@ -1,3 +1,6 @@
+> [!WARNING]
+> This information needs updating; see [/resources/scopes/scopes.json](https://github.com/keymanapp/keyman/tree/master/resources/scopes/scopes.json) for current scopes
+
 # The Keyman Project: Scopes #
 
 The Keyman project is quite large. At last count, there were over 1800 different project files covering a wide variety of programming languages and platforms. This needs careful management! We try and use names carefully in a number of places to group files logically.
