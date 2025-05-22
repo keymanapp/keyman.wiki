@@ -1,6 +1,12 @@
-# Commit messages
+# Commit and Pull Request messages
 
-* We use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages and PR titles, for example:
+Most of this information applies equally to commit messages and pull requests.
+
+* Messages are broken into title and body. In pull requests, title and body are separate fields, but in a commit message the title is just the first line followed by a blank line and then the body is the remainder of the message (including commit trailers, see below).
+
+## Title
+
+* We use [Conventional Commits](https://www.conventionalcommits.org/) for titles, for example:
 
 ```
 fix(windows): re-attach the widget plug which had fallen out
@@ -11,24 +17,23 @@ stay in more firmly.
 Fixes: #1234
 ```
 
-## Commit 
-
 * We use the following commit types:
-  * `fix:` addresses a bug in the codebase. Should almost always have a corresponding issue. GitHub label **fix** should be applied.
-  * `feat:` adds a new feature to the codebase. GitHub label **feat** should be applied.
-  * `change:` makes a modification that is neither a bug fix nor a feature. Corresponds to GitHub label **chore**. You may find `docs:`, `style:`, or `refactor:` are a better fit.
-  * `chore:` makes a change to infrastructure which doesn't fit the above categories. (GH label **chore**).
-  * `docs:` changes documentation only. Use GitHub label **chore**.
-  * `style:` is a format-only change. No change to code behaviour! Use GitHub label **chore**.
-  * `refactor:` applies for any small or large refactoring of the codebase, renaming variables, restructuring code. Use GitHub label **chore**.
-  * `test:` applies for unit test changes. Use GitHub label **test**.
-  * `auto:` for automatically-created PRs, such as version increments. Use GitHub label **auto**
+  * `fix:` addresses a bug in the codebase. Should almost always have a corresponding `bug` issue. 
+  * `feat:` adds a new feature to the codebase.
+  * `change:` makes a modification that is neither a bug fix nor a feature. You may find `docs:`, `style:`, `maint:`, or `refactor:` are a better fit.
+  * `chore:` makes a change to code (not infrastructure/CI) which doesn't fit the above categories. 
+  * `maint:` makes a change to infrastructure and CI.
+  * `docs:` changes documentation only. 
+  * `style:` is a format-only change. No change to code behaviour! 
+  * `refactor:` applies for any small or large refactoring of the codebase, renaming variables, restructuring code. 
+  * `test:` applies for unit test changes. 
+  * `auto:` for automatically-created PRs, such as version increments. 
 
 * The master source for commit types is in /resources/scopes/commit-types.json.
 
-* If appropriate, include one [scope](https://github.com/keymanapp/keyman/wiki/Keyman-Project-Scopes) in your commit message.
+* If appropriate, include one [scope](https://github.com/keymanapp/keyman/wiki/Keyman-Project-Scopes) in your title.
 
-* If your commit crosses multiple scopes, consider breaking it into multiple commits. This helps reviewers!
+* If your commit/PR crosses multiple scopes, consider breaking it into multiple commits/PRs. This helps reviewers!
 
 * Use the present tense ("add feature" not "added feature")
 
@@ -36,19 +41,39 @@ Fixes: #1234
 
 * First letter of title should be lower case ("fix(android): check arguments ..." not "fix(android): Check arguments")
 
+## Body
+
 * Reference issues and pull requests liberally after the first line
 
-* Commit trailers can be included in a commit message by adding a blank line at the end of the free-form commit message, and then one or more trailer lines in the format of `Trailer-id: content`. Commit trailers MUST be at the end of the commit message.
+* Explain why you are making the change.
 
-  * Include commit trailer `Fixes: #1234` to automatically link and close issue #1234 when the PR merges.
+* Make sure that you detail what is changing in the PR and what the potential impacts are.
 
-  * Include commit trailer `Fixes: KEYMAN-MODULE-XYZ` to automatically close Sentry issue KEYMAN-MODULE-XYZ when the commit reaches GitHub.
+See also Pull Request Body below for more.
 
-  * Include commit trailer `Cherry-pick-of: #2468` for a commit that is part of a PR cherry-picked to another release.
+## Commit trailers
 
-  * Include commit trailer `Co-authored-by: Name <email@example.com>` if someone else worked with you on the commit.
+* Commit trailers are used in both commit messages and pull request bodies to add metadata in a consistent way.
 
-* Try and make your first line 100 chars or less, and wrap subsequent lines at 72 chars. This may be difficult to achieve so don't stress too much!
+* Commit trailers can be included by adding a blank line at the end of the free-form commit message, and then one or more trailer lines in the format of `Trailer-id: content`.
+
+* Commit trailers MUST be at the end of the commit message; in a PR body, they should appear immediately before the "User Testing" section.
+
+### Common commit trailers
+
+* `Fixes: #1234` will automatically link and close issue #1234 when a PR merges.
+
+* `Fixes: KEYMAN-MODULE-XYZ` will automatically close Sentry issue KEYMAN-MODULE-XYZ when the commit reaches GitHub.
+
+* `Cherry-pick-of: #2468` should be used for a commit/PR that is cherry-picked to another (usually stable) release.
+
+* `Co-authored-by: Name <email@example.com>` should be used someone else worked with you on the commit/PR.
+
+* `Relates-to: #1234` can be used to link a related PR or issue, without closing it.
+
+## Tips for commits only
+
+* Try and make your title 100 chars or less, and wrap subsequent lines at 72 chars. This may be difficult to achieve so don't stress too much!
 
 * Tip: If you use VS Code as your default editor for Git for Windows (an option at install time), then it will turns your text red when it overflows and shows a 72 character margin in the commit message editor.
 
@@ -66,7 +91,7 @@ For cherry-picked branches we should add the `cherry-pick/` component. If the br
 
 We may choose to push branches to github that we are using for temporary or testing purposes only. For these branches, start the branch name with `temp/` so that it is clear that it in not a stale branch that needs attention (suggest that these branches will be deleted after 3 months).
 
-# Pull Requests
+# More on Pull Requests
 
 ## Workflow - draft and work-in-progress pull requests
 
@@ -78,7 +103,7 @@ We may choose to push branches to github that we are using for temporary or test
 
 ## Pull Request body
 
-* Include "Fixes: #1234" in the body of the initial PR comment to make it more visible to reviewers.
+* Include commit trailers in the body of the initial PR comment, immediately before the 'User Testing' section.
 * Explain why you are making the change.
 * Make sure that you detail what is changing in the PR and what the potential impacts are.
 * Make sure you copy out stack and error details from Sentry, because Sentry reports disappear after 90 days!
@@ -135,17 +160,22 @@ flowchart TD
 
 ## Labels
 
+Tip: Most labels should be applied automatically.
+
 * Make sure your pull request labels correspond to the commits included. We have scoping labels for each platform, a few sub-scopes, and type labels `bug`, `feat`, and `chore`.
 * If your PR is a cherry pick of another PR to another branch (e.g. from `master` to `stable-12.0`), include `cherry-pick`.
 * For PRs that target a stable release, include `stable`.
 
 ## Milestone
 
+Tip: Milestone on PRs should be applied automatically.
+
 * You should almost always tag with the current sprint. In rare cases, you might tag a PR with `future`. Don't tag a PR with subsequent sprint tags -- they will be rolled over to the next sprint automatically anyway.
 
 ## Merging PRs
 
 * Currently, we use merge commits.
+* We are experimenting with squash commits on shared-sites repository.
 
 # Creating Issues
 
