@@ -132,9 +132,6 @@ This is the master list of scopes. It should match `/resources/scopes/scopes.jso
 			types			@keymanapp/models-types
 			templates		@keymanapp/models-templates
 			wordbreakers		@keymanapp/models-wordbreakers
-
-		resources
-			* may include things like shared testing resources (keyboards) used by tests across various platforms
 		ci
 
 	oem
@@ -142,6 +139,9 @@ This is the master list of scopes. It should match `/resources/scopes/scopes.jso
 			android
 			ios
 			windows
+
+	resources
+		* may include things like shared testing resources (keyboards) used by tests across various platforms
 
 ## Project-level scopes ##
 Projects should have namespaces defined according to the scope tree above. The particulars may vary according to the programming language in use but the names should match.
