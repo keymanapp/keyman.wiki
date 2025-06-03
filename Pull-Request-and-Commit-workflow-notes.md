@@ -177,11 +177,13 @@ Tip: Milestone on PRs should be applied automatically.
 * Currently, we use merge commits.
 * We are experimenting with squash commits on shared-sites repository.
 
-# Creating Issues
+# Issues
+
+## Creating Issues
 
 When creating a new issue, there are two templates to choose from, as well as the option to start with a blank issue. The templates, bug or feature, are helpful in ensuring that all the necessary information for the issue is included. 
 
-## Issue Title
+### Issue Title
 
 When creating an issue title, adhere to the following guidelines:
 
@@ -198,9 +200,15 @@ Focus on the following for the title:
 
 **Limit Unnecessary Details:** For example, do not include the operating system (OS) in the title when the `scope` already identifies it. The Keyman version number will be included in the detailed description and does not need to be in the title.
 
-## Issue Project ##
+### Issue Project
 
 We now add issues to the `Keyman` project automatically (on the main keyman repo at least) and we try to fill in the `Complexity` and `Priority` fields. Don't stress too much on the detail here, just fill in your best guesses, and update as estimations become clearer.
+
+## Reopening issues
+
+Once an issue has a corresponding pull request that closes it, and a release (alpha, beta, or stable) has been published that includes the fix, the issue should not be re-opened, rather a new issue should be opened if the bug is not fully resolved. This is important for tracking purposes, and helps to avoid the confusion of figuring out "when was this bug actually fixed?" Make sure to link the two issues.
+
+Only re-open an issue if it was closed in error outside of these circumstances -- for example if a PR is merged that linked the wrong issue as fixed (and of course fixup the PR content as far as possible as well, and add a note to clarify).
 
 # Emoji
 
