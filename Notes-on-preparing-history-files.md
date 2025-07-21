@@ -10,6 +10,12 @@ and management/release-report.php (which is currently private but hope to add to
 
 ### Generating release notes for an upcoming version
 
+```bash
+cd ./resources/build/version
+./build.sh
+cd ../../../
+```
+
 The command to get a list of changes is
 ```
 node ./resources/build/version/ report-history -b stable-17.0 -t $GITHUB_TOKEN
