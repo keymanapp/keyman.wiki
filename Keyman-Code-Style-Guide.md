@@ -299,6 +299,7 @@ We like to do our imports in a consistent order -- grouping first by category, a
 2. 3rd party NPM modules
 3. `@keymanapp` modules
 4. Local modules
+5. Aliases
 
 You may optionally split the categories with a line break for clarity.
 
@@ -314,7 +315,11 @@ import * as kmcKmn from '@keymanapp/kmc-kmn';
 
 import { MyConsole } from './console/my-console.js';
 import { Reporter } from './reporter/index.js';
+
+import Suggestion = Reporter.Suggestion;
 ```
+
+Note: use aliases (renaming of imports) very sparingly -- renames make it much harder to trace usage through files.
 
 ## Delphi `uses`
 
