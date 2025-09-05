@@ -40,6 +40,7 @@ Some shortcuts to pages in this wiki:
 - [Platform Acceptance Test for iOS](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-iOS)
 - [Platform Acceptance Test for Linux](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Linux)
 - [Platform Acceptance Test for Mac](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Mac)
+- [Platform Acceptance Test for Predictive-Text](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Predictive-Text)
 - [Platform Acceptance Test for Web](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Web)
 - [Platform Acceptance Test for Windows](https://github.com/keymanapp/keyman/wiki/Platform-Acceptance-Test-for-Windows)
 
