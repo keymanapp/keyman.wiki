@@ -12,11 +12,13 @@ Remember that Keyman predictive text is run under KeymanWeb as embedded into the
 
 # User Testing
 
-SUITE_PREDICTION: predictive-text tests
+**SUITE_PREDICTION**: predictive-text tests
 
-GROUP_ANDROID:  Run the tests via Keyman for Android.  Use the keyboard in-app.
-GROUP_IOS:  Run the tests via Keyman for iPhone and iPad.  Use the keyboard in-app.
-GROUP_WEB:  Run the tests via Chrome remote-device emulation on the Web test page "Prediction - robust testing".
+- **GROUP_ANDROID**:  Run the tests via Keyman for Android.  Use the keyboard in-app.
+- **GROUP_IOS**:  Run the tests via Keyman for iPhone and iPad.  Use the keyboard in-app.
+- **GROUP_WEB**:  Run the tests via Chrome remote-device emulation on the Web test page "Prediction - robust testing".
+
+----
 
 **TEST_PRED_CHAIN_APPLY**:  Apply numerous suggestions in sequence and verify that they apply properly.
 
