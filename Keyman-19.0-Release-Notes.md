@@ -21,7 +21,8 @@
 ### Keyman for Linux
 
 * Minimum supported version for Ubuntu is Ubuntu 22.04 Jammy (#12003)
-* 
+* `onboard-keyman` package no longer gets installed automatically when installing `keyman`. The reason is that it doesn't work properly with Wayland.
+  It's still possible to install it manually in your package manager, or in a terminal window with `sudo apt install onboard-keyman`.
 
 ---
 
