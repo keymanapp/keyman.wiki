@@ -3,6 +3,7 @@ Delphi apps in Keyman for Windows can be profiled with [Intel VTune](https://www
 1. Configure your project linker options to output a Detailed map file.
 1. Compile the project.
 1. Execute map2pdb <map-filename> -bind
+1. Make sure you copy both .pdb and .exe/dll if you need to put them in Progra mFiles etc
 1. Profile the application with VTune (or whatever)
 
 See also https://en.delphipraxis.net/topic/4853-map2pdb-profiling-with-vtune/
