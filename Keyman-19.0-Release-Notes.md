@@ -15,7 +15,7 @@
 
 ### Keyman for Android
 
-* Minimum supported version of Android is 5.0 (requires minimum version of Chrome 57.0)
+* Minimum supported version of Android is 5.0 (requires minimum version of Chrome 95.0)
 * 
 
 ### Keyman for Linux
@@ -29,7 +29,7 @@
 
 ### KeymanWeb
 
-* Minimum supported version of Chrome is 53.0
+* Minimum supported version of Chrome is 95.0
 * 
 
 ### Keyman Developer
