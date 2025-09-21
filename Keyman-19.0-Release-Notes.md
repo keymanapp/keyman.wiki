@@ -34,7 +34,6 @@
 
 ### Keyman Developer
 
-* Updated to Unicode 16.0 (#12393)
 * Updated to Unicode 17.0 (#14728)
 * Compiler is now more restrictive on allowed group names, store names, and deadkey names (#14746)
 
