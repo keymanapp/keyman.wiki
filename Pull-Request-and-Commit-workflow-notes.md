@@ -198,7 +198,7 @@ Focus on the following for the title:
 
 **Avoid Generic Terms:** Instead of using generic phrases like "not working", "not functioning," or "not predictable", provide specific details about what is not working or functioning.
 
-**Limit Unnecessary Details:** For example, do not include the operating system (OS) in the title when the `scope` already identifies it. The Keyman version number will be included in the detailed description and does not need to be in the title.
+**Limit Unnecessary Details:** For example, do not include the operating system (OS) in the title when the `scope` already identifies it. The Keyman version number will be included in the detailed description and does not need to be in the title, unless the issue is describing a regression.
 
 ### Issue Project
 
