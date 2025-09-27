@@ -219,3 +219,8 @@ Emoji are used mainly for visual reminders for humans. On [status.keyman.com](ht
 * 🐡 is used by status.keyman.com for KeymanWeb PRs to indicate that the PR increases the artifact size significantly (so we should be verifying it before merge) 
 
 Other emoji are mostly used for short-lived projects or long-lived epics, and you can pick any emoji that you like for those.
+
+# Changes to non-repo-based infrastructure
+
+* All changes to build agents should be documented at https://docs.google.com/document/d/1GDLzzfZP7Z1IIjOCXRgrxLEpAxDyj0jm36FHssUbROk/edit?tab=t.0
+* For tracking and sanity, TeamCity build configuration changes should be made only by the TeamCity maintenance team: @ermshiprete, @mcdurdin, or @darcywong00. Please ask one of these TC maintenance team members to make updates. All changes should be reviewed by another TC maintenance team member.
