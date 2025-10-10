@@ -4,6 +4,13 @@ Most of this information applies equally to commit messages and pull requests.
 
 * Messages are broken into title and body. In pull requests, title and body are separate fields, but in a commit message the title is just the first line followed by a blank line and then the body is the remainder of the message (including commit trailers, see below).
 
+## Example Pull Requests
+
+The following pull requests may provide helpful examples of what we are aiming for in terms of documentation and content:
+
+* [#14909](https://github.com/keymanapp/keyman/pull/14909)
+* [#14814](https://github.com/keymanapp/keyman/pull/14814)
+
 ## Title
 
 * We use [Conventional Commits](https://www.conventionalcommits.org/) for titles, for example:
