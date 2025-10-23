@@ -83,7 +83,7 @@ Documentation should be found in the following four locations:
 - [Test Installed desktop Keyboards with Keyman Developer Test Page -including TSF](https://github.com/keymanapp/keyman/wiki/Analyse-Unicode-Output-of-Installed-Desktop-Keyboards)
 - [Keyman for Windows architecture FAQs](https://github.com/keymanapp/keyman/wiki/Keyman-Windows-FAQs)
 - [Keyman keyboard with"application" mangles output(cluster deletion)](https://github.com/keymanapp/keyman/wiki/Backspace-and-cluster-deletion)
-- [Firefox logging and bicection ](https://github.com/keymanapp/keyman/wiki/Firefox-logging-and-bicection) 
+- Capture Firefox log and Mozilla bicection](https://github.com/keymanapp/keyman/wiki/Capture-Firefox-log-and-Mozilla-bicection) 
 
 ### Workflow
 
