@@ -1,7 +1,7 @@
 This is just some brief in structions I was given when interacting with the mozilla team. Far more indepth info can be found in their documentation but I thougt I would record the insturctions I recieved as the where helpful.
 
 Firefox logging and bicection
-Ross: Could you bisect the regression point with [mozregression](https://mozilla.github.io/mozregression/install.html)? That won't use your profile directly unless you choose such option in the UI so that you can do it without dataloss.
+You can bisect the regression point with [mozregression](https://mozilla.github.io/mozregression/install.html)? That won't use your profile directly unless you choose such option in the UI so that you can do it without dataloss.
 
 
 # Firefox to log keyboard event handling
