@@ -84,6 +84,7 @@ Documentation should be found in the following four locations:
 - [Keyman for Windows architecture FAQs](https://github.com/keymanapp/keyman/wiki/Keyman-Windows-FAQs)
 - [Keyman keyboard with"application" mangles output(cluster deletion)](https://github.com/keymanapp/keyman/wiki/Backspace-and-cluster-deletion)
 - [Capture Firefox log and Mozilla bicection](https://github.com/keymanapp/keyman/wiki/Capture-Firefox-log-and-Mozilla-bicection) 
+- [Coding with Cpp: Linker complains about missing global variable](https://github.com/keymanapp/keyman/wiki/Coding-with-Cpp:-Linker-complains-about-missing-global-variable)
 
 ### Workflow
 
