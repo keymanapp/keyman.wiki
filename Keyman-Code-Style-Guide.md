@@ -30,11 +30,12 @@ Style guides can end up becoming a stupid PR comment fight and we are not intere
 
 * [May 2024 Devdocs Presentation](https://docs.google.com/presentation/d/1c3yrN750MdmvjHbGPjxnKiJukxHCdsyk58WWAA_9gEg/edit)
 
-### Content
+## Contents
 
 - [File header](#File-header)
 - [Code Format](#Code-Format)
 - [Source Code Documentation Syntax](#Source-Code-Documentation-Syntax)
+- [Code Maintainability](#Code-maintainability)
 
 ## File header
 
@@ -417,3 +418,10 @@ For example
 #endif
 ```
 
+## Code maintainability
+
+> Design choices (code structure, algorithms, etc) should be driven not only by execution speed and memory use (although these can be crucial considerations, especially in some circumstances), but also by aiding the comprehensibility of the code, and the ease of refactoring and maintenance (both bug fixing and the addition of new features), especially by someone other than the original developer.
+> 
+> As well as establishing the correctness of code and supporting potential refactoring, detailed and comprehensive unit testing is useful for aiding the understanding of the source code by readers other than the original developer (plus the original developer any time after six months or so).
+
+-- @markcsinclair
