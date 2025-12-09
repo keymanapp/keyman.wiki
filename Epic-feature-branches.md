@@ -15,10 +15,10 @@ All of this should really take place before crafting any code (prototype and exp
 The root epic feature branch, which should normally be based on `master`, should be named `epic/<shortname>`, where `shortname` is a fairly short but recognizable name, for example `epic/gestures`, `epic/ldml`. Sub-branches should use the normal conventional commits prefixes (`fix`, `feat`, etc).
 
 Steps to create the epic branch and draft PR.
-1.Create a branch with the `epic/` prefix and a short name that matches the project name, e.g. `epic/mac-config`
-2.Create a sub-branch from the epic branch that makes a small change (such as updating README.md) so that there is a detectable difference.
-3.Create a pull request to merge the sub-branch into the epic branch. Once approved, merge this PR.
-4.Create a *draft* pull request to merge the epic branch into master. Pick a suitable emoji for the epic and append it to the title. Our FH Actions will append the emoji to any PRs that target the epic.
+1. Create a branch with the `epic/` prefix and a short name that matches the project name, e.g. `epic/mac-config`
+2. Create a sub-branch from the epic branch that makes a small change (such as updating README.md) so that there is a detectable difference.
+3. Create a pull request to merge the sub-branch into the epic branch. Once approved, merge this PR.
+4. Create a **draft** pull request to merge the epic branch into master. Pick a suitable emoji for the epic and append it to the title. Our FH Actions will append the emoji to any PRs that target the epic.
 Note steps 2-3 above are required so that there is a diff between the epic branch and master.
 
 This draft PR will remain open until the epic is complete. This PR is a good place to add comments relating to the ongoing work.  
