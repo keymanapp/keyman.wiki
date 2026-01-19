@@ -46,7 +46,7 @@ Classes can have static and instance functions. The pattern is similar; don't fo
   }
 
   /** @internal */
-  public unitTestEndPoints = {
+  public unitTestEndpoints = {
     getCloudSourceProject: this.getCloudSourceProject.bind(this),
   };
 ```
