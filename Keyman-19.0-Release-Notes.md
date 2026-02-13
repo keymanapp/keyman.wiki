@@ -16,13 +16,13 @@
 ### Keyman for Android
 
 * Minimum supported version of Android is 5.0 (requires minimum version of Chrome 95.0)
-* 
+* Use current display language for keyboard search ([#15510](https://github.com/keymanapp/keyman/pull/15510))
 
 ### Keyman for Linux
 
-* Minimum supported version for Ubuntu is Ubuntu 22.04 Jammy (#12003)
+* Minimum supported version for Ubuntu is Ubuntu 22.04 Jammy ([#12003](https://github.com/keymanapp/keyman/pull/12003))
 * `onboard-keyman` package no longer gets installed automatically when installing `keyman`. The reason is that it doesn't work properly with Wayland
-  and is not available in the official Debian/Ubuntu repos (#14769).
+  and is not available in the official Debian/Ubuntu repos ([#14769](https://github.com/keymanapp/keyman/issues/14769)).
   It is still possible to install it manually in your package manager, or in a terminal window with `sudo apt install onboard-keyman`.
 
 ---
@@ -34,8 +34,8 @@
 
 ### Keyman Developer
 
-* Updated to Unicode 17.0 (#14728)
-* Compiler is now more restrictive on allowed group names, store names, and deadkey names (#14746)
+* Updated to Unicode 17.0 ([#14728](https://github.com/keymanapp/keyman/pull/14728))
+* Compiler is now more restrictive on allowed group names, store names, and deadkey names ([#14746](https://github.com/keymanapp/keyman/pull/14746))
 
 ### Keyman Core
 
