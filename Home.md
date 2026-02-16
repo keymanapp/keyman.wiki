@@ -78,7 +78,7 @@ Documentation should be found in the following four locations:
 
 - [Crowdin CLI](https://github.com/keymanapp/keyman/wiki/Crowdin-CLI)
 - [Making sense of the Windows Layout Registration](https://github.com/keymanapp/keyman/wiki/Making-sense-of-the-Windows-Layout-Registration)
-- [Keyman Keyboard Installation on Windows](https://github.com/keymanapp/keyman/wiki/Windows-Keyboard-Installation) 
+- [Keyman Keyboard Installation on Windows](https://github.com/keymanapp/keyman/wiki/Keyman-Keyboard-Installation-on-Windows) 
 - [kmtip and keyman32 interactions](https://github.com/keymanapp/keyman/wiki/note(windows):-kmtip-and-keyman32-interactions)
 - [Delphi Debugging kmshell](https://github.com/keymanapp/keyman/wiki/Delphi-Debugging-Notes)
 - [Test Installed desktop Keyboards with Keyman Developer Test Page -including TSF](https://github.com/keymanapp/keyman/wiki/Analyse-Unicode-Output-of-Installed-Desktop-Keyboards)
