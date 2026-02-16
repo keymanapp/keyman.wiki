@@ -1,7 +1,7 @@
 ### Keyman for Windows
 
 * Minimum supported version of Windows is 10.0
-* 
+* Keyman now supports Windows on Arm devices (e.g. Snapdragon X laptops) ([#14621](https://github.com/keymanapp/keyman/pull/14621))
 
 ### Keyman for macOS
 
@@ -16,7 +16,7 @@
 ### Keyman for Android
 
 * Minimum supported version of Android is 5.0 (requires minimum version of Chrome 95.0)
-* Use current display language for keyboard search ([#15510](https://github.com/keymanapp/keyman/pull/15510))
+* Keyboard search is now localized for several languages ([#15510](https://github.com/keymanapp/keyman/pull/15510))
 
 ### Keyman for Linux
 
@@ -39,7 +39,7 @@
 
 ### Keyman Core
 
-* 
+* Removed deprecated `folder_path` field from `km_core_keyboard_attrs` struct ([#15471](https://github.com/keymanapp/keyman/pull/15471))
 
 ### Keyman Engine for Android
 
