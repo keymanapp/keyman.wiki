@@ -1,3 +1,5 @@
+See Also : [Keyman Keyboard Installation on Windows](https://github.com/keymanapp/keyman/wiki/Keyman-Keyboard-Installation-on-Windows)
+
 # Making sense of the Windows TIP registration
 
 Windows has a variety of input method registration functions. They use a bewildering variety of terminology, no doubt coming from multiple teams over many years, terms such as "Activate", "Enable", "Load", "Add", "Install" and "Register", and it is not clear what each of these terms means. This document will attempt to capture the exact registry changes that each of these functions make in Windows 10, as well as the changes made to the current session.
@@ -130,3 +132,5 @@ HKCU\Keyboard Layout
 [`LoadKeyboardLayout`]: https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-loadkeyboardlayouta
 [`Set-WinUserLanguageList`]: https://docs.microsoft.com/en-us/powershell/module/international/set-winuserlanguagelist?view=win10-ps
 [transient `LANGID`s]: https://docs.microsoft.com/en-us/globalization/locale/locale-names
+
+See Also : [Keyman Keyboard Installation on Windows](https://github.com/keymanapp/keyman/wiki/Keyman-Keyboard-Installation-on-Windows)
