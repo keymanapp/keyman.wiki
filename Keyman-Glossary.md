@@ -60,9 +60,9 @@ See more [file types here]( https://help.keyman.com/developer/current-version/re
 ### Caps Lock
 A key on computer keyboards that causes all letters of bicameral scripts (e.g. Latin) to be generated in capital letters. 
 
-Letters of non-letter characters  and non-bicameral scripts (e.g.  Arabic, Hebrew, Hindi) generate **unshifted** output
+Letters of non-letter characters and non-bicameral scripts (e.g.  Arabic, Hebrew, Hindi) generate **unshifted** output.
 
-See also [Shift Lock](#Shift-Lock).
+See also [Shift Lock](#Shift-Lock) where non-letter characters and non-bicameral scripts generate shifted output.
 
 ### Chirality 
 Chirality in general means that an object is not identical to its mirror image. In Keyman context chirality means that data from one key on a keyboard is different from its mirrored key’s data. For example the left control key might behave differently than the right control key.
@@ -206,7 +206,7 @@ A key on some computer keyboards that causes all letters of bicameral scripts (e
 
 Letters of non-letter characters and non-bicameral scripts (e.g. Arabic, Hebrew, Hindi) generate **shifted** output 
 
-See also [Caps Lock](#Caps-Lock).
+See also [Caps Lock](#Caps-Lock) where non-letter characters and non-bicameral scripts generate unshifted output.
 
 ### Text Store
 The entire text of the document, where the [Context](#context) is just the segment preceding the insertion point.
