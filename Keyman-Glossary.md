@@ -55,7 +55,7 @@ See https://help.keyman.com/developer/current-version/reference/file-types/tsv
 See https://help.keyman.com/developer/current-version/reference/file-types/xml
 
 
-See more file types [here:]( https://help.keyman.com/developer/17.0/reference/file-types/)
+See more [file types here]( https://help.keyman.com/developer/current-version/reference/file-types/).
 
 ### Caps Lock
 A key on computer keyboards that causes all letters of bicameral scripts (e.g. Latin) to be generated in capital letters. 
