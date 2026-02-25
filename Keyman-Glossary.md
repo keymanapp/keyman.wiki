@@ -90,13 +90,13 @@ For example, if the apostrophe key is defined as a dead key, then typing the apo
 
 In Keyman keyboard language, the `deadkey` statement represents a [marker](#marker), and is Keyman's implementation for supporting deadkeys.
 
-See [Marker](#marker)
+See [Marker](#marker).
 
 ### Encoding
 A technique for detecting  keystrokes and identify which key has been pressed through translating keystrokes from physical keyboards into digital signals for further processing.
 
 ### Gesture 
-A gesture is a finger motion like long press, flick, and multitap that can be used  in Keyman. [see](https://help.keyman.com/products/android/current-version/context/gestures)
+A gesture is a finger motion like long press, flick, and multitap that can be used  in Keyman. See [Using Gestures](https://help.keyman.com/products/android/current-version/context/gestures)
 
 ### Infrastructure
 A software development infrastructure typically consists of tools, processes, and services used to develop, test, deploy, and manage software applications. The most common components of a software development infrastructure include source control management systems, build servers, testing frameworks, and deployment pipelines.
@@ -108,6 +108,8 @@ A software component that is invoked by the operating system to support text inp
 (Or **Virtual Key Code**) The value used by the operating system to identify the physical key that was pressed. 
 
 For example, Microsoft Windows identifies the S key with key code 0x53 and macOS identifies the S key with key code 0x01.
+
+See also [Scan Code](#scan-code).
 
 ### Keyboard
 Several discrete things are referred to as a keyboards. In the context of Keyman, 'keyboard' often refers to the [Keyman Keyboard](#keyman-keyboard), a dynamic keyboard implemented in software and designed to support text input for one or more scripts.
@@ -197,7 +199,7 @@ See also [Keyboard Layout](#Keyboard-Layout), [Mnemonic Keyboard Layout](#Mnemon
 A keyboard feature that attempts to predict what words the user is typing, offering suggestions as the user types and also corrections in case the user has misspelled a word. To implement predictive text for a given language, a [lexical model](#lexical-model) is required. 
 
 ### Scan Code
-The key code emitted by a hardware keyboard, usually translated to a [Key Code](#key-code) by the operating system. For example, S on a US ANSI keyboard has scan code 32. The codes tend to be numbered roughly from top-left of the keyboard, for common scan code mappings. Scan Codes are not usually the same as Key Codes.
+The key code emitted by a hardware keyboard, usually translated to a [Key Code](#key-code) by the operating system. For example, S on a US ANSI keyboard has scan code 32. The codes tend to be numbered roughly from top-left of the keyboard, for common scan code mappings. Scan Codes are not usually the same as [Key Codes](#key-code).
 
 ### Shift Lock
 A key on some computer keyboards that causes all letters of bicameral scripts (e.g. Latin) to be generated in capital letters. 
