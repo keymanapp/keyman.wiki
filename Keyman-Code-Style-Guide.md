@@ -335,7 +335,7 @@ Windows™ is the original platform on which Keyman was written. Therefore there
 
 ### C++ Level
 
-As of 25-Feb-2022 the toolchain supports C11 and C++14.
+As of 25-Feb-2022 the toolchain supports C11 and C++14. (This information might be out of date. Check [`KEYMAN_MIN_VERSION_CPP` in `minimum-versions.inc.sh`](https://github.com/keymanapp/keyman/blob/0997cb826df9a1a585a42b1c360286b9d8e29184/resources/build/minimum-versions.inc.sh#L42) for current level).
 
 ### Datatypes
 
