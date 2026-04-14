@@ -1,5 +1,7 @@
 The basic idea is to load the app (or test page), and then test input with latest release version of Keyman apps and a variety of keyboards.
 
+See also: [Compatibility Testing A19S24](https://docs.google.com/document/d/1oWsE8V2or8mBqqJMju3em5D_x7l0V0N8Ry1Iq4x77IY/edit?tab=t.0)
+
 ## Gather Assets for Testing
 Install the following keyboards and have the test page link ready to load on the respective browser.
 * Keyman app - Latest version (please record the version in the test results)
