@@ -6,7 +6,7 @@ See also: [Compatibility Testing A19S24](https://docs.google.com/document/d/1oWs
 Install the following keyboards and have the test page link ready to load on the respective browser.
 * Keyman app - Latest version (please record the version in the test results)
 * Khmer Angkor keyboard [package](https://keyman.com/go/package/download/khmer_angkor?version=1.3&tier=stable)
-* EuroLatin (SIL) keyboard [pagekage](https://keyman.com/go/package/download/sil_euro_latin?version=2.0&tier=stable)
+* EuroLatin (SIL) keyboard [package](https://keyman.com/go/package/download/sil_euro_latin?version=2.0&tier=stable)
 * Galaxie Hebrew (Positional) keyboard [package](https://keyman.com/keyboards/galaxie_greek_hebrew_positional)
 * IPA (SIL) keyboard [package](https://keyman.com/go/package/download/sil_ipa?version=1.8.6&tier=stable)
 * The editor being tested should have a test page with text area to type and test, i.e. Slatejs text editor test [page](https://www.slatejs.org/examples/richtext)
