@@ -13,7 +13,7 @@ This is just some brief instructions I was given when interacting with the mozil
 1. Click the "Stop logging" button
 1. The Log file is available the path set above.
 
-See also [Mozilla doc](https://firefox-source-docs.mozilla.org/networking/http/logging.html)
+See also [Mozilla doc](https://firefox-source-docs.mozilla.org/networking/http/logging.html).
 
 ## Bisect Firefox Builds
 
