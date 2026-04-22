@@ -17,4 +17,4 @@ See also [Mozilla doc](https://firefox-source-docs.mozilla.org/networking/http/l
 
 ## Bisect Firefox Builds
 
-You bisect a regression point with [mozregression](https://mozilla.github.io/mozregression/install.html)? It doesn't user your profile directly unless you choose such option in the UI so that you can do it without dataloss.
+You bisect a regression point with [mozregression](https://mozilla.github.io/mozregression/install.html)? It doesn't use your profile directly unless you choose such option in the UI so that you can do it without dataloss.
