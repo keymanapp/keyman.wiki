@@ -1,4 +1,4 @@
-This is just some brief instructions I was given when interacting with the mozilla team. Far more in-depth info can be found in their documentation but I thought I would record the instructions I received as the where helpful.
+This is just some brief instructions I was given when interacting with the Mozilla team. Far more in-depth info can be found in their documentation but I thought I would record the instructions I received as they were helpful.
 
 ## Firefox to log keyboard event handling
 
