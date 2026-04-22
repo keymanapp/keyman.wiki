@@ -5,7 +5,7 @@ This is just some brief instructions I was given when interacting with the mozil
 1. Open a testcase in a tab
 1. Open about:logging in another tab
 1. Choose "Logging to a file" radio button and type a path to save the log into the text field, then, press "Set Log File" button
-1. Set "New log modules:" field to timestamp,KeyboardHandler:4,IMEHandler:4,sync and click "Set Log Module" button.
+1. Set "New log modules:" field to `timestamp,KeyboardHandler:4,IMEHandler:4,sync` and click "Set Log Module" button.
 1. If you see "Start logging" button in top of the page, click it.
 1. Back to the tab loaded the testcase with mouse
 1. Click the editor and do the minimum steps to reproduce the bug
