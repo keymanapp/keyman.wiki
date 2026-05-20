@@ -174,16 +174,17 @@ Any keyboard with that store set will work; if you don't have one at hand you ca
   - press and release `a`
 
   Expected result:
-  - caps lock indicator stays turned off
+  - caps lock indicator is off
   - output: `ncaps_little_a`
 
 - **TEST_CAPSOFF-3**: no caps lock while holding capslock key
   - switch to capsalwaysoff keyboard
-  - press and hold `CapsLock` key
+  - press and hold `CapsLock` key (the indicator may momentarily be on)
   - press and release `a`
   - release `CapsLock` key
 
   Expected result:
+  - caps lock indicator is off (it does not stay on)
   - output: `ncaps_little_a`
 
 - **TEST_CAPSOFF-4**: no caps lock while holding capslock key
