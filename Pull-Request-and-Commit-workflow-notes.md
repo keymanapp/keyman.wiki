@@ -42,6 +42,8 @@ Fixes: #1234
 
 * If your commit/PR crosses multiple scopes, consider breaking it into multiple commits/PRs. This helps reviewers!
 
+* Be specific - don't say `fix(windows): fix bug in widget`, rather say `fix(widget): re-attach the widget plug which had fallen out`. Think about what it looks like in a list of issues and try and make it stand out from other titles.
+
 * Use the present tense ("add feature" not "added feature")
 
 * Use the imperative mood ("move cursor to..." not "moves cursor to...", nor "cursor movement", nor "cursor now moves")
