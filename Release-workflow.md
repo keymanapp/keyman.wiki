@@ -2,6 +2,14 @@
 
 While we are doing active development on a product, every evening we have an alpha *master/nightly build*. The *nightly build* simply takes the last successful alpha *master build* and publishes it to downloads.keyman.com as "alpha".
 
+# Documentation
+
+Before preparing to move to beta, ensure the end user and keyboard author documentation matches the alpha experience. Things to watch out for in particular:
+* Version numbers
+* Screenshots
+* Control captions
+* Web links
+
 # Acceptance Test
 
 Before transitioning to beta or stable phase and announcing, an acceptance test must be performed according to the documented protocol for the platform. The protocol will be documented on this wiki.
