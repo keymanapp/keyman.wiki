@@ -30,7 +30,7 @@
 ### KeymanWeb
 
 * Minimum supported version of Chrome is 95.0
-* 
+* **BREAKING** `file:` protocol is no longer supported, as keyboards are loaded with `fetch()` API ([#12334](https://github.com/keymanapp/keyman/issues/12334))
 
 ### Keyman Developer
 
@@ -43,8 +43,7 @@
 
 ### Keyman Engine for Android
 
-* New API functions
-  * 
+* **BREAKING** Apps that use the functionality of Keyman Engine for Android will have to add androidx.webkit:webkit:1.14.0 as a dependency ([#16146](https://github.com/keymanapp/keyman/pull/16146))
 
 ### Keyman Engine for iOS
 
