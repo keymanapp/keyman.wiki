@@ -52,5 +52,5 @@
 
 ### New Localizations
 
-* We've started to localize the keyboard search on [https://keyman.com/keyboards](https://keyman.com/keyboards). For the initial rollout, we've added French, Spanish, German, and khmer. The UI language can be selected by a globe key when browsing on desktop.
+* We've started to localize the keyboard search on [https://keyman.com/keyboards](https://keyman.com/keyboards). For the initial rollout, we've added French, Spanish, German, and Khmer. The UI language can be selected by a globe key when browsing on desktop.
 
