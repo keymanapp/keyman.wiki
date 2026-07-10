@@ -44,7 +44,7 @@
 ### Keyman Engine for Android
 
 * **BREAKING** Apps that use the functionality of Keyman Engine for Android will have to add androidx.webkit:webkit:1.14.0 as a dependency ([#16146](https://github.com/keymanapp/keyman/pull/16146))
-* **Known issue** sil_euro_latin keyboard must be included in an app if `setDefaultKeyboard()` is not called during initialization ([#16215](https://github.com/keymanapp/keyman/issues/16215)
+* **KNOWN ISSUE** sil_euro_latin keyboard must be included in an app if `setDefaultKeyboard()` is not called during initialization ([#16215](https://github.com/keymanapp/keyman/issues/16215))
 
 ### Keyman Engine for iOS
 
