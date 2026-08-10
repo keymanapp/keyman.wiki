@@ -6,12 +6,10 @@
 ### Keyman for macOS
 
 * Minimum supported version of macOS is 10.13 High Sierra.
-* 
 
 ### Keyman for iPhone and iPad
 
 * Minimum supported version of iOS is 15.6.
-* 
 
 ### Keyman for Android
 
@@ -45,6 +43,7 @@
 
 * **BREAKING** Apps that use the functionality of Keyman Engine for Android will have to add `androidx.webkit:webkit:1.14.0` as a dependency ([#16146](https://github.com/keymanapp/keyman/pull/16146))
 * **KNOWN ISSUE** sil_euro_latin keyboard must be included in an app if `setDefaultKeyboard()` is not called during initialization ([#16215](https://github.com/keymanapp/keyman/issues/16215))
+* **BREAKING** Android Engine: the font parameters (`kFont` and `kOskFont`, renamed to `textFont` and `oskFont`) of `setKeyboard()` only accept a font filename and no longer a font description ([#16211](https://github.com/keymanapp/keyman/pull/16211))
 
 ### Keyman Engine for iOS
 
