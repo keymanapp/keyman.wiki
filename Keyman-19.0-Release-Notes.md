@@ -15,6 +15,8 @@
 
 * Minimum supported version of Android is 5.0 (requires minimum version of Chrome 95.0)
 * Keyboard search is now localized for several languages ([#15510](https://github.com/keymanapp/keyman/pull/15510))
+* Support for dark mode (#15827)
+* Refreshed and modernized settings user interface (#15827)
 
 ### Keyman for Linux
 
@@ -29,6 +31,40 @@
 
 * Minimum supported version of Chrome is 95.0
 * **BREAKING** `file:` protocol is no longer supported, as keyboards are loaded with `fetch()` API ([#12334](https://github.com/keymanapp/keyman/issues/12334))
+* Bug fix: the `keyboardloaded` event now fires only once per loaded keyboard ([#16297](https://github.com/keymanapp/keyman/pull/16297)). Previously the event fired twice.
+* New `keyman.versionInfo` API endpoint (#16351)
+* Fixed `loaduserinterface` and `unloaduserinterface` events to fire consistently (#16353)
+* Newly deprecated API endpoints (#16351, #16354), to be removed in version 20 (#16385):
+    - `keyman.helpURL`
+    - `keyman.util.rgba()`
+    - `keyman.util.toFloat()`
+    - `keyman.util.toNumber()`
+    - `keyman.util.toNzString()`
+* Previously deprecated API endpoints to be removed in version 20 (#16385):
+    - `keyman.util.createShim()`
+    - `keyman.util.showShim()`
+    - `keyman.util.hideShim()`
+    - `keyboard.KeyboardID`
+* Deprecated IMX functions and endpoints that will be removed in v20 (#16385):
+    - `keyman.interface.focusLastActiveElement()`
+    - `keyman.interface.getLastActiveElement()`
+    - `keyman.interface.hideHelp()`
+    - `keyman.interface.showHelp()`
+    - `keyman.interface.showPinnedHelp()`
+* To be removed in version 21 (#16386):
+    - `keyman.build` (use `keyman.versionInfo`)
+    - `keyman.version` (use `keyman.versionInfo`)
+* Deprecated functions and endpoints that will be retained for compatibility with legacy keyboards:
+    - `KeymanWeb.KA()`
+    - `KeymanWeb.KC()`
+    - `KeymanWeb.KCM()`
+    - `KeymanWeb.KDM()`
+* Deprecated IMX functions and endpoints that will be retained for compatibility with legacy IMX keyboards:
+    - `KeymanWeb.FocusLastActiveElement()`
+    - `KeymanWeb.GetLastActiveElement()`
+    - `KeymanWeb.HideHelp()`
+    - `KeymanWeb.ShowHelp()`
+    - `KeymanWeb.ShowPinnedHelp()`
 
 ### Keyman Developer
 
