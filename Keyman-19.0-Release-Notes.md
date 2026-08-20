@@ -43,6 +43,7 @@
 ### Keyman Developer
 
 * Updated to Unicode 17.0 ([#14728](https://github.com/keymanapp/keyman/pull/14728))
+* Updated to latest ISO639-3, langtags.json, and language-subtag-registry (#####)
 * Compiler is now more restrictive on allowed group names, store names, and deadkey names ([#14746](https://github.com/keymanapp/keyman/pull/14746))
 * LDML compiler now reports line numbers on errors (#13375)
 * Can now validate a project from within Keyman Developer IDE (#16076)
