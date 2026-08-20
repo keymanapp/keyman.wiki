@@ -1,15 +1,22 @@
+## For end users
+
 ### Keyman for Windows
 
 * Minimum supported version of Windows is 10.0
+* Keyboard search is now localized for several languages ([#15510](https://github.com/keymanapp/keyman/pull/15510))
 * Keyman now supports Windows on Arm devices (e.g. Snapdragon X laptops) ([#14621](https://github.com/keymanapp/keyman/pull/14621))
 
 ### Keyman for macOS
 
 * Minimum supported version of macOS is 10.13 High Sierra.
+* Keyboard search is now localized for several languages ([#15510](https://github.com/keymanapp/keyman/pull/15510))
+* Redesigned and modernized app - new installer, new configuration app (#####)
 
 ### Keyman for iPhone and iPad
 
 * Minimum supported version of iOS is 15.6.
+* Keyboard search is now localized for several languages ([#15510](https://github.com/keymanapp/keyman/pull/15510))
+* Automatic acceptance of corrections (#12893)
 
 ### Keyman for Android
 
@@ -17,15 +24,32 @@
 * Keyboard search is now localized for several languages ([#15510](https://github.com/keymanapp/keyman/pull/15510))
 * Support for dark mode (#15827)
 * Refreshed and modernized settings user interface (#15827)
+* Automatic acceptance of corrections (#12893)
+* Improvements to interface for keyboard resizing (#15267)
 
 ### Keyman for Linux
 
 * Minimum supported version for Ubuntu is Ubuntu 22.04 Jammy ([#12003](https://github.com/keymanapp/keyman/pull/12003))
+* Keyboard search is now localized for several languages ([#15510](https://github.com/keymanapp/keyman/pull/15510))
 * `onboard-keyman` package no longer gets installed automatically when installing `keyman`. The reason is that it doesn't work properly with Wayland
   and is not available in the official Debian/Ubuntu repos ([#14769](https://github.com/keymanapp/keyman/issues/14769)).
   It is still possible to install it manually in your package manager, or in a terminal window with `sudo apt install onboard-keyman`.
+* Generate a diagnostic report for technical support `feat(linux): implement diagnostic report` (#15576) 
 
 ---
+
+## For keyboard authors
+
+### Keyman Developer
+
+* Updated to Unicode 17.0 ([#14728](https://github.com/keymanapp/keyman/pull/14728))
+* Compiler is now more restrictive on allowed group names, store names, and deadkey names ([#14746](https://github.com/keymanapp/keyman/pull/14746))
+* LDML compiler now reports line numbers on errors (#13375)
+* Can now validate a project from within Keyman Developer IDE (#16076)
+
+---
+
+## For integrators
 
 ### KeymanWeb
 
@@ -66,11 +90,6 @@
     - `KeymanWeb.ShowHelp()`
     - `KeymanWeb.ShowPinnedHelp()`
 
-### Keyman Developer
-
-* Updated to Unicode 17.0 ([#14728](https://github.com/keymanapp/keyman/pull/14728))
-* Compiler is now more restrictive on allowed group names, store names, and deadkey names ([#14746](https://github.com/keymanapp/keyman/pull/14746))
-
 ### Keyman Core
 
 * Removed deprecated `folder_path` field from `km_core_keyboard_attrs` struct ([#15471](https://github.com/keymanapp/keyman/pull/15471))
@@ -83,7 +102,11 @@
 
 ### Keyman Engine for iOS
 
-* 
+* No changes
+
+---
+
+## Other changes
 
 ### New Localizations
 
