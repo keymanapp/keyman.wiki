@@ -48,6 +48,7 @@ The steps to move to beta, then, are:
    * Update TIER.md to `beta`
    * Increment VERSION.md
    * Commit these three files
+   * Unprotect the `beta` branch in GitHub [keymanapp/keyman settings](https://github.com/keymanapp/keyman/settings/branch_protection_rules/62105571)
 
    ````
    git push -u origin beta
