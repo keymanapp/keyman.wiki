@@ -79,6 +79,7 @@
 * To be removed in version 21 (#16386):
     - `keyman.build` (use `keyman.versionInfo`)
     - `keyman.version` (use `keyman.versionInfo`)
+    - `keyman.moveToElement(elem)` (use `elem.focus()`) (#16661)
 * Deprecated functions and endpoints that will be retained for compatibility with legacy keyboards:
     - `KeymanWeb.KA()`
     - `KeymanWeb.KC()`
@@ -91,6 +92,12 @@
     - `KeymanWeb.ShowHelp()`
     - `KeymanWeb.ShowPinnedHelp()`
 
+## Keyman Engine for Windows
+
+* **kmcomapi:** Added the `MCompileForBaseKeyboard(long KLID)` COM method to the new `IKeymanKeyboardInstalled2` interface, which extends `IKeymanKeyboardInstalled`. The method accepts the user's base keyboard ID and allows `mcompile` to compile all installed keyboard layouts against that keyboard ID. See \#16162 for details.  
+* **kmcomapi:** Added the `Install3` COM method, which accepts a base keyboard ID. The base keyboard ID is passed to `mcompile` during installation so that the keyboard layout can be compiled against the specified base keyboard. `Install3` has been added to the following interfaces: `IKeymanKeyboardFile3`, `IKeymanPackageFile3`, `IKeymanKeyboardsInstalled3`, and `IKeymanPackagesInstalled3`. See \#16528 for details.
+
+
 ### Keyman Core
 
 * Removed deprecated `folder_path` field from `km_core_keyboard_attrs` struct ([#15471](https://github.com/keymanapp/keyman/pull/15471))
@@ -100,6 +107,7 @@
 * **BREAKING** Apps that use the functionality of Keyman Engine for Android will have to add `androidx.webkit:webkit:1.14.0` as a dependency ([#16146](https://github.com/keymanapp/keyman/pull/16146))
 * **KNOWN ISSUE** sil_euro_latin keyboard must be included in an app if `setDefaultKeyboard()` is not called during initialization ([#16215](https://github.com/keymanapp/keyman/issues/16215))
 * **BREAKING** Android Engine: the font parameters (`kFont` and `kOskFont`, renamed to `textFont` and `oskFont`) of `setKeyboard()` only accept a font filename and no longer a font description ([#16211](https://github.com/keymanapp/keyman/pull/16211))
+* **BREAKING** * Keyman Engine for Android 18.0.252 has been released and this out-of-band change requires an additional import in build.gradle for apps using it. Add: `implementation 'androidx.webkit:webkit:1.14.0'`. This change is required due to a bug fix relating to a Chrome issue with `importScripts` and impacts any Keyman Engine for Android dependent app that uses lexical models. See \#13862, \#16628 for details.
 
 ### Keyman Engine for iOS
 
