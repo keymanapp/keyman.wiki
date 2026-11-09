@@ -217,6 +217,6 @@ See [Key Code](#key-code)
 ***
 
 ### Platform Domain Keyman Glossaries
-[Keyman Core Glossary](https://github.com/keymanapp/keyman/blob/fbab6eb8cfe20fbd5681e2aa4e37357c58c925c0/core/docs/api/index.md)
+[Keyman Core Glossary](https://github.com/keymanapp/keyman/blob/fbab6eb8cfe20fbd5681e2aa4e37357c58c925c0/core/docs/api/index.md#glossary)
 
 [Windows Domain Glossary](https://github.com/keymanapp/keyman/wiki/keyman-glossary-windows)
