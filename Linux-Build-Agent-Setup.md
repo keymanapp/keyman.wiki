@@ -1,23 +1,3 @@
-## Common
-
-* Install Rust:
-
-  # TODO
-  ```bash
-  curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-  rustup target add wasm32-unknown-unknown
-  ```
-
-* Install wasm-pack (WASM builds):
-
-  ```bash
-  curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh
-  ```
-
-* Install Enscripten (including adding to path with `emsdk_env.sh`)  (WASM builds):
-  <https://emscripten.org/docs/getting_started/downloads.html#sdk-download-and-install>
-
-
 ## Android
 1. Install dependencies
 ```
